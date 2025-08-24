@@ -1,0 +1,6 @@
+{
+  "created_at": 1755576824,
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "num_entries": 18,
+  "dim": 384
+}

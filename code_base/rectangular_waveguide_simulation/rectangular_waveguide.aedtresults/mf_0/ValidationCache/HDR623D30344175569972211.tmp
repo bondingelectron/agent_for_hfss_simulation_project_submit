@@ -1,0 +1,7 @@
+$begin 'ValidationCache'
+	$begin 'OneValidationResult'
+		Variation=''
+		Status=true
+		FileName='VI6E4830344175570066638.tmp'
+	$end 'OneValidationResult'
+$end 'ValidationCache'

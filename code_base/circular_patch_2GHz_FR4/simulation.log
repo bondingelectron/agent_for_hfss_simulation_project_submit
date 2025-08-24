@@ -1,0 +1,187 @@
+FutureWarning: Module 'pyaedt' has become an alias to the new package structure. Please update you imports to use the new architecture based on 'ansys.aedt.core'. In addition, some files have been renamed to follow the PEP 8 naming convention. The old structure and file names will be deprecated in future versions, see https://aedt.docs.pyansys.com/version/stable/release_1_0.html
+Traceback (most recent call last):
+  File "D:\ai4sci_lucien_project_uv\code_base\circular_patch_2GHz_FR4\patch_antenna.py", line 27, in <module>
+    logger = SimulationLogger(log_file=log_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ai4sci_lucien_project_uv\code_base\circular_patch_2GHz_FR4\patch_antenna.py", line 12, in __init__
+    logging.basicConfig(
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.12.11-windows-x86_64-none\Lib\logging\__init__.py", line 2118, in basicConfig
+    h = FileHandler(filename, mode,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.12.11-windows-x86_64-none\Lib\logging\__init__.py", line 1231, in __init__
+    StreamHandler.__init__(self, self._open())
+                                 ^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Roaming\uv\python\cpython-3.12.11-windows-x86_64-none\Lib\logging\__init__.py", line 1263, in _open
+    return open_func(self.baseFilename, self.mode,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'D:\\ai4sci_lucien_project_uv\\code_base\\circular_patch_2GHz_FR4\\simulation.log'
+2025-08-21 16:02:56,234 - INFO - Starting circularly polarized microstrip antenna simulation
+2025-08-21 16:02:56,234 - INFO - Connecting to HFSS...
+2025-08-21 16:02:56,234 - WARNING - Argument `specified_version` is deprecated for method `__init__`; use `version` instead.
+2025-08-21 16:02:56,235 - WARNING - Argument `new_desktop_session` is deprecated for method `__init__`; use `new_desktop` instead.
+2025-08-21 16:02:56,235 - INFO - Python version 3.12.11 (main, Aug 14 2025, 16:25:44) [MSC v.1944 64 bit (AMD64)].
+2025-08-21 16:02:56,235 - INFO - PyAEDT version 0.18.1.
+2025-08-21 16:02:56,235 - INFO - Initializing new Desktop session.
+2025-08-21 16:02:56,235 - INFO - Log on console is enabled.
+2025-08-21 16:02:56,235 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_c1c5dfb8-c3ab-46ad-90ae-70f9ddaa6ad8.log is enabled.
+2025-08-21 16:02:56,237 - INFO - Log on AEDT is disabled.
+2025-08-21 16:02:56,237 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-21 16:02:56,238 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-21 16:02:56,629 - INFO - New AEDT session is starting on gRPC port 49162.
+2025-08-21 16:03:05,627 - INFO - Electronics Desktop started on gRPC port: 49162 after 8.986244678497314 seconds.
+2025-08-21 16:03:05,628 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-21 16:03:05,649 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 26416.
+2025-08-21 16:03:05,755 - INFO - Project Project12 has been created.
+2025-08-21 16:03:05,760 - INFO - No design is present. Inserting a new design.
+2025-08-21 16:03:06,757 - INFO - Added design 'HFSS_5D4' of type HFSS.
+2025-08-21 16:03:06,791 - INFO - Aedt Objects correctly read
+2025-08-21 16:03:06,815 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-21 16:03:06,827 - INFO - Units set to mm
+2025-08-21 16:03:06,827 - INFO - Patch dimensions: L=46.78mm, W=44.50mm
+2025-08-21 16:03:06,827 - INFO - Creating ground plane...
+2025-08-21 16:03:06,843 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-21 16:03:07,487 - INFO - Creating FR4 substrate...
+2025-08-21 16:03:07,487 - ERROR - Simulation failed: 'Materials' object has no attribute 'add_dielectric'
+2025-08-21 16:03:09,169 - INFO - Desktop has been released and closed.
+2025-08-21 16:14:00,664 - INFO - Starting circularly polarized microstrip antenna simulation
+2025-08-21 16:14:00,664 - INFO - Connecting to HFSS...
+2025-08-21 16:14:00,664 - INFO - Python version 3.12.11 (main, Aug 14 2025, 16:25:44) [MSC v.1944 64 bit (AMD64)].
+2025-08-21 16:14:00,665 - INFO - PyAEDT version 0.18.1.
+2025-08-21 16:14:00,665 - INFO - Initializing new Desktop session.
+2025-08-21 16:14:00,665 - INFO - Log on console is enabled.
+2025-08-21 16:14:00,665 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_906e872b-2a1a-40b8-b2ef-257aeb31c523.log is enabled.
+2025-08-21 16:14:00,665 - INFO - Log on AEDT is disabled.
+2025-08-21 16:14:00,665 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-21 16:14:00,666 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-21 16:14:01,065 - INFO - New AEDT session is starting on gRPC port 49306.
+2025-08-21 16:14:11,486 - INFO - Electronics Desktop started on gRPC port: 49306 after 10.413634061813354 seconds.
+2025-08-21 16:14:11,487 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-21 16:14:11,507 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 22484.
+2025-08-21 16:14:11,602 - INFO - Project Project12 has been created.
+2025-08-21 16:14:11,609 - INFO - No design is present. Inserting a new design.
+2025-08-21 16:14:12,777 - INFO - Added design 'HFSS_SIE' of type HFSS.
+2025-08-21 16:14:12,810 - INFO - Aedt Objects correctly read
+2025-08-21 16:14:12,834 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-21 16:14:12,845 - INFO - Units set to mm
+2025-08-21 16:14:12,845 - INFO - Patch dimensions: L=46.78mm, W=44.50mm
+2025-08-21 16:14:12,845 - INFO - Creating ground plane...
+2025-08-21 16:14:12,861 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-21 16:14:13,509 - INFO - Creating FR4 substrate...
+2025-08-21 16:14:13,534 - ERROR - **************************************************************
+2025-08-21 16:14:13,542 - ERROR -   File "D:\ai4sci_lucien_project_uv\code_base\circular_patch_2GHz_FR4\patch_antenna.py", line 77, in <module>
+2025-08-21 16:14:13,550 - ERROR -     hfss.materials.add_material(
+2025-08-21 16:14:13,557 - ERROR - Materials.add_material() got an unexpected keyword argument 'permittivity' on add_material
+2025-08-21 16:14:13,566 - ERROR - Last Electronics Desktop Message - [error] materials.add_material() got an unexpected keyword argument 'permittivity' on add_material
+
+2025-08-21 16:14:13,577 - ERROR - Method arguments: 
+2025-08-21 16:14:13,586 - ERROR -     name = FR4_epoxy 
+2025-08-21 16:14:13,595 - ERROR -     permittivity = 4.4 
+2025-08-21 16:14:13,603 - ERROR -     loss_tangent = 0.02 
+2025-08-21 16:14:13,610 - ERROR - **************************************************************
+2025-08-21 16:14:13,610 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-21 16:14:13,617 - ERROR - **************************************************************
+2025-08-21 16:14:13,626 - ERROR -   File "D:\ai4sci_lucien_project_uv\code_base\circular_patch_2GHz_FR4\patch_antenna.py", line 82, in <module>
+2025-08-21 16:14:13,633 - ERROR -     substrate = hfss.modeler.create_box(
+2025-08-21 16:14:13,641 - ERROR - Primitives3d.create_box() missing 1 required positional argument: 'sizes' on create_box
+2025-08-21 16:14:13,650 - ERROR - Last Electronics Desktop Message - [error] primitives3d.create_box() missing 1 required positional argument: 'sizes' on create_box
+
+2025-08-21 16:14:13,657 - ERROR - Method arguments: 
+2025-08-21 16:14:13,663 - ERROR -     origin = [-50.0, -50.0, 0] 
+2025-08-21 16:14:13,669 - ERROR -     name = Substrate 
+2025-08-21 16:14:13,676 - ERROR -     material = FR4_epoxy 
+2025-08-21 16:14:13,682 - ERROR -     size = [100, 100, 1.6] 
+2025-08-21 16:14:13,689 - ERROR - **************************************************************
+2025-08-21 16:14:13,689 - ERROR - Simulation failed: Failed to create substrate
+2025-08-21 16:14:14,987 - INFO - Desktop has been released and closed.
+2025-08-21 16:17:18,237 - INFO - Starting circularly polarized microstrip antenna simulation
+2025-08-21 16:17:18,237 - INFO - Connecting to HFSS...
+2025-08-21 16:17:18,237 - INFO - Python version 3.12.11 (main, Aug 14 2025, 16:25:44) [MSC v.1944 64 bit (AMD64)].
+2025-08-21 16:17:18,237 - INFO - PyAEDT version 0.18.1.
+2025-08-21 16:17:18,237 - INFO - Initializing new Desktop session.
+2025-08-21 16:17:18,238 - INFO - Log on console is enabled.
+2025-08-21 16:17:18,238 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_f1b4d43d-effc-4fba-b6cb-d9bb60c71790.log is enabled.
+2025-08-21 16:17:18,238 - INFO - Log on AEDT is disabled.
+2025-08-21 16:17:18,238 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-21 16:17:18,240 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-21 16:17:18,634 - INFO - New AEDT session is starting on gRPC port 49362.
+2025-08-21 16:17:27,453 - INFO - Electronics Desktop started on gRPC port: 49362 after 8.813297271728516 seconds.
+2025-08-21 16:17:27,454 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-21 16:17:27,476 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 26012.
+2025-08-21 16:17:27,567 - INFO - Project Project12 has been created.
+2025-08-21 16:17:27,572 - INFO - No design is present. Inserting a new design.
+2025-08-21 16:17:28,577 - INFO - Added design 'HFSS_D4Q' of type HFSS.
+2025-08-21 16:17:28,613 - INFO - Aedt Objects correctly read
+2025-08-21 16:17:28,638 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-21 16:17:28,650 - INFO - Units set to mm
+2025-08-21 16:17:28,650 - INFO - Patch dimensions: L=46.78mm, W=44.50mm
+2025-08-21 16:17:28,650 - INFO - Creating ground plane...
+2025-08-21 16:17:28,667 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-21 16:17:29,305 - INFO - Creating FR4 substrate...
+2025-08-21 16:17:29,333 - INFO - Adding new material to the Project Library: FR4_epoxy
+2025-08-21 16:17:29,370 - INFO - Creating patch...
+2025-08-21 16:17:29,414 - INFO - Creating lumped port...
+2025-08-21 16:17:29,636 - INFO - Parsing design objects. This operation can take time
+2025-08-21 16:17:29,646 - INFO - Refreshing objects from AEDT file
+2025-08-21 16:17:29,665 - INFO - 3D Modeler objects parsed. Elapsed time: 0m 0sec
+2025-08-21 16:17:29,677 - INFO - Connection Correctly created
+2025-08-21 16:17:29,784 - INFO - Boundary Lumped RLC LumpedPort_1 has been created.
+2025-08-21 16:17:29,785 - INFO - Creating open region...
+2025-08-21 16:17:29,823 - INFO - Open Region correctly created.
+2025-08-21 16:17:29,974 - INFO - Project Project12 Saved correctly
+2025-08-21 16:17:29,974 - INFO - Creating simulation setup...
+2025-08-21 16:17:30,246 - INFO - Creating far field setup...
+2025-08-21 16:17:30,246 - WARNING - Argument `setupname` is deprecated for method `create_setup`; use `name` instead.
+2025-08-21 16:17:30,301 - INFO - Starting simulation...
+2025-08-21 16:17:30,323 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-21 16:17:30,329 - INFO - Solving design setup MySetupAuto
+2025-08-21 16:17:33,513 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-21 16:17:33,523 - ERROR - Error in Solving Setup MySetupAuto
+2025-08-21 16:17:33,523 - ERROR - Simulation failed: Simulation failed
+2025-08-21 16:17:34,944 - INFO - Desktop has been released and closed.
+2025-08-21 16:28:17,020 - INFO - Starting circularly polarized microstrip antenna simulation
+2025-08-21 16:28:17,020 - INFO - Connecting to HFSS...
+2025-08-21 16:28:17,020 - INFO - Python version 3.12.11 (main, Aug 14 2025, 16:25:44) [MSC v.1944 64 bit (AMD64)].
+2025-08-21 16:28:17,020 - INFO - PyAEDT version 0.18.1.
+2025-08-21 16:28:17,020 - INFO - Initializing new Desktop session.
+2025-08-21 16:28:17,020 - INFO - Log on console is enabled.
+2025-08-21 16:28:17,021 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_d2fabd34-7f88-42e8-8200-b9f116fe1202.log is enabled.
+2025-08-21 16:28:17,021 - INFO - Log on AEDT is disabled.
+2025-08-21 16:28:17,021 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-21 16:28:17,023 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-21 16:28:17,406 - INFO - New AEDT session is starting on gRPC port 49788.
+2025-08-21 16:28:27,585 - INFO - Electronics Desktop started on gRPC port: 49788 after 10.171810150146484 seconds.
+2025-08-21 16:28:27,586 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-21 16:28:27,606 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 5140.
+2025-08-21 16:28:27,710 - INFO - Project Project13 has been created.
+2025-08-21 16:28:27,716 - INFO - No design is present. Inserting a new design.
+2025-08-21 16:28:28,910 - INFO - Added design 'HFSS_05N' of type HFSS.
+2025-08-21 16:28:28,947 - INFO - Aedt Objects correctly read
+2025-08-21 16:28:28,973 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-21 16:28:28,985 - INFO - Units set to mm
+2025-08-21 16:28:28,985 - INFO - Patch dimensions: L=46.78mm, W=44.50mm
+2025-08-21 16:28:28,985 - INFO - Creating ground plane...
+2025-08-21 16:28:29,003 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-21 16:28:29,666 - INFO - Creating FR4 substrate...
+2025-08-21 16:28:29,689 - INFO - Adding new material to the Project Library: FR4_epoxy
+2025-08-21 16:28:29,728 - INFO - Creating patch...
+2025-08-21 16:28:29,774 - INFO - Creating feed port...
+2025-08-21 16:28:30,135 - ERROR - Error in connection. Reverting Operation
+2025-08-21 16:28:30,302 - ERROR - **************************************************************
+2025-08-21 16:28:30,318 - ERROR -   File "D:\ai4sci_lucien_project_uv\code_base\circular_patch_2GHz_FR4\patch_antenna.py", line 133, in <module>
+2025-08-21 16:28:30,325 - ERROR -     port = hfss.create_lumped_rlc_between_objects(
+2025-08-21 16:28:30,336 - ERROR - AEDT API Error on create
+2025-08-21 16:28:30,347 - ERROR - Last Electronics Desktop Message - [error] body could not be created for part because of invalid parameters to connect operation. (4:28:30 下午  8月 21, 2
+2025-08-21 16:28:30,355 - ERROR - **************************************************************
+2025-08-21 16:28:30,363 - ERROR - **************************************************************
+2025-08-21 16:28:30,371 - ERROR -   File "D:\ai4sci_lucien_project_uv\code_base\circular_patch_2GHz_FR4\patch_antenna.py", line 133, in <module>
+2025-08-21 16:28:30,378 - ERROR -     port = hfss.create_lumped_rlc_between_objects(
+2025-08-21 16:28:30,385 - ERROR - Failed to create boundary lumped rlc lumpedport_1 on _create_boundary
+2025-08-21 16:28:30,393 - ERROR - Last Electronics Desktop Message - [error] parasolid error: invalid loft profile (4:28:30 下午  8月 21, 2
+2025-08-21 16:28:30,400 - ERROR - Method arguments: 
+2025-08-21 16:28:30,407 - ERROR -     name = LumpedPort_1 
+2025-08-21 16:28:30,414 - ERROR -     props = {'Objects': ['Port_Ground_ObjectFromEdge2'], 'CurrentLine': {'Start': ['7.955466981486mm', '8.455466981486mm', '0.0mm'], 'End': ['7.955466981486mm', '8.455466981486mm', '0.0mm']}, 'RLC Type': 'Parallel', 'UseResist': True, 'Resistance': '
+2025-08-21 16:28:30,421 - ERROR - 50ohm'} 
+2025-08-21 16:28:30,429 - ERROR -     boundary_type = Lumped RLC 
+2025-08-21 16:28:30,435 - ERROR - **************************************************************
+2025-08-21 16:28:30,436 - ERROR - Simulation failed: Failed to create lumped port
+2025-08-21 16:28:31,575 - INFO - Desktop has been released and closed.

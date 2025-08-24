@@ -1,0 +1,880 @@
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 3:50:03 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+[error] While parsing expression: "hauteur_ferrite", an error was found near character 14. 'hauteur_ferrite' is not a defined variable name in this context.
+
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59553. 
+        [info] Project Circulateur en T has been opened.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\spyder\ipykernel_28772\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 204, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "hauteur_substrat-diff_hauteur_ferrite", an error was found near character 36. 'diff_hauteur_ferrite' is not a defined variable name in this context. (03:50:23 p
+        [error] m  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x00000242E44FA890> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\spyder\ipykernel_28772\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 242, in <module>
+        [error]     Cavite = Circulateur.modeler.create_cylinder(orientation = 'Z',
+        [error] AEDT API Error on create_cylinder
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "rayon_cavite", an error was found near character 11. 'rayon_cavite' is not a defined variable name in this context. while parsing expression: "hauteur_cavite", 
+        [error] an error was found near character 13. 'hauteur_cavite' is not a defined variable name in this context. cylinderparameters: 0mm is not a valid data for radius, radius should be greater than 0!  (03:50:26 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     orientation = Z 
+        [error]     origin = [0, 0, 0] 
+        [error]     radius = rayon_cavite 
+        [error]     height = hauteur_cavite 
+        [error]     name = Cavite 
+        [error]     material = vacuum 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\spyder\ipykernel_28772\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 250, in <module>
+        [error]     Circulateur.modeler.subtract(blank_list = "Substrat",
+        [error] AEDT API Error on subtract
+        [error] Last Electronics Desktop Message - [error] script macro error: selections: part with name cavite is not found!  (03:50:26 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     blank_list = Substrat 
+        [error]     tool_list = Cavite 
+        [error]     keep_originals = True 
+        [error] **************************************************************
+        [error] While parsing expression: "hauteur_ferrite", an error was found near character 14. 'hauteur_ferrite' is not a defined variable name in this context. 
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 3:51:33 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 3:53:51 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+[error] While parsing expression: "hauteur_ferrite", an error was found near character 14. 'hauteur_ferrite' is not a defined variable name in this context.
+
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 60439. 
+        [info] Project Circulateur en T has been opened.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\spyder\ipykernel_28772\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 204, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "hauteur_substrat-diff_hauteur_ferrite", an error was found near character 36. 'diff_hauteur_ferrite' is not a defined variable name in this context. (03:54:05 p
+        [error] m  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x00000242E44ACD10> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\spyder\ipykernel_28772\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 242, in <module>
+        [error]     Cavite = Circulateur.modeler.create_cylinder(orientation = 'Z',
+        [error] AEDT API Error on create_cylinder
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "rayon_cavite", an error was found near character 11. 'rayon_cavite' is not a defined variable name in this context. while parsing expression: "hauteur_cavite", 
+        [error] an error was found near character 13. 'hauteur_cavite' is not a defined variable name in this context. cylinderparameters: 0mm is not a valid data for radius, radius should be greater than 0!  (03:54:08 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     orientation = Z 
+        [error]     origin = [0, 0, 0] 
+        [error]     radius = rayon_cavite 
+        [error]     height = hauteur_cavite 
+        [error]     name = Cavite 
+        [error]     material = vacuum 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\spyder\ipykernel_28772\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 250, in <module>
+        [error]     Circulateur.modeler.subtract(blank_list = "Substrat",
+        [error] AEDT API Error on subtract
+        [error] Last Electronics Desktop Message - [error] script macro error: selections: part with name cavite is not found!  (03:54:09 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     blank_list = Substrat 
+        [error]     tool_list = Cavite 
+        [error]     keep_originals = True 
+        [error] **************************************************************
+        [error] While parsing expression: "hauteur_ferrite", an error was found near character 14. 'hauteur_ferrite' is not a defined variable name in this context. 
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 3:56:04 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 3:56:35 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+[error] While parsing expression: "hauteur_ferrite", an error was found near character 14. 'hauteur_ferrite' is not a defined variable name in this context.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:00:48 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:05:26 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:09:03 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 62497. 
+        [info] Project Circulateur dielectrique en T has been created.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Parsing C:/Users/Norbert/Documents/GitHub/PyAEDT/Designs/Circulateur dielectrique en T/Circulateur dielectrique en T.aedt.
+        [info] File C:/Users/Norbert/Documents/GitHub/PyAEDT/Designs/Circulateur dielectrique en T/Circulateur dielectrique en T.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.03368330001831055
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 205, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "rayon_ferrite+diff_rayon_cavite", an error was found near character 13. 'rayon_ferrite' is not a defined variable name in this context. (04:09:17 pm  feb 28, 20
+        [error] 25)  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x000001ABA3BAA150> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 243, in <module>
+        [error]     Cavite = Circulateur.modeler.create_cylinder(orientation = 'Z',
+        [error] AEDT API Error on create_cylinder
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "rayon_cavite", an error was found near character 11. 'rayon_cavite' is not a defined variable name in this context. cylinderparameters: 0mm is not a valid data 
+        [error] for radius, radius should be greater than 0!  (04:09:20 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     orientation = Z 
+        [error]     origin = [0, 0, 0] 
+        [error]     radius = rayon_cavite 
+        [error]     height = hauteur_cavite 
+        [error]     name = Cavite 
+        [error]     material = vacuum 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 251, in <module>
+        [error]     Circulateur.modeler.subtract(blank_list = "Substrat",
+        [error] AEDT API Error on subtract
+        [error] Last Electronics Desktop Message - [error] script macro error: selections: part with name cavite is not found!  (04:09:20 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     blank_list = Substrat 
+        [error]     tool_list = Cavite 
+        [error]     keep_originals = True 
+        [error] **************************************************************
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 4:10:32 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:12:37 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 63193. 
+        [info] Project Circulateur dielectrique en T has been opened.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 205, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "rayon_ferrite + diff_rayon_cavite", an error was found near character 14. 'rayon_ferrite' is not a defined variable name in this context. (04:12:56 pm  feb 28, 
+        [error] 2025)  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x000001ABA3C73D50> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 243, in <module>
+        [error]     Cavite = Circulateur.modeler.create_cylinder(orientation = 'Z',
+        [error] AEDT API Error on create_cylinder
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "rayon_cavite", an error was found near character 11. 'rayon_cavite' is not a defined variable name in this context. cylinderparameters: 0mm is not a valid data 
+        [error] for radius, radius should be greater than 0!  (04:12:59 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     orientation = Z 
+        [error]     origin = [0, 0, 0] 
+        [error]     radius = rayon_cavite 
+        [error]     height = hauteur_cavite 
+        [error]     name = Cavite 
+        [error]     material = vacuum 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 251, in <module>
+        [error]     Circulateur.modeler.subtract(blank_list = "Substrat",
+        [error] AEDT API Error on subtract
+        [error] Last Electronics Desktop Message - [error] script macro error: selections: part with name cavite is not found!  (04:12:59 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     blank_list = Substrat 
+        [error]     tool_list = Cavite 
+        [error]     keep_originals = True 
+        [error] **************************************************************
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 4:18:32 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:18:56 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 64021. 
+        [info] Project Circulateur T Ferrite-Dielectrique has been created.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Parsing C:/Users/Norbert/Documents/GitHub/PyAEDT/Designs/Circulateur T Ferrite-Dielectrique/Circulateur T Ferrite-Dielectrique.aedt.
+        [info] File C:/Users/Norbert/Documents/GitHub/PyAEDT/Designs/Circulateur T Ferrite-Dielectrique/Circulateur T Ferrite-Dielectrique.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.03574633598327637
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 205, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "rayon_ferrite + diff_rayon_cavite", an error was found near character 14. 'rayon_ferrite' is not a defined variable name in this context. (04:19:10 pm  feb 28, 
+        [error] 2025)  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x000001ABA50419D0> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 243, in <module>
+        [error]     Cavite = Circulateur.modeler.create_cylinder(orientation = 'Z',
+        [error] AEDT API Error on create_cylinder
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "rayon_cavite", an error was found near character 11. 'rayon_cavite' is not a defined variable name in this context. cylinderparameters: 0mm is not a valid data 
+        [error] for radius, radius should be greater than 0!  (04:19:13 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     orientation = Z 
+        [error]     origin = [0, 0, 0] 
+        [error]     radius = rayon_cavite 
+        [error]     height = hauteur_cavite 
+        [error]     name = Cavite 
+        [error]     material = vacuum 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 251, in <module>
+        [error]     Circulateur.modeler.subtract(blank_list = "Substrat",
+        [error] AEDT API Error on subtract
+        [error] Last Electronics Desktop Message - [error] script macro error: selections: part with name cavite is not found!  (04:19:13 pm  feb 28, 2025)  
+        [error] Method arguments: 
+        [error]     blank_list = Substrat 
+        [error]     tool_list = Cavite 
+        [error]     keep_originals = True 
+        [error] **************************************************************
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 4:22:28 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:23:09 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 64406. 
+        [info] Project Circulateur T Ferrite-Dielectrique has been opened.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\1235657398.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate.py", line 205, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] unhandled input type to the design property or project variable. on set_variable  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x000001ABA83A58D0> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 4:27:38 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:28:06 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+Stopping Batch Run: 4:30:19 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:30:36 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+Stopping Batch Run: 4:32:49 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 5:00:29 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53173. 
+        [info] Project Circulateur T Ferrite-Dielectrique CPWG has been created.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Parsing C:/Users/Norbert/Documents/GitHub/PyAEDT/Designs/Circulateur T Ferrite-Dielectrique CPWG/Circulateur T Ferrite-Dielectrique CPWG.aedt.
+        [info] File C:/Users/Norbert/Documents/GitHub/PyAEDT/Designs/Circulateur T Ferrite-Dielectrique CPWG/Circulateur T Ferrite-Dielectrique CPWG.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.024289846420288086
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\2567157318.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate_CPWG.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate_cpwg.py", line 207, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] unhandled input type to the design property or project variable. on set_variable  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x000001ABA5507A10> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 5:01:51 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 5:02:14 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53260. 
+        [info] Project Circulateur T Ferrite-Dielectrique CPWG has been opened.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\2567157318.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate_CPWG.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate_cpwg.py", line 207, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] unhandled input type to the design property or project variable. on set_variable  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x000001ABAA8971D0> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 5:04:12 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 5:04:40 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53494. 
+        [info] Project Circulateur T Ferrite-Dielectrique CPWG has been opened.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\2567157318.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate_CPWG.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate_cpwg.py", line 207, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] unhandled input type to the design property or project variable. on set_variable  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x000001ABA7A0BD90> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 5:06:27 PM  Feb 28, 2025
+ 
+Ansys Electronics Desktop Version 2024.2.0, Build: 2024-05-23 02:23:50
+Location: C:\Program Files\AnsysEM\v242\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 5:07:02 PM  Feb 28, 2025
+Running as user : 3900X\Norbert
+Temp directory: C:\Users\Norbert\AppData\Local\Temp
+Project directory: C:\Users\Norbert\Documents\Ansoft
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53933. 
+        [info] Project Circulateur T Ferrite-Dielectrique CPWG has been opened.
+        [info] Added design 'Circulateur' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Dataset Nzm_Chen doesn't exist.
+        [info] Dataset Nzm_Chen created successfully.
+        [error] **************************************************************
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 198, in _run_module_as_main
+        [error]     return _run_code(code, main_globals, None,
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\runpy.py", line 88, in _run_code
+        [error]     exec(code, run_globals)
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 608, in run_forever
+        [error]     self._run_once()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\base_events.py", line 1936, in _run_once
+        [error]     handle._run()
+        [error]   File "C:\Users\Norbert\AppData\Local\spyder-6\envs\spyder-runtime\Lib\asyncio\events.py", line 84, in _run
+        [error]     self._context.run(self._callback, *self._args)
+        [error]   File "C:\Users\Norbert\AppData\Local\Temp\ipykernel_236\2567157318.py", line 1, in <module>
+        [error]     get_ipython().run_line_magic('runfile', 'C:/Users/Norbert/Documents/GitHub/PyAEDT/Circulateur_T_Dielectric_substrate_CPWG.py --wdir')
+        [error]   File "c:\users\norbert\documents\github\pyaedt\circulateur_t_dielectric_substrate_cpwg.py", line 207, in <module>
+        [error]     Circulateur["Nzm_Chen"] = Circulateur.import_dataset1d(input_file = str(Nzm_Chen_path), is_project_dataset = False)
+        [error] Unhandled input type to the design property or project variable. on set_variable
+        [error] Last Electronics Desktop Message - [error] unhandled input type to the design property or project variable. on set_variable  
+        [error] Method arguments: 
+        [error]     name = Nzm_Chen 
+        [error]     expression = <ansys.aedt.core.application.variables.DataSet object at 0x000001ABA9E43E90> 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: mon_ferrite
+        [info] Material has been added in Desktop.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Union of 11 objects has been executed.
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing bodies from Object Info
+        [info] Bodies Info Refreshed Elapsed time: 0m 0sec
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Boundary Wave Port 1 has been created.
+        [info] Boundary Wave Port 2 has been created.
+        [info] Boundary Wave Port 3 has been created.
+        [info] Linear step sweep Sweep has been correctly created
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 5:21:23 PM  Feb 28, 2025

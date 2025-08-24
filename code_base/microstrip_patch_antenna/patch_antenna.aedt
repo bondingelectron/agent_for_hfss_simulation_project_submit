@@ -1,0 +1,2948 @@
+$begin 'AnsoftProject'
+	Created='Sat Aug 16 23:27:08 2025'
+	Product='ElectronicsDesktop'
+	FileOwnedByWorkbench=false
+	$begin 'Desktop'
+		Version(2023, 1)
+		InfrastructureVersion(1, 0)
+		$begin 'FactoryHeader'
+			$begin 'geometry3deditor'
+				KernelVersion(2, 0)
+				ProjectContainsGeometry3D='1'
+			$end 'geometry3deditor'
+		$end 'FactoryHeader'
+	$end 'Desktop'
+	UsesAdvancedFeatures=false
+	NextUniqueID=0
+	MoveBackwards=false
+	$begin 'HFSSEnvironment'
+		Version(1, 0)
+	$end 'HFSSEnvironment'
+	$begin 'PlanarEMEnvironment'
+		Version(1, 0)
+	$end 'PlanarEMEnvironment'
+	$begin 'Q3DEnvironment'
+		Version(1, 0)
+	$end 'Q3DEnvironment'
+	$begin '2DExtractorEnvironment'
+		Version(1, 0)
+	$end '2DExtractorEnvironment'
+	$begin 'NexximEnvironment'
+		Version(1, 0)
+	$end 'NexximEnvironment'
+	$begin 'NexximNetlistEnvironment'
+		Version(1, 0)
+	$end 'NexximNetlistEnvironment'
+	$begin 'EmitEnvironment'
+		Version(1, 0)
+	$end 'EmitEnvironment'
+	$begin 'Maxwell3DEnvironment'
+		Version(1, 0)
+	$end 'Maxwell3DEnvironment'
+	$begin 'Maxwell2DEnvironment'
+		Version(1, 0)
+	$end 'Maxwell2DEnvironment'
+	$begin 'RMxprtEnvironment'
+		Version(1, 0)
+	$end 'RMxprtEnvironment'
+	$begin 'MaxCirEnvironment'
+		Version(1, 0)
+	$end 'MaxCirEnvironment'
+	$begin 'SimplorerEnvironment'
+		Version(1, 0)
+	$end 'SimplorerEnvironment'
+	$begin 'IcepakEnvironment'
+		Version(1, 0)
+	$end 'IcepakEnvironment'
+	$begin 'MechanicalEnvironment'
+		Version(1, 0)
+	$end 'MechanicalEnvironment'
+	$begin 'FilterDesignEnvironment'
+	$end 'FilterDesignEnvironment'
+	$begin 'SchematicEnvironment'
+		Version(1, 0)
+	$end 'SchematicEnvironment'
+	$begin 'geometry3deditor'
+		Version(1, 0)
+	$end 'geometry3deditor'
+	ReadVersion=11
+	$begin 'DesignMgrEnvironment'
+		CompInstCounter=1
+		GPortCounter=0
+		NetCounter=0
+		Alias('Ieee;Simplorer Elements\\Ieee', 'Std;Simplorer Elements\\Std', 'Basic_VHDLAMS;Simplorer Elements\\Basic Elements VHDLAMS\\Basic Elements VHDLAMS', 'Digital_Elements;Simplorer Elements\\Digital Elements\\Digital Elements', 'Transformations;Simplorer Elements\\Tools\\Transformations\\Transformations', 'HEV_VHDLAMS;Simplorer Elements\\HEV VHDLAMS\\HEV VHDLAMS', 'automotive_vda;Simplorer Elements\\VDALibs VHDLAMS\\automotive_vda', 'example_boardnet;Simplorer Elements\\VDALibs VHDLAMS\\example_boardnet', 'example_ecar;Simplorer Elements\\VDALibs VHDLAMS\\example_ecar', 'fundamentals_vda;Simplorer Elements\\VDALibs VHDLAMS\\fundamentals_vda', 'hybrid_emc_vda;Simplorer Elements\\VDALibs VHDLAMS\\hybrid_emc_vda', 'megma;Simplorer Elements\\VDALibs VHDLAMS\\megma', 'modelica_rotational;Simplorer Elements\\VDALibs VHDLAMS\\modelica_rotational', 'modelica_thermal;Simplorer Elements\\VDALibs VHDLAMS\\modelica_thermal', 'modelica_translational;Simplorer Elements\\VDALibs VHDLAMS\\modelica_translational', 'spice2vhd;Simplorer Elements\\VDALibs VHDLAMS\\spice2vhd', 'spice2vhd_devices;Simplorer Elements\\VDALibs VHDLAMS\\spice2vhd_devices', 'aircraft_electrical_vhdlams;Simplorer Elements\\Aircraft Electrical VHDLAMS\\Aircraft Electrical VHDLAMS', 'power_system_vhdlams;Simplorer Elements\\Power System VHDLAMS\\Power System VHDLAMS')
+	$end 'DesignMgrEnvironment'
+	$begin 'ProjectDatasets'
+		NextUniqueID=0
+		MoveBackwards=false
+		DatasetType='ProjectDatasetType'
+		$begin 'DatasetDefinitions'
+		$end 'DatasetDefinitions'
+	$end 'ProjectDatasets'
+	$begin 'GlobalVariables'
+		VariableProp('$cloned_copper_permittivity', 'UD', '', '1', oa(i=false, int=false, Min='0.5', Max='1.5', MinStep='0.01', MaxStep='0.1', MinFocus='0.5', MaxFocus='1.5', UseManufacturableValues='false', Level='[0.5: 1.5]'), sa(i=false, int=false, Min='0.5', Max='1.5', IDisp='0.1'), ta(i=false, int=false, Step='0.1', Min='0.5', Max='1.5'))
+		VariableProp('$cloned_copper_permeability', 'UD', '', '0.999991', oa(i=false, int=false, Min='0.4999955', Max='1.4999865', MinStep='0.00999991', MaxStep='0.0999991', MinFocus='0.4999955', MaxFocus='1.4999865', UseManufacturableValues='false', Level='[0.4999955: 1.4999865]'), sa(i=false, int=false, Min='0.4999955', Max='1.4999865', IDisp='0.0999991'), ta(i=false, int=false, Step='0.0999991', Min='0.4999955', Max='1.4999865'))
+		VariableProp('$cloned_copper_conductivity', 'UD', '', '58000000', oa(i=false, int=false, Min='29000000', Max='87000000', MinStep='580000', MaxStep='5800000', MinFocus='29000000', MaxFocus='87000000', UseManufacturableValues='false', Level='[29000000: 87000000]'), sa(i=false, int=false, Min='29000000', Max='87000000', IDisp='5800000'), ta(i=false, int=false, Step='5800000', Min='29000000', Max='87000000'))
+		VariableProp('$cloned_copper_dielectric_loss_tangent', 'UD', '', '0', oa(i=false, int=false, Min='-1', Max='1', MinStep='0.02', MaxStep='0.2', MinFocus='-1', MaxFocus='1', UseManufacturableValues='false', Level='[-1: 1]'), sa(i=false, int=false, Min='-1', Max='1', IDisp='0.2'), ta(i=false, int=false, Step='0.2', Min='-1', Max='1'))
+		VariableProp('$cloned_copper_magnetic_loss_tangent', 'UD', '', '0', oa(i=false, int=false, Min='-1', Max='1', MinStep='0.02', MaxStep='0.2', MinFocus='-1', MaxFocus='1', UseManufacturableValues='false', Level='[-1: 1]'), sa(i=false, int=false, Min='-1', Max='1', IDisp='0.2'), ta(i=false, int=false, Step='0.2', Min='-1', Max='1'))
+		VariableProp('$cloned_air_permittivity', 'UD', '', '1.0006', oa(i=false, int=false, Min='0.5003', Max='1.5009', MinStep='0.010006', MaxStep='0.10006', MinFocus='0.5003', MaxFocus='1.5009', UseManufacturableValues='false', Level='[0.5003: 1.5009]'), sa(i=false, int=false, Min='0.5003', Max='1.5009', IDisp='0.10006'), ta(i=false, int=false, Step='0.10006', Min='0.5003', Max='1.5009'))
+		VariableProp('$cloned_air_permeability', 'UD', '', '1.0000004', oa(i=false, int=false, Min='0.5000002', Max='1.5000006', MinStep='0.010000004', MaxStep='0.10000004', MinFocus='0.5000002', MaxFocus='1.5000006', UseManufacturableValues='false', Level='[0.5000002: 1.5000006]'), sa(i=false, int=false, Min='0.5000002', Max='1.5000006', IDisp='0.10000004'), ta(i=false, int=false, Step='0.10000004', Min='0.5000002', Max='1.5000006'))
+		VariableProp('$cloned_air_conductivity', 'UD', '', '0', oa(i=false, int=false, Min='-1', Max='1', MinStep='0.02', MaxStep='0.2', MinFocus='-1', MaxFocus='1', UseManufacturableValues='false', Level='[-1: 1]'), sa(i=false, int=false, Min='-1', Max='1', IDisp='0.2'), ta(i=false, int=false, Step='0.2', Min='-1', Max='1'))
+		VariableProp('$cloned_air_dielectric_loss_tangent', 'UD', '', '0', oa(i=false, int=false, Min='-1', Max='1', MinStep='0.02', MaxStep='0.2', MinFocus='-1', MaxFocus='1', UseManufacturableValues='false', Level='[-1: 1]'), sa(i=false, int=false, Min='-1', Max='1', IDisp='0.2'), ta(i=false, int=false, Step='0.2', Min='-1', Max='1'))
+		VariableProp('$cloned_air_magnetic_loss_tangent', 'UD', '', '0', oa(i=false, int=false, Min='-1', Max='1', MinStep='0.02', MaxStep='0.2', MinFocus='-1', MaxFocus='1', UseManufacturableValues='false', Level='[-1: 1]'), sa(i=false, int=false, Min='-1', Max='1', IDisp='0.2'), ta(i=false, int=false, Step='0.2', Min='-1', Max='1'))
+		VariableProp('$cloned_FR4_epoxy_permittivity', 'UD', '', '4.4', oa(i=false, int=false, Min='2.2', Max='6.6', MinStep='0.044', MaxStep='0.44', MinFocus='2.2', MaxFocus='6.6', UseManufacturableValues='false', Level='[2.2: 6.6]'), sa(i=false, int=false, Min='2.2', Max='6.6', IDisp='0.44'), ta(i=false, int=false, Step='0.44', Min='2.2', Max='6.6'))
+		VariableProp('$cloned_FR4_epoxy_permeability', 'UD', '', '1', oa(i=false, int=false, Min='0.5', Max='1.5', MinStep='0.01', MaxStep='0.1', MinFocus='0.5', MaxFocus='1.5', UseManufacturableValues='false', Level='[0.5: 1.5]'), sa(i=false, int=false, Min='0.5', Max='1.5', IDisp='0.1'), ta(i=false, int=false, Step='0.1', Min='0.5', Max='1.5'))
+		VariableProp('$cloned_FR4_epoxy_conductivity', 'UD', '', '0', oa(i=false, int=false, Min='-1', Max='1', MinStep='0.02', MaxStep='0.2', MinFocus='-1', MaxFocus='1', UseManufacturableValues='false', Level='[-1: 1]'), sa(i=false, int=false, Min='-1', Max='1', IDisp='0.2'), ta(i=false, int=false, Step='0.2', Min='-1', Max='1'))
+		VariableProp('$cloned_FR4_epoxy_dielectric_loss_tangent', 'UD', '', '0.02', oa(i=false, int=false, Min='0.01', Max='0.03', MinStep='0.0002', MaxStep='0.002', MinFocus='0.01', MaxFocus='0.03', UseManufacturableValues='false', Level='[0.01: 0.03]'), sa(i=false, int=false, Min='0.01', Max='0.03', IDisp='0.002'), ta(i=false, int=false, Step='0.002', Min='0.01', Max='0.03'))
+		VariableProp('$cloned_FR4_epoxy_magnetic_loss_tangent', 'UD', '', '0', oa(i=false, int=false, Min='-1', Max='1', MinStep='0.02', MaxStep='0.2', MinFocus='-1', MaxFocus='1', UseManufacturableValues='false', Level='[-1: 1]'), sa(i=false, int=false, Min='-1', Max='1', IDisp='0.2'), ta(i=false, int=false, Step='0.2', Min='-1', Max='1'))
+	$end 'GlobalVariables'
+	VariableOrders[15: '$cloned_copper_permittivity', '$cloned_copper_permeability', '$cloned_copper_conductivity', '$cloned_copper_dielectric_loss_tangent', '$cloned_copper_magnetic_loss_tangent', '$cloned_air_permittivity', '$cloned_air_permeability', '$cloned_air_conductivity', '$cloned_air_dielectric_loss_tangent', '$cloned_air_magnetic_loss_tangent', '$cloned_FR4_epoxy_permittivity', '$cloned_FR4_epoxy_permeability', '$cloned_FR4_epoxy_conductivity', '$cloned_FR4_epoxy_dielectric_loss_tangent', '$cloned_FR4_epoxy_magnetic_loss_tangent']
+	$begin 'Definitions'
+		$begin 'Folders'
+			Definitions(1604, 10000, 1, 1, 0, false, false)
+			Materials(1604, 9500, 9, 2, 1, false, false)
+			'Surface Materials'(1604, 9501, 33503, 3, 1, false, false)
+			Scripts(1604, 9502, 33500, 4, 1, false, false)
+			Padstacks(1604, 9003, 12, 105, 1, false, false)
+			Symbols(1604, 9001, 10, 103, 1, false, false)
+			Footprints(1604, 9002, 11, 104, 1, false, false)
+			Bondwires(1604, 9006, 12, 108, 1, false, false)
+			Components(1604, 9000, 8, 102, 1, false, false)
+			Models(1604, 9004, 13, 106, 1, false, false)
+			Packages(1604, 9005, 33502, 107, 1, false, false)
+		$end 'Folders'
+		$begin 'Materials'
+			$begin 'vacuum'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=230
+						Green=230
+						Blue=230
+						Transparency=0.949999988079071
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permittivity='1'
+				ModTime=1499970477
+				Library='Materials'
+				LibLocation='SysLibrary'
+				ModSinceLib=false
+			$end 'vacuum'
+			$begin 'copper'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic', 'Thermal', 'Structural')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=242
+						Green=140
+						Blue=102
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permeability='0.999991'
+				conductivity='58000000'
+				thermal_conductivity='400'
+				mass_density='8933'
+				specific_heat='385'
+				youngs_modulus='120000000000'
+				poissons_ratio='0.38'
+				thermal_expansion_coefficient='1.77e-05'
+				ModTime=1499970477
+				Library='Materials'
+				LibLocation='SysLibrary'
+				ModSinceLib=false
+			$end 'copper'
+			$begin 'cloned_copper'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic', 'Thermal', 'Structural')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=242
+						Green=140
+						Blue=102
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permittivity='$cloned_copper_permittivity'
+				permeability='$cloned_copper_permeability'
+				conductivity='$cloned_copper_conductivity'
+				dielectric_loss_tangent='$cloned_copper_dielectric_loss_tangent'
+				magnetic_loss_tangent='$cloned_copper_magnetic_loss_tangent'
+				thermal_conductivity='400'
+				mass_density='8933'
+				specific_heat='385'
+				youngs_modulus='120000000000'
+				poissons_ratio='0.38'
+				thermal_expansion_coefficient='1.77e-05'
+				diffusivity='0.8'
+				molecular_mass='0'
+				viscosity='0'
+				ModTime=1755358029
+				Library=''
+				LibLocation='Project'
+				ModSinceLib=false
+			$end 'cloned_copper'
+			$begin 'air'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic', 'Thermal')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=230
+						Green=230
+						Blue=230
+						Transparency=0.949999988079071
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permittivity='1.0006'
+				permeability='1.0000004'
+				thermal_conductivity='0.0261'
+				mass_density='1.1614'
+				specific_heat='1005'
+				thermal_expansion_coefficient='0.00333'
+				$begin 'thermal_material_type'
+					property_type='ChoiceProperty'
+					Choice='Fluid'
+				$end 'thermal_material_type'
+				diffusivity='2.88e-05'
+				molecular_mass='0.028966'
+				viscosity='1.84e-05'
+				material_refractive_index='1.000293'
+				$begin 'clarity_type'
+					property_type='ChoiceProperty'
+					Choice='Transparent'
+				$end 'clarity_type'
+				ModTime=1592011950
+				Library='Materials'
+				LibLocation='SysLibrary'
+				ModSinceLib=false
+			$end 'air'
+			$begin 'cloned_air'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic', 'Thermal')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=230
+						Green=230
+						Blue=230
+						Transparency=0.949999988079071
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permittivity='$cloned_air_permittivity'
+				permeability='$cloned_air_permeability'
+				conductivity='$cloned_air_conductivity'
+				dielectric_loss_tangent='$cloned_air_dielectric_loss_tangent'
+				magnetic_loss_tangent='$cloned_air_magnetic_loss_tangent'
+				thermal_conductivity='0.0261'
+				mass_density='1.1614'
+				specific_heat='1005'
+				youngs_modulus='0'
+				poissons_ratio='0'
+				thermal_expansion_coefficient='0.00333'
+				$begin 'thermal_material_type'
+					property_type='ChoiceProperty'
+					Choice='Fluid'
+				$end 'thermal_material_type'
+				diffusivity='2.88e-05'
+				molecular_mass='0.028966'
+				viscosity='1.84e-05'
+				material_refractive_index='1.000293'
+				$begin 'clarity_type'
+					property_type='ChoiceProperty'
+					Choice='Transparent'
+				$end 'clarity_type'
+				ModTime=1755358029
+				Library=''
+				LibLocation='Project'
+				ModSinceLib=false
+			$end 'cloned_air'
+			$begin 'FR4_epoxy'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic', 'Thermal', 'Structural')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=27
+						Green=110
+						Blue=76
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permittivity='4.4'
+				dielectric_loss_tangent='0.02'
+				thermal_conductivity='0.294'
+				mass_density='1900'
+				specific_heat='1150'
+				youngs_modulus='11000000000'
+				poissons_ratio='0.28'
+				thermal_expansion_coefficient='1.5e-05'
+				ModTime=1499970477
+				Library='Materials'
+				LibLocation='SysLibrary'
+				ModSinceLib=false
+			$end 'FR4_epoxy'
+			$begin 'cloned_FR4_epoxy'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic', 'Thermal', 'Structural')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=27
+						Green=110
+						Blue=76
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				permittivity='$cloned_FR4_epoxy_permittivity'
+				permeability='$cloned_FR4_epoxy_permeability'
+				conductivity='$cloned_FR4_epoxy_conductivity'
+				dielectric_loss_tangent='$cloned_FR4_epoxy_dielectric_loss_tangent'
+				magnetic_loss_tangent='$cloned_FR4_epoxy_magnetic_loss_tangent'
+				thermal_conductivity='0.294'
+				mass_density='1900'
+				specific_heat='1150'
+				youngs_modulus='11000000000'
+				poissons_ratio='0.28'
+				thermal_expansion_coefficient='1.5e-05'
+				diffusivity='0.8'
+				molecular_mass='0'
+				viscosity='0'
+				ModTime=1755358029
+				Library=''
+				LibLocation='Project'
+				ModSinceLib=false
+			$end 'cloned_FR4_epoxy'
+			$begin 'pec'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=1
+				$begin 'PhysicsTypes'
+					set('Electromagnetic')
+				$end 'PhysicsTypes'
+				$begin 'AttachedData'
+					$begin 'MatAppearanceData'
+						property_data='appearance_data'
+						Red=247
+						Green=242
+						Blue=232
+					$end 'MatAppearanceData'
+				$end 'AttachedData'
+				conductivity='1e+30'
+				ModTime=1499970477
+				Library='Materials'
+				LibLocation='SysLibrary'
+				ModSinceLib=false
+			$end 'pec'
+		$end 'Materials'
+		$begin 'SurfaceMaterials'
+			$begin 'Steel-oxidised-surface'
+				CoordinateSystemType='Cartesian'
+				BulkOrSurfaceType=2
+				$begin 'PhysicsTypes'
+					set('Thermal')
+				$end 'PhysicsTypes'
+				surface_emissivity='0.8'
+				ModTime=1461288057
+				Library='SurfaceMaterials'
+				LibLocation='SysLibrary'
+				ModSinceLib=false
+			$end 'Steel-oxidised-surface'
+		$end 'SurfaceMaterials'
+		$begin 'Scripts'
+		$end 'Scripts'
+		$begin 'Symbols'
+			$begin 'HFSS_TLR'
+				ModTime=1755358028
+				Library=''
+				ModSinceLib=false
+				LibLocation='Project'
+				HighestLevel=1
+				Normalize=true
+				InitialLevels(0, 1)
+				$begin 'Graphics'
+					Rect(0, 0, 0, 0, 0.00254, 0.00254, 0.00508, 0.00508, 0, 0, 0)
+					Rect(0, 1, 0, 0, 0.000423333333333333, 0.00254, 0.000423333333333333, 0.000423333333333334, 0, 0, 0)
+				$end 'Graphics'
+			$end 'HFSS_TLR'
+		$end 'Symbols'
+		$begin 'DefInfo'
+			HFSS_TLR(1002, 0, 0, 0, '', 1755358028, '', 'HFSS_TLR', '', '', '', '', '', 'Design.bmp', '', 'Project', '', '', 1755358028, '', 0, 0)
+		$end 'DefInfo'
+		$begin 'Compdefs'
+			$begin 'HFSS_TLR'
+				Library=''
+				CircuitEnv=0
+				Refbase='U'
+				NumParts=1
+				ModSinceLib=true
+				$begin 'Properties'
+					TextProp('Representation', 'SRD', '', 'HFSS_TLR')
+					TextProp('Owner', 'SRD', '', 'HFSS')
+				$end 'Properties'
+				CompExtID=6
+				$begin 'Parameters'
+					MenuProp('CoSimulator', 'D', '', 'DefaultNetlist', 0)
+					ButtonProp('CosimDefinition', 'D', '', '', 'Edit', 40501, ButtonPropClientData())
+				$end 'Parameters'
+				$begin 'CosimDefinitions'
+					$begin 'CosimDefinition'
+						CosimulatorType=4
+						CosimDefName='DefaultNetlist'
+						IsDefinition=true
+						Connect=true
+						Data()
+						GRef()
+					$end 'CosimDefinition'
+					DefaultCosim='DefaultNetlist'
+				$end 'CosimDefinitions'
+			$end 'HFSS_TLR'
+		$end 'Compdefs'
+	$end 'Definitions'
+	DesignIDServer=2
+	MoveBackwards=false
+	$begin 'HFSSModel'
+		RepRewriteV2=true
+		Name='HFSS_TLR'
+		DesignID=0
+		'Use Advanced DC Extrapolation'=false
+		'Use Power S'=false
+		'Export After Simulation'=false
+		'Allow Material Override'=false
+		'Calculate Lossy Dielectrics'=false
+		'Perform Minimal validation'=false
+		$begin 'TemperatureSettings'
+			IncludeTemperatureDependence=false
+			EnableFeedback=false
+			Temperatures(221, '22cel', 267, '22cel', 289, '22cel')
+		$end 'TemperatureSettings'
+		ObjsEnabledForDeformation()
+		'Port Validation Settings'='Standard'
+		'Save Adaptive support files'=false
+		SolutionType='HFSS Modal Network'
+		$begin 'DrivenOptions'
+			AutoOpen=false
+		$end 'DrivenOptions'
+		MaterialDensity=1
+		MassOfTissue=1
+		VoxelSize=1
+		TissueObjectList=-1
+		AverageSarMethod=0
+		UseAutoDCThickness=true
+		HaveZwaveSupport=true
+		DCThicknessObjects(6, '"<Effective>"', 97, '"<Effective>"', 249, '"<Effective>"', 258, '"<Effective>"')
+		$begin 'OutputVariable'
+			NextUniqueID=0
+			MoveBackwards=false
+		$end 'OutputVariable'
+		$begin 'CableSetup'
+			$begin 'CableManager'
+				CableNextUniqueID=1000
+				MoveBackwards=false
+				Version(1, 0)
+				$begin 'TDSources'
+				$end 'TDSources'
+				$begin 'Definitions'
+				$end 'Definitions'
+				$begin 'Harneses'
+				$end 'Harneses'
+				$begin 'HarnResults'
+				$end 'HarnResults'
+			$end 'CableManager'
+		$end 'CableSetup'
+		$begin 'ModelSetup'
+			$begin 'DesignDatasets'
+				NextUniqueID=0
+				MoveBackwards=false
+				DatasetType='DesignDatasetType'
+				$begin 'DatasetDefinitions'
+				$end 'DatasetDefinitions'
+			$end 'DesignDatasets'
+			$begin 'Properties'
+				VariableProp('layer_1_position', 'UD', '', '0mm', oa(i=false, int=false, Min='-1mm', Max='1mm', MinStep='0.02mm', MaxStep='0.2mm', MinFocus='-1mm', MaxFocus='1mm', UseManufacturableValues='false', Level='[-1: 1] mm'), sa(i=false, int=false, Min='-1mm', Max='1mm', IDisp='0.2mm'), ta(i=false, int=false, Step='0.2mm', Min='-1mm', Max='1mm'))
+				VariableProp('dielectric_x_position', 'UD', '', 'Patch_Antenna_position_x - Patch_Antenna_length * 0.25', oa(i=false, int=false, Min='-1mm', Max='1mm', MinStep='0.02mm', MaxStep='0.2mm', MinFocus='-1mm', MaxFocus='1mm', UseManufacturableValues='false', Level='[-1: 1] mm'), sa(i=false, int=false, Min='-1mm', Max='1mm', IDisp='0.2mm'), ta(i=false, int=false, Step='0.2mm', Min='-1mm', Max='1mm'))
+				VariableProp('dielectric_y_position', 'UD', '', 'Patch_Antenna_position_y - Patch_Antenna_width * (0.5 + 0.25)', oa(i=false, int=false, Min='-1mm', Max='1mm', MinStep='0.02mm', MaxStep='0.2mm', MinFocus='-1mm', MaxFocus='1mm', UseManufacturableValues='false', Level='[-1: 1] mm'), sa(i=false, int=false, Min='-1mm', Max='1mm', IDisp='0.2mm'), ta(i=false, int=false, Step='0.2mm', Min='-1mm', Max='1mm'))
+				VariableProp('dielectric_width', 'UD', '', 'Patch_Antenna_width * (1 + 0.25 * 2)', oa(i=false, int=false, Min='500mm', Max='1500mm', MinStep='10mm', MaxStep='100mm', MinFocus='500mm', MaxFocus='1500mm', UseManufacturableValues='false', Level='[500: 1500] mm'), sa(i=false, int=false, Min='500mm', Max='1500mm', IDisp='100mm'), ta(i=false, int=false, Step='100mm', Min='500mm', Max='1500mm'))
+				VariableProp('dielectric_length', 'UD', '', 'Patch_Antenna_length * (1 + 0.25 * 2)', oa(i=false, int=false, Min='500mm', Max='1500mm', MinStep='10mm', MaxStep='100mm', MinFocus='500mm', MaxFocus='1500mm', UseManufacturableValues='false', Level='[500: 1500] mm'), sa(i=false, int=false, Min='500mm', Max='1500mm', IDisp='100mm'), ta(i=false, int=false, Step='100mm', Min='500mm', Max='1500mm'))
+				VariableProp('StackUp_End', 'UD', '', 'layer_signal_position + signal_thickness')
+				VariableProp('StackUp_Thickness', 'UD', '', 'StackUp_End-layer_1_position')
+				VariableProp('layer_ground_position', 'UD', '', 'layer_1_position', oa(i=false, int=false, Min='-1mm', Max='1mm', MinStep='0.02mm', MaxStep='0.2mm', MinFocus='-1mm', MaxFocus='1mm', UseManufacturableValues='false', Level='[-1: 1] mm'), sa(i=false, int=false, Min='-1mm', Max='1mm', IDisp='0.2mm'), ta(i=false, int=false, Step='0.2mm', Min='-1mm', Max='1mm'))
+				VariableProp('ground_thickness', 'UD', '', '0.035mm', oa(i=false, int=false, Min='0.0175mm', Max='0.0525mm', MinStep='0.00035mm', MaxStep='0.0035mm', MinFocus='0.0175mm', MaxFocus='0.0525mm', UseManufacturableValues='false', Level='[0.0175: 0.0525] mm'), sa(i=false, int=false, Min='0.0175mm', Max='0.0525mm', IDisp='0.0035mm'), ta(i=false, int=false, Step='0.0035mm', Min='0.0175mm', Max='0.0525mm'))
+				VariableProp('layer_dielectric_position', 'UD', '', 'layer_ground_position + ground_thickness', oa(i=false, int=false, Min='-1mm', Max='1mm', MinStep='0.02mm', MaxStep='0.2mm', MinFocus='-1mm', MaxFocus='1mm', UseManufacturableValues='false', Level='[-1: 1] mm'), sa(i=false, int=false, Min='-1mm', Max='1mm', IDisp='0.2mm'), ta(i=false, int=false, Step='0.2mm', Min='-1mm', Max='1mm'))
+				VariableProp('dielectric_thickness', 'UD', '', '1.6mm', oa(i=false, int=false, Min='0.8mm', Max='2.4mm', MinStep='0.016mm', MaxStep='0.16mm', MinFocus='0.8mm', MaxFocus='2.4mm', UseManufacturableValues='false', Level='[0.8: 2.4] mm'), sa(i=false, int=false, Min='0.8mm', Max='2.4mm', IDisp='0.16mm'), ta(i=false, int=false, Step='0.16mm', Min='0.8mm', Max='2.4mm'))
+				VariableProp('layer_signal_position', 'UD', '', 'layer_dielectric_position + dielectric_thickness', oa(i=false, int=false, Min='-1mm', Max='1mm', MinStep='0.02mm', MaxStep='0.2mm', MinFocus='-1mm', MaxFocus='1mm', UseManufacturableValues='false', Level='[-1: 1] mm'), sa(i=false, int=false, Min='-1mm', Max='1mm', IDisp='0.2mm'), ta(i=false, int=false, Step='0.2mm', Min='-1mm', Max='1mm'))
+				VariableProp('signal_thickness', 'UD', '', '0.035mm', oa(i=false, int=false, Min='0.0175mm', Max='0.0525mm', MinStep='0.00035mm', MaxStep='0.0035mm', MinFocus='0.0175mm', MaxFocus='0.0525mm', UseManufacturableValues='false', Level='[0.0175: 0.0525] mm'), sa(i=false, int=false, Min='0.0175mm', Max='0.0525mm', IDisp='0.0035mm'), ta(i=false, int=false, Step='0.0035mm', Min='0.0175mm', Max='0.0525mm'))
+				VariableProp('Patch_Antenna_frequency', 'UD', '', '2400000000Hz', oa(i=false, int=false, Min='1200000000Hz', Max='3600000000Hz', MinStep='24000000Hz', MaxStep='240000000Hz', MinFocus='1200000000Hz', MaxFocus='3600000000Hz', UseManufacturableValues='false', Level='[1200000000: 3600000000] Hz'), sa(i=false, int=false, Min='1200000000Hz', Max='3600000000Hz', IDisp='240000000Hz'), ta(i=false, int=false, Step='240000000Hz', Min='1200000000Hz', Max='3600000000Hz'))
+				VariableProp('Patch_Antenna_width', 'UD', '', '40mm', oa(i=false, int=false, Min='20mm', Max='60mm', MinStep='0.4mm', MaxStep='4mm', MinFocus='20mm', MaxFocus='60mm', UseManufacturableValues='false', Level='[20: 60] mm'), sa(i=false, int=false, Min='20mm', Max='60mm', IDisp='4mm'), ta(i=false, int=false, Step='4mm', Min='20mm', Max='60mm'))
+				VariableProp('Patch_Antenna_position_x', 'UD', '', '0mm', oa(i=false, int=false, Min='-1mm', Max='1mm', MinStep='0.02mm', MaxStep='0.2mm', MinFocus='-1mm', MaxFocus='1mm', UseManufacturableValues='false', Level='[-1: 1] mm'), sa(i=false, int=false, Min='-1mm', Max='1mm', IDisp='0.2mm'), ta(i=false, int=false, Step='0.2mm', Min='-1mm', Max='1mm'))
+				VariableProp('Patch_Antenna_position_y', 'UD', '', '0mm', oa(i=false, int=false, Min='-1mm', Max='1mm', MinStep='0.02mm', MaxStep='0.2mm', MinFocus='-1mm', MaxFocus='1mm', UseManufacturableValues='false', Level='[-1: 1] mm'), sa(i=false, int=false, Min='-1mm', Max='1mm', IDisp='0.2mm'), ta(i=false, int=false, Step='0.2mm', Min='-1mm', Max='1mm'))
+				VariableProp('Patch_Antenna_permittivity', 'UD', '', '$cloned_FR4_epoxy_permittivity')
+				VariableProp('Patch_Antenna_length', 'UD', '', '32mm', oa(i=false, int=false, Min='16mm', Max='48mm', MinStep='0.32mm', MaxStep='3.2mm', MinFocus='16mm', MaxFocus='48mm', UseManufacturableValues='false', Level='[16: 48] mm'), sa(i=false, int=false, Min='16mm', Max='48mm', IDisp='3.2mm'), ta(i=false, int=false, Step='3.2mm', Min='16mm', Max='48mm'))
+				VariableProp('Patch_Antenna_eff_permittivity', 'UD', '', '(Patch_Antenna_permittivity+ 1)/2 + (Patch_Antenna_permittivity- 1)/(2 * sqrt(1 + 12 * dielectric_thickness/Patch_Antenna_width))')
+				VariableProp('Patch_Antenna_wave_length', 'UD', '', 'c0 * 1000/(Patch_Antenna_frequency* sqrt(Patch_Antenna_eff_permittivity)) mm')
+				VariableProp('Patch_Antenna_impedance_l_w', 'UD', '', '45 * (Patch_Antenna_wave_length/Patch_Antenna_width* sqrt(Patch_Antenna_eff_permittivity)) ** 2')
+				VariableProp('Patch_Antenna_impedance_w_l', 'UD', '', '60 * Patch_Antenna_wave_length/Patch_Antenna_width* sqrt(Patch_Antenna_eff_permittivity)')
+				VariableProp('Patch_Antenna_impedance_bal', 'UD', '', '90 *Patch_Antenna_permittivity**2/(Patch_Antenna_permittivity - 1) * Patch_Antenna_length/Patch_Antenna_width')
+				VariableProp('probe_x_rel', 'UD', '', '0.3', oa(i=false, int=false, Min='0.15', Max='0.45', MinStep='0.003', MaxStep='0.03', MinFocus='0.15', MaxFocus='0.45', UseManufacturableValues='false', Level='[0.15: 0.45]'), sa(i=false, int=false, Min='0.15', Max='0.45', IDisp='0.03'), ta(i=false, int=false, Step='0.03', Min='0.15', Max='0.45'))
+				VariableProp('probe_y_rel', 'UD', '', '0', oa(i=false, int=false, Min='-1', Max='1', MinStep='0.02', MaxStep='0.2', MinFocus='-1', MaxFocus='1', UseManufacturableValues='false', Level='[-1: 1]'), sa(i=false, int=false, Min='-1', Max='1', IDisp='0.2'), ta(i=false, int=false, Step='0.2', Min='-1', Max='1'))
+			$end 'Properties'
+			VariableOrders[26: 'layer_1_position', 'dielectric_x_position', 'dielectric_y_position', 'dielectric_width', 'dielectric_length', 'StackUp_End', 'StackUp_Thickness', 'layer_ground_position', 'ground_thickness', 'layer_dielectric_position', 'dielectric_thickness', 'layer_signal_position', 'signal_thickness', 'Patch_Antenna_frequency', 'Patch_Antenna_width', 'Patch_Antenna_position_x', 'Patch_Antenna_position_y', 'Patch_Antenna_permittivity', 'Patch_Antenna_length', 'Patch_Antenna_eff_permittivity', 'Patch_Antenna_wave_length', 'Patch_Antenna_impedance_l_w', 'Patch_Antenna_impedance_w_l', 'Patch_Antenna_impedance_bal', 'probe_x_rel', 'probe_y_rel']
+			$begin 'Editor3D Doc Preferences'
+				'Plane Background'=true
+				BackgroundColor1=16777215
+				BackgroundColor2=0
+				'Need Lights'=true
+				'Ambient Light'=8355711
+				'Num Lights'=1
+				Light0[4: 16777215, 0.75, -0.150000005960464, -0.629999995231628]
+				Ver=2
+			$end 'Editor3D Doc Preferences'
+			SnapMode=31
+			WorkingCS=1
+			$begin 'GeometryCore'
+				BlockVersionID=3
+				DataVersion=8
+				NativeKernel='PARASOLID'
+				NativeKernelVersionID=23
+				Units='mm'
+				ModelExtents=10000
+				InstanceID=-1
+				$begin 'ValidationOptions'
+					EntityCheckLevel='Strict'
+					IgnoreUnclassifiedObjects=false
+					SkipIntersectionChecks=false
+				$end 'ValidationOptions'
+				ContainsGeomLinkUDM=false
+				$begin 'GeometryOperations'
+					BlockVersionID=2
+					$begin 'AnsoftRangedIDServerManager'
+						$begin 'AnsoftRangedIDServer'
+							IDServerObjectTypeID=0
+							IDServerRangeMin=0
+							IDServerRangeMax=2146483647
+							NextUniqueID=304
+							MoveBackwards=false
+						$end 'AnsoftRangedIDServer'
+						$begin 'AnsoftRangedIDServer'
+							IDServerObjectTypeID=1
+							IDServerRangeMin=2146483648
+							IDServerRangeMax=2146485547
+							NextUniqueID=2146483654
+							MoveBackwards=false
+						$end 'AnsoftRangedIDServer'
+					$end 'AnsoftRangedIDServerManager'
+					StartBackGroundFaceID=2146483648
+					$begin 'CoordinateSystems'
+						$begin 'Operation'
+							OperationType='CreateRelativeCoordinateSystem'
+							ID=92
+							ReferenceCoordSystemID=1
+							$begin 'RelativeCSParameters'
+								KernelVersion=23
+								Mode='Axis/Position'
+								OriginX='Patch_Antenna_position_x'
+								OriginY='Patch_Antenna_position_y'
+								OriginZ='layer_signal_position'
+								XAxisXvec='1mm'
+								XAxisYvec='0mm'
+								XAxisZvec='0mm'
+								YAxisXvec='0mm'
+								YAxisYvec='1mm'
+								YAxisZvec='0mm'
+							$end 'RelativeCSParameters'
+							ParentPartID=-1
+							ReferenceUDMID=-1
+							$begin 'Attributes'
+								Name='Patch_Antenna_CS'
+								UDMId=-1
+							$end 'Attributes'
+							$begin 'Operations'
+							$end 'Operations'
+							XYPlaneID=93
+						$end 'Operation'
+					$end 'CoordinateSystems'
+					$begin 'OperandCSs'
+					$end 'OperandCSs'
+					$begin 'SubModelDefinitions'
+					$end 'SubModelDefinitions'
+					$begin 'Groups'
+						$begin 'Group'
+							GroupID=33
+							$begin 'Attributes'
+								Name='Layer_ground'
+								ParentGroupID=-1
+							$end 'Attributes'
+						$end 'Group'
+						$begin 'Group'
+							GroupID=62
+							$begin 'Attributes'
+								Name='Layer_dielectric'
+								ParentGroupID=-1
+							$end 'Attributes'
+						$end 'Group'
+						$begin 'Group'
+							GroupID=91
+							$begin 'Attributes'
+								Name='Layer_signal'
+								ParentGroupID=-1
+							$end 'Attributes'
+						$end 'Group'
+					$end 'Groups'
+					$begin 'UserDefinedModels'
+					$end 'UserDefinedModels'
+					$begin 'OperandUserDefinedModels'
+					$end 'OperandUserDefinedModels'
+					$begin 'ToplevelParts'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='ground'
+								Flags=''
+								Color='(255 0 0)'
+								Transparency=0.6
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=33
+								MaterialValue='"cloned_copper"'
+								SurfaceMaterialValue='""'
+								SolveInside=false
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Box'
+									ID=5
+									ReferenceCoordSystemID=1
+									$begin 'BoxParameters'
+										KernelVersion=23
+										XPosition='dielectric_x_position'
+										YPosition='dielectric_y_position'
+										ZPosition='layer_ground_position'
+										XSize='dielectric_length'
+										YSize='dielectric_width'
+										ZSize='ground_thickness'
+									$end 'BoxParameters'
+									ParentPartID=6
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=6
+											NumWires=0
+											NumLoops=6
+											NumCoedges=24
+											NumEdges=12
+											NumVertices=8
+										$end 'Topology'
+										BodyID=6
+										StartFaceID=7
+										StartEdgeID=13
+										StartVertexID=25
+										NumNewFaces=6
+										NumNewEdges=12
+										NumNewVertices=8
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+									$end 'OperationIdentity'
+								$end 'Operation'
+								$begin 'Operation'
+									OperationType='Substract'
+									ID=283
+									$begin 'SubtractParameters'
+										KernelVersion=23
+										KeepOriginals=true
+										TurnOnNBodyBoolean=false
+										BlankPart=6
+										NumToolParts=1
+										ToolParts(277)
+									$end 'SubtractParameters'
+									ParentPartID=6
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=7
+											NumWires=0
+											NumLoops=10
+											NumCoedges=28
+											NumEdges=14
+											NumVertices=8
+										$end 'Topology'
+										BodyID=-1
+										StartFaceID=284
+										StartEdgeID=285
+										StartVertexID=-1
+										NumNewFaces=1
+										NumNewEdges=2
+										NumNewVertices=0
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+										$begin 'GeomTopolBasedOperationIdentityHelper'
+											$begin 'NewFaces'
+												$begin 'Face'
+													NormalizedSerialNum=0
+													ID=284
+													$begin 'FaceGeomTopol'
+														FaceTopol(2, 2, 2, 0)
+														$begin 'FaceGeometry'
+															Area=0.0053878314009065
+															FcUVMid(20.7755, -3.00038465791102e-18, 0.0175)
+															$begin 'FcTolVts'
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+											$end 'NewFaces'
+											$begin 'NewEdges'
+												$begin 'Edge'
+													NormalizedSerialNum=0
+													ID=285
+													EdgeFaces(8, 284)
+													$begin 'EdTolVts'
+													$end 'EdTolVts'
+													EdgeMidPoint(20.8245, 3.00038465791102e-18, 0)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=1
+													ID=286
+													EdgeFaces(7, 284)
+													$begin 'EdTolVts'
+													$end 'EdTolVts'
+													EdgeMidPoint(20.7755, -3.00038465791102e-18, 0.035)
+												$end 'Edge'
+											$end 'NewEdges'
+											$begin 'NewVertices'
+											$end 'NewVertices'
+										$end 'GeomTopolBasedOperationIdentityHelper'
+										$begin 'MergedFaces'
+										$end 'MergedFaces'
+										$begin 'MergedEdges'
+										$end 'MergedEdges'
+									$end 'OperationIdentity'
+									BlankOperation=5
+									NumToolOperations=1
+									ToolOperations(276)
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='dielectric'
+								Flags=''
+								Color='(132 132 193)'
+								Transparency=0.8
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=62
+								MaterialValue='"cloned_FR4_epoxy"'
+								SurfaceMaterialValue='""'
+								SolveInside=true
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Box'
+									ID=34
+									ReferenceCoordSystemID=1
+									$begin 'BoxParameters'
+										KernelVersion=23
+										XPosition='dielectric_x_position'
+										YPosition='dielectric_y_position'
+										ZPosition='layer_dielectric_position'
+										XSize='dielectric_length'
+										YSize='dielectric_width'
+										ZSize='dielectric_thickness'
+									$end 'BoxParameters'
+									ParentPartID=35
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=6
+											NumWires=0
+											NumLoops=6
+											NumCoedges=24
+											NumEdges=12
+											NumVertices=8
+										$end 'Topology'
+										BodyID=35
+										StartFaceID=36
+										StartEdgeID=42
+										StartVertexID=54
+										NumNewFaces=6
+										NumNewEdges=12
+										NumNewVertices=8
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+									$end 'OperationIdentity'
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='signal'
+								Flags=''
+								Color='(230 230 230)'
+								Transparency=0.8
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=91
+								MaterialValue='"cloned_air"'
+								SurfaceMaterialValue='""'
+								SolveInside=true
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Box'
+									ID=63
+									ReferenceCoordSystemID=1
+									$begin 'BoxParameters'
+										KernelVersion=23
+										XPosition='dielectric_x_position'
+										YPosition='dielectric_y_position'
+										ZPosition='layer_signal_position'
+										XSize='dielectric_length'
+										YSize='dielectric_width'
+										ZSize='signal_thickness'
+									$end 'BoxParameters'
+									ParentPartID=64
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=6
+											NumWires=0
+											NumLoops=6
+											NumCoedges=24
+											NumEdges=12
+											NumVertices=8
+										$end 'Topology'
+										BodyID=64
+										StartFaceID=65
+										StartEdgeID=71
+										StartVertexID=83
+										NumNewFaces=6
+										NumNewEdges=12
+										NumNewVertices=8
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+									$end 'OperationIdentity'
+								$end 'Operation'
+								$begin 'Operation'
+									OperationType='Substract'
+									ID=153
+									$begin 'SubtractParameters'
+										KernelVersion=23
+										KeepOriginals=true
+										TurnOnNBodyBoolean=false
+										BlankPart=64
+										NumToolParts=1
+										ToolParts(126)
+									$end 'SubtractParameters'
+									ParentPartID=64
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=10
+											NumWires=0
+											NumLoops=12
+											NumCoedges=48
+											NumEdges=24
+											NumVertices=16
+										$end 'Topology'
+										BodyID=-1
+										StartFaceID=196
+										StartEdgeID=200
+										StartVertexID=212
+										NumNewFaces=4
+										NumNewEdges=12
+										NumNewVertices=8
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+										$begin 'GeomTopolBasedOperationIdentityHelper'
+											$begin 'NewFaces'
+												$begin 'Face'
+													NormalizedSerialNum=0
+													ID=196
+													$begin 'FaceGeomTopol'
+														FaceTopol(1, 4, 4, 4)
+														$begin 'FaceGeometry'
+															Area=1.12
+															FcUVMid(16, -20, 1.6525)
+															$begin 'FcTolVts'
+																TolVt(32, -20, 1.635, 5e-07)
+																TolVt(0, -20, 1.635, 5e-07)
+																TolVt(0, -20, 1.67, 5e-07)
+																TolVt(32, -20, 1.67, 5e-07)
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+												$begin 'Face'
+													NormalizedSerialNum=1
+													ID=197
+													$begin 'FaceGeomTopol'
+														FaceTopol(1, 4, 4, 4)
+														$begin 'FaceGeometry'
+															Area=1.4
+															FcUVMid(0, 0, 1.6525)
+															$begin 'FcTolVts'
+																TolVt(0, -20, 1.635, 5e-07)
+																TolVt(0, 20, 1.635, 5e-07)
+																TolVt(0, 20, 1.67, 5e-07)
+																TolVt(0, -20, 1.67, 5e-07)
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+												$begin 'Face'
+													NormalizedSerialNum=2
+													ID=198
+													$begin 'FaceGeomTopol'
+														FaceTopol(1, 4, 4, 4)
+														$begin 'FaceGeometry'
+															Area=1.12
+															FcUVMid(16, 20, 1.6525)
+															$begin 'FcTolVts'
+																TolVt(0, 20, 1.635, 5e-07)
+																TolVt(32, 20, 1.635, 5e-07)
+																TolVt(32, 20, 1.67, 5e-07)
+																TolVt(0, 20, 1.67, 5e-07)
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+												$begin 'Face'
+													NormalizedSerialNum=3
+													ID=199
+													$begin 'FaceGeomTopol'
+														FaceTopol(1, 4, 4, 4)
+														$begin 'FaceGeometry'
+															Area=1.40000000000001
+															FcUVMid(32, 0, 1.6525)
+															$begin 'FcTolVts'
+																TolVt(32, -20, 1.635, 5e-07)
+																TolVt(32, -20, 1.67, 5e-07)
+																TolVt(32, 20, 1.67, 5e-07)
+																TolVt(32, 20, 1.635, 5e-07)
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+											$end 'NewFaces'
+											$begin 'NewEdges'
+												$begin 'Edge'
+													NormalizedSerialNum=0
+													ID=200
+													EdgeFaces(65, 196)
+													$begin 'EdTolVts'
+														TolVt(0, -20, 1.67, 5e-07)
+														TolVt(32, -20, 1.67, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(16, -20, 1.67)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=1
+													ID=201
+													EdgeFaces(65, 197)
+													$begin 'EdTolVts'
+														TolVt(0, -20, 1.67, 5e-07)
+														TolVt(0, 20, 1.67, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(0, 0, 1.67)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=2
+													ID=202
+													EdgeFaces(65, 198)
+													$begin 'EdTolVts'
+														TolVt(0, 20, 1.67, 5e-07)
+														TolVt(32, 20, 1.67, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(16, 20, 1.67)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=3
+													ID=203
+													EdgeFaces(65, 199)
+													$begin 'EdTolVts'
+														TolVt(32, 20, 1.67, 5e-07)
+														TolVt(32, -20, 1.67, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(32, 0, 1.67)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=4
+													ID=204
+													EdgeFaces(196, 197)
+													$begin 'EdTolVts'
+														TolVt(0, -20, 1.67, 5e-07)
+														TolVt(0, -20, 1.635, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(0, -20, 1.6525)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=5
+													ID=205
+													EdgeFaces(197, 198)
+													$begin 'EdTolVts'
+														TolVt(0, 20, 1.67, 5e-07)
+														TolVt(0, 20, 1.635, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(0, 20, 1.6525)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=6
+													ID=206
+													EdgeFaces(198, 199)
+													$begin 'EdTolVts'
+														TolVt(32, 20, 1.67, 5e-07)
+														TolVt(32, 20, 1.635, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(32, 20, 1.6525)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=7
+													ID=207
+													EdgeFaces(196, 199)
+													$begin 'EdTolVts'
+														TolVt(32, -20, 1.635, 5e-07)
+														TolVt(32, -20, 1.67, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(32, -20, 1.6525)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=8
+													ID=208
+													EdgeFaces(66, 199)
+													$begin 'EdTolVts'
+														TolVt(32, -20, 1.635, 5e-07)
+														TolVt(32, 20, 1.635, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(32, 0, 1.635)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=9
+													ID=209
+													EdgeFaces(66, 198)
+													$begin 'EdTolVts'
+														TolVt(0, 20, 1.635, 5e-07)
+														TolVt(32, 20, 1.635, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(16, 20, 1.635)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=10
+													ID=210
+													EdgeFaces(66, 197)
+													$begin 'EdTolVts'
+														TolVt(0, -20, 1.635, 5e-07)
+														TolVt(0, 20, 1.635, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(0, 0, 1.635)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=11
+													ID=211
+													EdgeFaces(66, 196)
+													$begin 'EdTolVts'
+														TolVt(0, -20, 1.635, 5e-07)
+														TolVt(32, -20, 1.635, 5e-07)
+													$end 'EdTolVts'
+													EdgeMidPoint(16, -20, 1.635)
+												$end 'Edge'
+											$end 'NewEdges'
+											$begin 'NewVertices'
+												$begin 'Vertex'
+													NormalizedSerialNum=0
+													ID=212
+													VtPos(32, -20, 1.67)
+												$end 'Vertex'
+												$begin 'Vertex'
+													NormalizedSerialNum=1
+													ID=213
+													VtPos(32, 20, 1.635)
+												$end 'Vertex'
+												$begin 'Vertex'
+													NormalizedSerialNum=2
+													ID=214
+													VtPos(0, -20, 1.67)
+												$end 'Vertex'
+												$begin 'Vertex'
+													NormalizedSerialNum=3
+													ID=215
+													VtPos(0, 20, 1.67)
+												$end 'Vertex'
+												$begin 'Vertex'
+													NormalizedSerialNum=4
+													ID=216
+													VtPos(32, 20, 1.67)
+												$end 'Vertex'
+												$begin 'Vertex'
+													NormalizedSerialNum=5
+													ID=217
+													VtPos(0, 20, 1.635)
+												$end 'Vertex'
+												$begin 'Vertex'
+													NormalizedSerialNum=6
+													ID=218
+													VtPos(0, -20, 1.635)
+												$end 'Vertex'
+												$begin 'Vertex'
+													NormalizedSerialNum=7
+													ID=219
+													VtPos(32, -20, 1.635)
+												$end 'Vertex'
+											$end 'NewVertices'
+										$end 'GeomTopolBasedOperationIdentityHelper'
+										$begin 'MergedFaces'
+										$end 'MergedFaces'
+										$begin 'MergedEdges'
+										$end 'MergedEdges'
+									$end 'OperationIdentity'
+									BlankOperation=63
+									NumToolOperations=1
+									ToolOperations(125)
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Patch_Antenna'
+								Flags=''
+								Color='(242 140 102)'
+								Transparency=0.2
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=91
+								MaterialValue='"cloned_copper"'
+								SurfaceMaterialValue='""'
+								SolveInside=false
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Box'
+									ID=96
+									ReferenceCoordSystemID=92
+									$begin 'BoxParameters'
+										KernelVersion=23
+										XPosition='0mm'
+										YPosition='-Patch_Antenna_width/2'
+										ZPosition='0mm'
+										XSize='Patch_Antenna_length'
+										YSize='Patch_Antenna_width'
+										ZSize='signal_thickness'
+									$end 'BoxParameters'
+									ParentPartID=97
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=6
+											NumWires=0
+											NumLoops=6
+											NumCoedges=24
+											NumEdges=12
+											NumVertices=8
+										$end 'Topology'
+										BodyID=97
+										StartFaceID=98
+										StartEdgeID=104
+										StartVertexID=116
+										NumNewFaces=6
+										NumNewEdges=12
+										NumNewVertices=8
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+									$end 'OperationIdentity'
+								$end 'Operation'
+								$begin 'CloneToOperation'
+									OperationType='CloneTo'
+									ID=124
+									$begin 'CloneToParameters'
+										KernelVersion=23
+										ClonedEntity=97
+										CreateNewObjects=true
+									$end 'CloneToParameters'
+									ParentPartID=97
+									ReferenceUDMID=-1
+								$end 'CloneToOperation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Region'
+								Flags='Wireframe#'
+								Color='(143 175 143)'
+								Transparency=0.75
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=-1
+								MaterialValue='"air"'
+								SurfaceMaterialValue='""'
+								SolveInside=true
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Region'
+									ID=220
+									ReferenceCoordSystemID=1
+									$begin 'RegionParameters'
+										KernelVersion=23
+										'+XPaddingType'='Absolute Offset'
+										'+XPadding'='20mm'
+										'-XPaddingType'='Absolute Offset'
+										'-XPadding'='20mm'
+										'+YPaddingType'='Absolute Offset'
+										'+YPadding'='20mm'
+										'-YPaddingType'='Absolute Offset'
+										'-YPadding'='20mm'
+										'+ZPaddingType'='Absolute Offset'
+										'+ZPadding'='20mm'
+										'-ZPaddingType'='Absolute Offset'
+										'-ZPadding'='20mm'
+										$begin 'BoxForVirtualObjects'
+											LowPoint[3: 1, 1, 1]
+											HighPoint[3: -1, -1, -1]
+										$end 'BoxForVirtualObjects'
+									$end 'RegionParameters'
+									ParentPartID=221
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=6
+											NumWires=0
+											NumLoops=6
+											NumCoedges=24
+											NumEdges=12
+											NumVertices=8
+										$end 'Topology'
+										BodyID=221
+										StartFaceID=222
+										StartEdgeID=228
+										StartVertexID=240
+										NumNewFaces=6
+										NumNewEdges=12
+										NumNewVertices=8
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+										IsXZ2DModeler=false
+									$end 'OperationIdentity'
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Probe'
+								Flags=''
+								Color='(242 140 102)'
+								Transparency=0.2
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=-1
+								MaterialValue='"copper"'
+								SurfaceMaterialValue='""'
+								SolveInside=false
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Cylinder'
+									ID=248
+									ReferenceCoordSystemID=1
+									$begin 'CylinderParameters'
+										KernelVersion=23
+										XCenter='Patch_Antenna_position_x+(1.0 + probe_x_rel)*Patch_Antenna_length / 2'
+										YCenter='Patch_Antenna_position_y+  probe_y_rel *Patch_Antenna_width / 2'
+										ZCenter='layer_ground_position + ground_thickness'
+										Radius='0.01mm'
+										Height='layer_signal_position - layer_ground_position - ground_thickness'
+										WhichAxis='Z'
+										NumSides='0'
+									$end 'CylinderParameters'
+									ParentPartID=249
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=3
+											NumWires=0
+											NumLoops=4
+											NumCoedges=4
+											NumEdges=2
+											NumVertices=0
+										$end 'Topology'
+										BodyID=249
+										StartFaceID=250
+										StartEdgeID=253
+										StartVertexID=-1
+										NumNewFaces=3
+										NumNewEdges=2
+										NumNewVertices=0
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+									$end 'OperationIdentity'
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Probe_feed_wire'
+								Flags=''
+								Color='(242 140 102)'
+								Transparency=0.2
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=-1
+								MaterialValue='"copper"'
+								SurfaceMaterialValue='""'
+								SolveInside=false
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Cylinder'
+									ID=257
+									ReferenceCoordSystemID=1
+									$begin 'CylinderParameters'
+										KernelVersion=23
+										XCenter='Patch_Antenna_position_x+(1.0 + probe_x_rel)*Patch_Antenna_length / 2'
+										YCenter='Patch_Antenna_position_y+  probe_y_rel *Patch_Antenna_width / 2'
+										ZCenter='layer_ground_position + ground_thickness'
+										Radius='0.01mm'
+										Height='-0.147mm'
+										WhichAxis='Z'
+										NumSides='0'
+									$end 'CylinderParameters'
+									ParentPartID=258
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=3
+											NumWires=0
+											NumLoops=4
+											NumCoedges=4
+											NumEdges=2
+											NumVertices=0
+										$end 'Topology'
+										BodyID=258
+										StartFaceID=259
+										StartEdgeID=262
+										StartVertexID=-1
+										NumNewFaces=3
+										NumNewEdges=2
+										NumNewVertices=0
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+									$end 'OperationIdentity'
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Probe_feed_outer'
+								Flags=''
+								Color='(230 230 230)'
+								Transparency=0.8
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=-1
+								MaterialValue='"vacuum"'
+								SurfaceMaterialValue='""'
+								SolveInside=true
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='Cylinder'
+									ID=266
+									ReferenceCoordSystemID=1
+									$begin 'CylinderParameters'
+										KernelVersion=23
+										XCenter='Patch_Antenna_position_x+(1.0 + probe_x_rel)*Patch_Antenna_length / 2'
+										YCenter='Patch_Antenna_position_y+  probe_y_rel *Patch_Antenna_width / 2'
+										ZCenter='layer_ground_position + ground_thickness'
+										Radius='0.0245mm'
+										Height='-0.147mm'
+										WhichAxis='Z'
+										NumSides='0'
+									$end 'CylinderParameters'
+									ParentPartID=267
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=3
+											NumWires=0
+											NumLoops=4
+											NumCoedges=4
+											NumEdges=2
+											NumVertices=0
+										$end 'Topology'
+										BodyID=267
+										StartFaceID=268
+										StartEdgeID=271
+										StartVertexID=-1
+										NumNewFaces=3
+										NumNewEdges=2
+										NumNewVertices=0
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+									$end 'OperationIdentity'
+								$end 'Operation'
+								$begin 'CloneToOperation'
+									OperationType='CloneTo'
+									ID=275
+									$begin 'CloneToParameters'
+										KernelVersion=23
+										ClonedEntity=267
+										CreateNewObjects=true
+									$end 'CloneToParameters'
+									ParentPartID=267
+									ReferenceUDMID=-1
+								$end 'CloneToOperation'
+								$begin 'BodyFromFaceToOperation'
+									OperationType='BodyFromFace'
+									ID=287
+									$begin 'BodyFromFaceToParameters'
+										KernelVersion=23
+										LocalOpPart=267
+										FacesToDetach[1: 269]
+									$end 'BodyFromFaceToParameters'
+									ParentPartID=267
+									ReferenceUDMID=-1
+								$end 'BodyFromFaceToOperation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Probe_feed_outer_ObjectFromFace1'
+								Flags=''
+								Color='(230 230 230)'
+								Transparency=0.8
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=-1
+								MaterialValue='"pec"'
+								SurfaceMaterialValue='""'
+								SolveInside=false
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='BodyFromFaceFrom'
+									ID=288
+									$begin 'BodyFromFaceFromParameters'
+										KernelVersion=23
+										WhichFace=0
+									$end 'BodyFromFaceFromParameters'
+									ParentPartID=289
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=1
+											NumWires=0
+											NumLoops=1
+											NumCoedges=1
+											NumEdges=1
+											NumVertices=0
+										$end 'Topology'
+										BodyID=289
+										StartFaceID=290
+										StartEdgeID=291
+										StartVertexID=-1
+										NumNewFaces=1
+										NumNewEdges=1
+										NumNewVertices=0
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+										$begin 'GeomTopolBasedOperationIdentityHelper'
+											$begin 'NewFaces'
+												$begin 'Face'
+													NormalizedSerialNum=0
+													ID=290
+													$begin 'FaceGeomTopol'
+														FaceTopol(1, 1, 1, 0)
+														$begin 'FaceGeometry'
+															Area=0.00188574099031727
+															FcUVMid(20.8, 0, -0.112)
+															$begin 'FcTolVts'
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+											$end 'NewFaces'
+											$begin 'NewEdges'
+												$begin 'Edge'
+													NormalizedSerialNum=0
+													ID=291
+													EdgeFaces(290)
+													$begin 'EdTolVts'
+													$end 'EdTolVts'
+													EdgeMidPoint(20.7755, 3.00038465791102e-18, -0.112)
+												$end 'Edge'
+											$end 'NewEdges'
+											$begin 'NewVertices'
+											$end 'NewVertices'
+										$end 'GeomTopolBasedOperationIdentityHelper'
+									$end 'OperationIdentity'
+									BodyFromFaceToOpnId=287
+									SourceOperationID=266
+								$end 'Operation'
+								$begin 'Operation'
+									OperationType='SheetThicken'
+									ID=298
+									$begin 'SheetThickenParameters'
+										KernelVersion=23
+										LocalOpPart=289
+										Thickness='0.00434251193471851mm'
+										BothSides=false
+										$begin 'ThickenAdditionalInfo'
+										$end 'ThickenAdditionalInfo'
+									$end 'SheetThickenParameters'
+									ParentPartID=289
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=3
+											NumWires=0
+											NumLoops=4
+											NumCoedges=4
+											NumEdges=2
+											NumVertices=0
+										$end 'Topology'
+										BodyID=-1
+										StartFaceID=299
+										StartEdgeID=302
+										StartVertexID=-1
+										NumNewFaces=3
+										NumNewEdges=2
+										NumNewVertices=0
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+										$begin 'GeomTopolBasedOperationIdentityHelper'
+											$begin 'NewFaces'
+												$begin 'Face'
+													NormalizedSerialNum=0
+													ID=299
+													$begin 'FaceGeomTopol'
+														FaceTopol(2, 2, 2, 0)
+														$begin 'FaceGeometry'
+															Area=0.000668477776019645
+															FcUVMid(20.8245, 3.00038465791102e-18, -0.114171255967359)
+															$begin 'FcTolVts'
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+												$begin 'Face'
+													NormalizedSerialNum=1
+													ID=300
+													$begin 'FaceGeomTopol'
+														FaceTopol(1, 1, 1, 0)
+														$begin 'FaceGeometry'
+															Area=0.00188574099031727
+															FcUVMid(20.8, 0, -0.116342511934719)
+															$begin 'FcTolVts'
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+												$begin 'Face'
+													NormalizedSerialNum=2
+													ID=301
+													$begin 'FaceGeomTopol'
+														FaceTopol(1, 1, 1, 0)
+														$begin 'FaceGeometry'
+															Area=0.00188574099031727
+															FcUVMid(20.8, 0, -0.112)
+															$begin 'FcTolVts'
+															$end 'FcTolVts'
+														$end 'FaceGeometry'
+													$end 'FaceGeomTopol'
+												$end 'Face'
+											$end 'NewFaces'
+											$begin 'NewEdges'
+												$begin 'Edge'
+													NormalizedSerialNum=0
+													ID=302
+													EdgeFaces(299, 300)
+													$begin 'EdTolVts'
+													$end 'EdTolVts'
+													EdgeMidPoint(20.7755, 3.00038465791102e-18, -0.116342511934719)
+												$end 'Edge'
+												$begin 'Edge'
+													NormalizedSerialNum=1
+													ID=303
+													EdgeFaces(299, 301)
+													$begin 'EdTolVts'
+													$end 'EdTolVts'
+													EdgeMidPoint(20.7755, 3.00038465791102e-18, -0.112)
+												$end 'Edge'
+											$end 'NewEdges'
+											$begin 'NewVertices'
+											$end 'NewVertices'
+										$end 'GeomTopolBasedOperationIdentityHelper'
+									$end 'OperationIdentity'
+									ParentOperationID=288
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+					$end 'ToplevelParts'
+					$begin 'OperandParts'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Patch_Antenna_1'
+								Flags=''
+								Color='(242 140 102)'
+								Transparency=0.2
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=-1
+								MaterialValue='""'
+								SurfaceMaterialValue='""'
+								SolveInside=false
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='CloneFrom'
+									ID=125
+									$begin 'CloneFromParameters'
+										KernelVersion=23
+										SourceID=97
+										WhichClone=0
+									$end 'CloneFromParameters'
+									ParentPartID=126
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=6
+											NumWires=0
+											NumLoops=6
+											NumCoedges=24
+											NumEdges=12
+											NumVertices=8
+										$end 'Topology'
+										BodyID=126
+										StartFaceID=127
+										StartEdgeID=133
+										StartVertexID=145
+										NumNewFaces=6
+										NumNewEdges=12
+										NumNewVertices=8
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+										$begin 'CloneFromOperationIdentityHelper'
+											CloneFaces('98'='127', '99'='128', '100'='129', '101'='130', '102'='131', '103'='132')
+											CloneEdges('104'='133', '105'='134', '106'='135', '107'='136', '108'='137', '109'='138', '110'='139', '111'='140', '112'='141', '113'='142', '114'='143', '115'='144')
+											CloneVertices('116'='145', '117'='146', '118'='147', '119'='148', '120'='149', '121'='150', '122'='151', '123'='152')
+											CloneIdentityHelperKernelType=1
+										$end 'CloneFromOperationIdentityHelper'
+										OriginalFaceIDs(98, 99, 100, 101, 102, 103)
+										OriginalEdgeIDs(104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115)
+										OriginalVertexIDs(116, 117, 118, 119, 120, 121, 122, 123)
+									$end 'OperationIdentity'
+									PlaceHolderOpnId=124
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+						$begin 'GeometryPart'
+							$begin 'Attributes'
+								Name='Probe_feed_outer_1'
+								Flags=''
+								Color='(230 230 230)'
+								Transparency=0.8
+								PartCoordinateSystem=1
+								UDMId=-1
+								GroupId=-1
+								MaterialValue='""'
+								SurfaceMaterialValue='""'
+								SolveInside=true
+								ShellElement=false
+								ShellElementThickness='0mm'
+								ReferenceTemperature='20cel'
+								IsMaterialEditable=true
+								UseMaterialAppearance=false
+								IsLightweight=false
+								IsAlwaysHidden=false
+							$end 'Attributes'
+							$begin 'Operations'
+								$begin 'Operation'
+									OperationType='CloneFrom'
+									ID=276
+									$begin 'CloneFromParameters'
+										KernelVersion=23
+										SourceID=267
+										WhichClone=0
+									$end 'CloneFromParameters'
+									ParentPartID=277
+									ReferenceUDMID=-1
+									IsSuppressed=false
+									$begin 'OperationIdentity'
+										$begin 'Topology'
+											NumLumps=1
+											NumShells=1
+											NumFaces=3
+											NumWires=0
+											NumLoops=4
+											NumCoedges=4
+											NumEdges=2
+											NumVertices=0
+										$end 'Topology'
+										BodyID=277
+										StartFaceID=278
+										StartEdgeID=281
+										StartVertexID=-1
+										NumNewFaces=3
+										NumNewEdges=2
+										NumNewVertices=0
+										FaceNameAndIDMap()
+										EdgeNameAndIDMap()
+										VertexNameAndIDMap()
+										$begin 'CloneFromOperationIdentityHelper'
+											CloneFaces('268'='278', '269'='279', '270'='280')
+											CloneEdges('271'='281', '272'='282')
+											CloneVertices()
+											CloneIdentityHelperKernelType=1
+										$end 'CloneFromOperationIdentityHelper'
+										OriginalFaceIDs(268, 269, 270)
+										OriginalEdgeIDs(271, 272)
+										OriginalVertexIDs()
+									$end 'OperationIdentity'
+									PlaceHolderOpnId=275
+								$end 'Operation'
+							$end 'Operations'
+						$end 'GeometryPart'
+					$end 'OperandParts'
+					$begin 'Planes'
+					$end 'Planes'
+					$begin 'Points'
+					$end 'Points'
+					$begin 'GeometryEntityLists'
+					$end 'GeometryEntityLists'
+					$begin 'RegionIdentity'
+						$begin 'Topology'
+							NumLumps=1
+							NumShells=1
+							NumFaces=6
+							NumWires=0
+							NumLoops=6
+							NumCoedges=24
+							NumEdges=12
+							NumVertices=8
+						$end 'Topology'
+						BodyID=221
+						StartFaceID=222
+						StartEdgeID=228
+						StartVertexID=240
+						NumNewFaces=6
+						NumNewEdges=12
+						NumNewVertices=8
+						FaceNameAndIDMap()
+						EdgeNameAndIDMap()
+						VertexNameAndIDMap()
+						IsXZ2DModeler=true
+					$end 'RegionIdentity'
+					$begin 'CachedNames'
+						$begin 'allobjects'
+							allobjects(-1)
+						$end 'allobjects'
+						$begin 'dielectric'
+							dielectric(-1)
+						$end 'dielectric'
+						$begin 'global'
+							global(-1)
+						$end 'global'
+						$begin 'ground'
+							ground(-1)
+						$end 'ground'
+						$begin 'layer_dielectric'
+							layer_dielectric(-1)
+						$end 'layer_dielectric'
+						$begin 'layer_ground'
+							layer_ground(-1)
+						$end 'layer_ground'
+						$begin 'layer_signal'
+							layer_signal(-1)
+						$end 'layer_signal'
+						$begin 'model'
+							model(-1)
+						$end 'model'
+						$begin 'patch_antenna'
+							patch_antenna(-1)
+						$end 'patch_antenna'
+						$begin 'patch_antenna_'
+							patch_antenna_(1)
+						$end 'patch_antenna_'
+						$begin 'patch_antenna_cs'
+							patch_antenna_cs(-1)
+						$end 'patch_antenna_cs'
+						$begin 'probe'
+							probe(-1)
+						$end 'probe'
+						$begin 'probe_feed_outer'
+							probe_feed_outer(-1)
+						$end 'probe_feed_outer'
+						$begin 'probe_feed_outer_'
+							probe_feed_outer_(1)
+						$end 'probe_feed_outer_'
+						$begin 'probe_feed_outer_objectfromface'
+							probe_feed_outer_objectfromface(1)
+						$end 'probe_feed_outer_objectfromface'
+						$begin 'probe_feed_wire'
+							probe_feed_wire(-1)
+						$end 'probe_feed_wire'
+						$begin 'region'
+							region(-1)
+						$end 'region'
+						$begin 'signal'
+							signal(-1)
+						$end 'signal'
+					$end 'CachedNames'
+				$end 'GeometryOperations'
+				$begin 'GeometryDependencies'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 5)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=2
+						DependencyObject('GeometryBodyOperation', 283)
+						DependencyObject('GeometryBodyOperation', 5)
+						DependencyObject('GeometryBodyOperation', 276)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 34)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 63)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=2
+						DependencyObject('GeometryBodyOperation', 153)
+						DependencyObject('GeometryBodyOperation', 63)
+						DependencyObject('GeometryBodyOperation', 125)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 96)
+						DependencyObject('CoordinateSystem', 92)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=0
+						DependencyObject('GeometryOperation', 124)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 220)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 248)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 257)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 266)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=0
+						DependencyObject('GeometryOperation', 275)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=0
+						DependencyObject('GeometryOperation', 287)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=2
+						DependencyObject('GeometryBodyOperation', 288)
+						DependencyObject('GeometryOperation', 287)
+						DependencyObject('GeometryBodyOperation', 266)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('GeometryBodyOperation', 298)
+						DependencyObject('GeometryBodyOperation', 288)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=2
+						DependencyObject('GeometryBodyOperation', 125)
+						DependencyObject('GeometryBodyOperation', 96)
+						DependencyObject('GeometryOperation', 124)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=2
+						DependencyObject('GeometryBodyOperation', 276)
+						DependencyObject('GeometryBodyOperation', 266)
+						DependencyObject('GeometryOperation', 275)
+					$end 'DependencyInformation'
+					$begin 'DependencyInformation'
+						NumParents=1
+						DependencyObject('CoordinateSystem', 92)
+						DependencyObject('CoordinateSystem', 1)
+					$end 'DependencyInformation'
+				$end 'GeometryDependencies'
+			$end 'GeometryCore'
+			$begin 'AssignedEntities'
+				AssignedObject[1: 221]
+				$begin 'AssignedFace'
+					kID=268
+					$begin 'FaceData'
+						ParentObjectID=267
+						$begin 'FaceGeomTopol'
+							FaceTopol(2, 2, 2, 0)
+							$begin 'FaceGeometry'
+								Area=0.0226288918838073
+								FcUVMid(20.7755, -3.00038465791102e-18, -0.0385)
+								$begin 'FcTolVts'
+								$end 'FcTolVts'
+							$end 'FaceGeometry'
+						$end 'FaceGeomTopol'
+					$end 'FaceData'
+				$end 'AssignedFace'
+				$begin 'AssignedFace'
+					kID=269
+					$begin 'FaceData'
+						ParentObjectID=267
+						$begin 'FaceGeomTopol'
+							FaceTopol(1, 1, 1, 0)
+							$begin 'FaceGeometry'
+								Area=0.00188574099031727
+								FcUVMid(20.8, 0, -0.112)
+								$begin 'FcTolVts'
+								$end 'FcTolVts'
+							$end 'FaceGeometry'
+						$end 'FaceGeomTopol'
+					$end 'FaceData'
+				$end 'AssignedFace'
+			$end 'AssignedEntities'
+			GroupByMaterial=true
+			GroupSheetByMaterial=true
+			GroupCompByDefID=true
+			DoNotOrganizeUnderGroup=false
+			DoNotOrganizeUnderComponent=false
+			OrganizeLightweight=false
+			ShowGroup=true
+			$begin 'LastUserInputs'
+			$end 'LastUserInputs'
+		$end 'ModelSetup'
+		$begin '3DComponent'
+			$begin 'NativeComponentVisualization'
+			$end 'NativeComponentVisualization'
+		$end '3DComponent'
+		$begin 'BoundarySetup'
+			$begin 'GlobalBoundData'
+				PortImpedance='1'
+				GlobalMaterialEnv='vacuum'
+				UseTotalFieldFormulation=false
+				HybridRegionCouplingType='TwoWayCoupled'
+				'Current Source Conformance'='Auto'
+				'Thin Sources'=false
+			$end 'GlobalBoundData'
+			$begin 'Boundaries'
+				NextUniqueID=3
+				MoveBackwards=false
+				$begin 'Rad__AGNV0V'
+					ID=0
+					BoundType='Radiation'
+					IsComponent=false
+					Objects(221)
+					ParentBndID=-1
+					UseAdaptiveIE=false
+					IsFssReference=false
+					IsForPML=false
+				$end 'Rad__AGNV0V'
+				$begin 'Probe_PEC'
+					ID=1
+					BoundType='Perfect E'
+					IsComponent=false
+					Faces(268)
+					ParentBndID=-1
+					InfGroundPlane=false
+				$end 'Probe_PEC'
+				$begin 'Probe_Port'
+					ID=2
+					BoundType='Wave Port'
+					IsComponent=false
+					Faces(269)
+					WavePortType='Modal'
+					NumModes=1
+					PECCapPartID=-1
+					UseLineModeAlignment=false
+					DoDeembed=false
+					DeembedDist='0mm'
+					ParentBndID=-1
+					$begin 'Modes'
+						$begin 'Mode1'
+							ModeNum=1
+							UseIntLine=false
+							CharImp='Zpi'
+							RenormImp='50ohm'
+						$end 'Mode1'
+					$end 'Modes'
+					UseAnalyticAlignment=false
+					ShowReporterFilter=false
+					ReporterFilter(true)
+				$end 'Probe_Port'
+			$end 'Boundaries'
+			$begin 'ProductSpecificData'
+				$begin 'SBRWedgeSettings'
+					MaxWedgeAngle='135deg'
+					IncludeSheetEdges=true
+					ApplySourceDistFilter=false
+					ApplyBoxFilter=false
+				$end 'SBRWedgeSettings'
+				$begin 'SBRTxRxSettings'
+				$end 'SBRTxRxSettings'
+				$begin 'SBRCreepingWaveSettings'
+					CWRaySampleDensity=10
+					CWRayCutoffDb=40
+					CWCurvatureSensitivity=50
+					CWAngularRayInterval=2
+				$end 'SBRCreepingWaveSettings'
+				$begin 'SBRBlockageSettings'
+				$end 'SBRBlockageSettings'
+				$begin 'PMLData'
+					$begin 'PMLGroups'
+					$end 'PMLGroups'
+				$end 'PMLData'
+				$begin 'SortOrder'
+					Port[1: -1]
+					Terminal[1: -1]
+				$end 'SortOrder'
+				'Phase Center Mode'='SinglePhaseCenter'
+				'Single Phase Center'=-1
+			$end 'ProductSpecificData'
+		$end 'BoundarySetup'
+		$begin 'ArrayDefinition'
+			NextUniqueID=0
+			MoveBackwards=false
+		$end 'ArrayDefinition'
+		$begin 'MeshSetup'
+			$begin 'MeshSettings'
+				$begin 'GlobalSurfApproximation'
+					CurvedSurfaceApproxChoice='UseSlider'
+					SliderMeshSettings=5
+				$end 'GlobalSurfApproximation'
+				$begin 'GlobalCurvilinear'
+					Apply=false
+				$end 'GlobalCurvilinear'
+				$begin 'GlobalModelRes'
+					UseAutoLength=true
+				$end 'GlobalModelRes'
+				MeshMethod='Auto'
+				UseLegacyFaceterForTauVolumeMesh=false
+				DynamicSurfaceResolution=false
+				UseFlexMeshingForTAUvolumeMesh=false
+				UseAlternativeMeshMethodsAsFallBack=true
+				AllowPhiForLayeredGeometry=true
+			$end 'MeshSettings'
+			$begin 'MeshOperations'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'MeshOperations'
+		$end 'MeshSetup'
+		$begin 'AnalysisSetup'
+			$begin 'HfssGlobalData'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'HfssGlobalData'
+			$begin 'SolveSetups'
+				NextUniqueID=1
+				MoveBackwards=false
+				$begin 'Patch_Antenna_Setup'
+					ID=0
+					SetupType='HfssDriven'
+					SolveType='Single'
+					Frequency='5GHz'
+					MaxDeltaS=0.02
+					UseMatrixConv=false
+					MaximumPasses=6
+					MinimumPasses=1
+					MinimumConvergedPasses=1
+					PercentRefinement=30
+					IsEnabled=true
+					$begin 'MeshLink'
+						ImportMesh=false
+					$end 'MeshLink'
+					BasisOrder=1
+					DoLambdaRefine=true
+					DoMaterialLambda=true
+					SetLambdaTarget=false
+					Target=0.3333
+					UseMaxTetIncrease=false
+					PortAccuracy=2
+					UseABCOnPort=false
+					SetPortMinMaxTri=false
+					PortMinTri=100
+					PortMaxTri=500
+					DrivenSolverType='Direct Solver'
+					EnhancedLowFreqAccuracy=false
+					SaveRadFieldsOnly=false
+					SaveAnyFields=true
+					IESolverType='Auto'
+					LambdaTargetForIESolver=0.15
+					UseDefaultLambdaTgtForIESolver=true
+					'IE Solver Accuracy'='Balanced'
+					InfiniteSphereSetup=-1
+					$begin 'Sweeps'
+						NextUniqueID=1
+						MoveBackwards=false
+						$begin 'Sweep1'
+							ID=0
+							IsEnabled=true
+							RangeType='LinearCount'
+							RangeStart='1.5GHz'
+							RangeEnd='3.5GHz'
+							RangeCount=21
+							Type='Discrete'
+							SaveFields=true
+							SaveRadFields=false
+						$end 'Sweep1'
+					$end 'Sweeps'
+				$end 'Patch_Antenna_Setup'
+			$end 'SolveSetups'
+		$end 'AnalysisSetup'
+		$begin 'Optimetrics'
+			$begin 'OptimetricsSetups'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'OptimetricsSetups'
+		$end 'Optimetrics'
+		$begin 'Solutions'
+			FieldType='NoIncidentWave'
+			IncludePortPostProcessing=false
+			UseSpecifiedIncidentPower=false
+			SourceEntry(ID=2, Index=0, Terminal=false, Terminated=false, Magnitude='1W', Phase='0deg')
+			$begin 'Contexts'
+				NextUniqueID=1
+				MoveBackwards=false
+			$end 'Contexts'
+		$end 'Solutions'
+		$begin 'PortFieldDisplay'
+			$begin 'PortFieldDisplay'
+				ScaleFactor=5
+			$end 'PortFieldDisplay'
+		$end 'PortFieldDisplay'
+		$begin 'FieldsReporter'
+			$begin 'FieldsCalculator'
+				Line_Discretization=1000
+				$begin 'SurfaceMeshSummary'
+					SolutionName=''
+					Variation=''
+					$begin 'MeshRowItems'
+					$end 'MeshRowItems'
+				$end 'SurfaceMeshSummary'
+			$end 'FieldsCalculator'
+			$begin 'PlotDefaults'
+				Default_SolutionId=43
+				Default_PlotFolder='Automatic'
+			$end 'PlotDefaults'
+			$begin 'FieldsPlotManagerID'
+				NextUniqueID=0
+				MoveBackwards=false
+				NumQuantityType=0
+				NumPlots=0
+			$end 'FieldsPlotManagerID'
+			$begin 'Report3dInGeomWnd'
+				Report3dNum=0
+			$end 'Report3dInGeomWnd'
+			$begin 'Report2dInGeomWnd'
+				Report2dNum=0
+			$end 'Report2dInGeomWnd'
+			$begin 'AntennaParametersInGeomWnd'
+				AntennaParametersNum=0
+			$end 'AntennaParametersInGeomWnd'
+			AntennaParametersPlotTablesOrder()
+		$end 'FieldsReporter'
+		$begin 'RadField'
+			$begin 'FarFieldSetups'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'FarFieldSetups'
+			$begin 'ArraySetup'
+				UseOption='NoArray'
+				$begin 'RegularArray'
+					NumUCells='10'
+					NumVCells='10'
+					CellUDist='10mm'
+					CellVDist='10mm'
+					UDirnX='1'
+					UDirnY='0'
+					UDirnZ='0'
+					VDirnX='0'
+					VDirnY='1'
+					VDirnZ='0'
+					FirstCellPosX='0mm'
+					FirstCellPosY='0mm'
+					FirstCellPosZ='0mm'
+					Behavior='UseScanAngle'
+					ScanAnglePhi='45deg'
+					ScanAngleTheta='45deg'
+					UDirnPhaseShift='0deg'
+					VDirnPhaseShift='0deg'
+				$end 'RegularArray'
+				$begin 'CustomArray'
+					NumCells=0
+					$begin 'Cell'
+					$end 'Cell'
+				$end 'CustomArray'
+				$begin 'ParametricArray'
+					DesignFrequency='1GHz'
+					LayoutType=1
+					CenterCellX='0mm'
+					CenterCellY='0mm'
+					CenterCellZ='0mm'
+					SpecifyDesignInWavelength=true
+					WidthSpacing='14.9896229mm'
+					WidthSpacingInWavelength='0.05'
+					Width='119.9169832mm'
+					WidthInWavelength='0.4'
+					LengthSpacing='14.9896229mm'
+					LengthSpacingInWavelength='0.05'
+					Length='89.9377374mm'
+					LengthInWavelength='0.3'
+					SymmetryType=0
+					StaggerAngle='0deg'
+					StaggerType=0
+					UDirnX='1'
+					UDirnY='0'
+					UDirnZ='0'
+					VDirnX='0'
+					VDirnY='1'
+					VDirnZ='0'
+					WeightType=3
+					EdgeTaperX_db='-200'
+					CosineExp='1'
+					DifferentialType=0
+					Behavior='UseScanAngle'
+					ScanAnglePhi='45deg'
+					ScanAngleTheta='45deg'
+					UDirnPhaseShift='0deg'
+					VDirnPhaseShift='0deg'
+				$end 'ParametricArray'
+			$end 'ArraySetup'
+			$begin 'NearFieldSetups'
+				NextUniqueID=0
+				MoveBackwards=false
+			$end 'NearFieldSetups'
+			RadFieldComputationVersion=1.8
+			RadfieldHeaderFile='RAD5B9221916175535803113.tmp'
+			RadPowerMethod=0
+		$end 'RadField'
+		$begin 'SolutionManager'
+			$begin 'SimSetup'
+				TypeName='BaseSetup'
+				ID=41
+				Name='Patch_Antenna_Setup'
+				$begin 'Solution'
+					ID=42
+					Name='AdaptivePass'
+					$begin 'SimDataExtractor'
+						IsPortOnly=false
+					$end 'SimDataExtractor'
+				$end 'Solution'
+				$begin 'Solution'
+					ID=43
+					Name='LastAdaptive'
+					$begin 'SimDataExtractor'
+						$begin 'Sweeps'
+							$begin 'Sweep'
+								Variable='Freq'
+								Column='5GHz'
+								Units='GHz'
+							$end 'Sweep'
+							$begin 'PostprocessSweep'
+								Variable='NormalizedDistance'
+								RegularSweep=1
+								Units=''
+								Minimum=0
+								Maximum=1
+								Increment=0.01
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Phi'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Theta'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+							$begin 'PostprocessSweep'
+								Variable='Phase'
+								RegularSweep=1
+								Units='deg'
+								Minimum=0
+								Maximum=6.28318530717959
+								Increment=0.0872664625997165
+								CreateIndexedSubsweepFlag=false
+							$end 'PostprocessSweep'
+						$end 'Sweeps'
+						IsPortOnly=false
+					$end 'SimDataExtractor'
+				$end 'Solution'
+				$begin 'Solution'
+					ID=47
+					Name='Sweep1'
+					$begin 'SimDataExtractor'
+						IsPortOnly=false
+					$end 'SimDataExtractor'
+				$end 'Solution'
+			$end 'SimSetup'
+			$begin 'Version ID Map'
+				V=38
+				$begin 'Setup'
+					N='Patch_Antenna_Setup'
+					V=0
+					Soln(N='AdaptivePass', V=0)
+					Soln(N='LastAdaptive', V=0)
+					Soln(N='Sweep1', V=0)
+				$end 'Setup'
+				IQM=0
+			$end 'Version ID Map'
+			$begin 'ID Map'
+				$begin 'Setup'
+					N='Patch_Antenna_Setup'
+					I=41
+					Soln(N='AdaptivePass', I=42)
+					Soln(N='LastAdaptive', I=43)
+					Soln(N='Sweep1', I=47)
+				$end 'Setup'
+			$end 'ID Map'
+			ValidationCacheHeader='HDR5B9521916175535803215.tmp'
+		$end 'SolutionManager'
+		$begin 'UserDefinedSolutionMgr'
+			NextUniqueID=1000000
+			MoveBackwards=false
+		$end 'UserDefinedSolutionMgr'
+		$begin 'DatasetSolutionMgr'
+			NextUniqueID=2000000
+			MoveBackwards=false
+		$end 'DatasetSolutionMgr'
+		Notes=$begin_cdata$ $end_cdata$
+		$begin 'AnimationSetups'
+		$end 'AnimationSetups'
+		CacheHeaderFile='HDR5B9221916175535803114.tmp'
+	$end 'HFSSModel'
+	$begin 'DataInstances'
+		DesignEditor='TopLevel'
+		Refdes('0', 'U1')
+		$begin 'CompInstances'
+			$begin 'Compinst'
+				ID='0'
+				Status='Status'
+				CompName='HFSS_TLR'
+				GatesInUse()
+				$begin 'Properties'
+					TextProp('ID', 'SRID', '', '0')
+				$end 'Properties'
+				$begin 'Parameters'
+					MenuProp('CoSimulator', 'OHD', '', 'DefaultNetlist', 0)
+					ButtonProp('CosimDefinition', 'OHD', '', '', 'Edit', 40501, ButtonPropClientData())
+				$end 'Parameters'
+			$end 'Compinst'
+		$end 'CompInstances'
+		$begin 'Instance'
+			DesignEditor='HFSS_TLR'
+			ID='0'
+			$begin 'HfssDesignInstance'
+				DesignInstanceID=1
+				$begin 'WindowPosition'
+					$begin 'EditorWindow'
+						Circuit(Editor3d(View('View Orientation Gadget'=1, WindowPos(3, -1, -1, -9, -38, 0, 0, 1251, 437), OrientationMatrix(-0.221487671136856, 0.196695879101753, 0.512107193470001, 0, 0.548559844493866, 0.084571860730648, 0.204769238829613, 0, -0.00512630678713322, 0.551503598690033, -0.214045897126198, 0, 0.476898193359375, -14.2895698547363, -0.038055419921875, 1, 0, -36.579460144043, 42.7118225097656, -39.9745597839355, 10.1506910324097, -214.470779418945, 198.49201965332), Drawings[9: 'ground', 'dielectric', 'signal', 'Patch_Antenna', 'Region', 'Probe', 'Probe_feed_wire', 'Probe_feed_outer', 'Probe_feed_outer_ObjectFromFace1'], 'View Data'('Render Mode'=1, 'Show Ruler'=1, 'Coordinate Systems View Mode'=1, 'CS Triad View Mode'=0, 'Render Facets'=1, GridVisible=1, GridAutoAdjust=1, GridAutoExtents=1, GridType='Rect', GridStyle='Line', NumPixels=30, dXForGrid=5, dYForGrid=5, dZForGrid=5, dRForGrid=5, dThetaForGrid=10), ClipPlanes(ClipPlaneOptions(DisableWhenDrawingNewPlane=true, ForceOpqaueForUnclipped=false, ShowClipped=false, Transparency=0, HandleColor=16776960)))))
+					$end 'EditorWindow'
+				$end 'WindowPosition'
+				$begin 'ReportSetup'
+					$begin 'ReportManager'
+						$begin 'Reports'
+						$end 'Reports'
+						NextUniqueID=0
+						MoveBackwards=false
+						$begin 'NextVersID'
+							NextUniqueID=0
+							MoveBackwards=false
+						$end 'NextVersID'
+					$end 'ReportManager'
+					$begin 'Reports'
+					$end 'Reports'
+					$begin 'ReportsWindowInfoList'
+					$end 'ReportsWindowInfoList'
+				$end 'ReportSetup'
+				$begin 'Properties'
+				$end 'Properties'
+				$begin 'UserDefinedDocument'
+					$begin 'Data'
+					$end 'Data'
+				$end 'UserDefinedDocument'
+			$end 'HfssDesignInstance'
+		$end 'Instance'
+		$begin 'SODInfo'
+			$begin 'HFSS_TLR'
+				$begin 'CosimDefinition'
+					CosimDefName='DefaultNetlist'
+					$begin 'SODInstanceMap'
+					$end 'SODInstanceMap'
+					SODComponentList()
+				$end 'CosimDefinition'
+			$end 'HFSS_TLR'
+		$end 'SODInfo'
+	$end 'DataInstances'
+	$begin 'WBSystemIDToDesignInstanceIDMap'
+	$end 'WBSystemIDToDesignInstanceIDMap'
+	$begin 'WBSysIDSysDetails'
+	$end 'WBSysIDSysDetails'
+	$begin 'WBConnIDConnDetails'
+	$end 'WBConnIDConnDetails'
+	$begin 'WBMaterialGuidDetails'
+		WBMaterialGuidMap()
+	$end 'WBMaterialGuidDetails'
+	$begin 'MinervaProjectSettingsBlk'
+		MinervaRemoteFilePath=''
+		FolderContainerString=''
+	$end 'MinervaProjectSettingsBlk'
+$end 'AnsoftProject'
+$begin 'AllReferencedFilesForProject'
+$end 'AllReferencedFilesForProject'
+$begin 'ProjectPreview'
+	IsEncrypted=false
+	Thumbnail64='/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\
+BAQICAQECAQEBAgICAgICAgICAQICAgICAgICAgL/2wBDAQEBAQEBAQEBAQECAQEBAgICAgICAgICAg\
+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgL/wAARCABgAGADASIAAhEBAxEB/\
+8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQR\
+BRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUp\
+TVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5us\
+LDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAA\
+AECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHB\
+CSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ\
+3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4u\
+Pk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD+/iiiigAooooAKKKKAPGP2gP2hfg7+y18LPEHx\
+q+PPjS38A/DPwxcaNaaz4jm0jxB4geC68QaxY6DpFta6H4U0m/1HVLiXVNRtU2WtpO0cZkuJQlvDNLH\
+2Hw0+JHgn4w/D3wV8Vfhtr1v4o8AfETwxo3jHwd4htra+sotX8Pa/Yw6lpd6bDVLWC606Z7W4j8y2u4\
+ILq3kDwXMMU8cka/if/wV08WfEz4lfH79iP8AZR+C/wACf+GofEGg+NL79sv4o/As/EDwf8MLPxR4G+\
+Dt3b+GvA9l4k8X+OUk0208K3njDxFrRuoLmGdLx/D0VqsEkkqtF+R9xbeLfFv7HX7K/wCwD8Y9G8V/B\
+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'
+	$begin 'DesignInfo'
+		DesignName='HFSS_TLR'
+		Notes=''
+		Factory='HFSS'
+		IsSolved=false
+		'Nominal Setups'[1: 'Patch_Antenna_Setup']
+		'Nominal Setup Types'[1: '']
+		'Optimetrics Setups'[0:]
+		'Optimetrics Experiment Types'[0:]
+		Image64='/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE\
+BAQICAQECAQEBAgICAgICAgICAQICAgICAgICAgL/2wBDAQEBAQEBAQEBAQECAQEBAgICAgICAgICAg\
+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgL/wAARCADIAMgDASIAAhEBAxEB/\
+8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQR\
+BRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUp\
+TVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5us\
+LDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAA\
+AECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHB\
+CSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ\
+3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4u\
+Pk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD+/iiiigAooooAKKKKACiiigAooooAKKKKACiii\
+gAooooAKKwfFXifQvBPhjxH4z8Uajb6P4Z8I6DrHifxFq92xW10rQtA0+41XV9RuWAO23g0+0uJXPZY\
+jX8WH7Pn7dP7avhz9pb4D/8ABRr4x/Fv4rD9h/8Aaq/a9+LvwTg+E3iH4g+ML34Y/D7wdqQstJ8MapF\
+4RvNYfR9O07SptY1d7OW0txcmf4Nay0hb7SfPAP7baK/P/wDba/4KS/s9/sB+KPgB4c+Pdh8RRbftDa\
+94l0TQPFPg3w/omveHfBkHhDUfAdh4g1/x6t54os9QttFgj+IOlXGNI0/WL2SDTrzy7N50t4LnyL4cf\
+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\
+lp/bvgrwnqek6ru0rVrJ/O07Ub20fzcw3Eq4Y87qcten7VqFoTXM9Iu7p2s3om7P3W7qz3VpPllVUMR\
+S9s1T5YTXM9IO8qdrN6Juz91vmVnurSf1HRXkX/Ce/ES//wBE0j4GeL9N1CX/AI973x54v+GGieFIfL\
+/ey/2rqfgjxl4m1S23QJKkH2XQ73fcyQxzfZrd5ru3P+L9av8A9Ei+Hv2f/scvjH/a/nf+EL/wjn2fy\
+v8AqK/bPtv/AC4/Zf8ATNfbRekYTk+3JKP4yUYr5tdld6G3t4vSNOcpduSUfxmoxXza7K70PXaK8i/4\
+Qj4m6p/pGvfGzV9IvE/cx23wx8DeBvDmgvbL86T3dj8SNL8ZX0urmWSZZJYtTgtGhit0jsIpo57i6P8\
+AhS3hmb99qXif4u6lqEv72/1H/hd3xb0T7feyfPdXv9jeFfGWn6XpHmzmST7LpthZWFv5nlWdpbW6Rw\
+oc9V/DR5f8Ukvu5ef8UvUftK0vhocr/vyil8uT2n4pep6Nr3iDQfC2k3eveJ9b0jw5odh5H27Wde1Ky\
+0jSbP7Vcw2dt9r1HUJo4bfzLy4t4o97jfJOka5ZlB85/wCF9fCC4+TQfHekeObwfPJpPwxS++KuvW9s\
+OH1G78PfDe01W+s9ISVoYpL2W3S0jmu7eCSZZriBJNfQfg98JPC2rWmveGPhb8OfDmuWHn/YdZ0HwR4\
+Z0jVrP7VbTWdz9k1HT9Mjmt/Ms7i4ik2ON8c7xtlWYH0aj9+9bwp+VpT+d7w+6z736Jf7TLW8KflaU/\
+ne9O3a3K+99bLyL/ha97f/AL7wr8Jfi74r09f3U2o/8I/oPw+8m9X55LL+xvjN4p8M6pc7YHt5PtUFh\
+NYP9p8qK7kuIbqG3P8AhJvjRf8A+l6R8KPCGm6fL/x72Xjz4sT6J4rh8v8AdS/2rpngj4deJtLtt06S\
+vB9l1y9320kMk32a4ea0t/XaKPZ1Hq68k/JQS+ScZP75P1D2VV6vEST/ALqgl8lKMnb1k/U8i/4R/wC\
+ONx/o958UPhza2c/7m7ufD/wc12w163tpfknn0S+174x6rY2erpEztbS3umalaRzKj3FheQh7eQ/4VR\
+e3/wC58VfFr4u+K9PX97Dp3/CQaD8PvJvV+SO9/tn4M+FvDOqXO2B7iP7LPfzWD/afNltJLiG1mt/Xa\
+KPYU+vNJdnOck/VOTT+aH9Xp9eaS7SnOSfqpSafzR5F/wAKI+FNz/yMHhX/AIT3Z/x6f8LU1zxJ8XP7\
+J3f8fH9g/wDCztY1b/hH/P2w/avsP2f7X9jt/tPm/Zrfy/RtB8P6D4W0m00HwxomkeHNDsPP+w6NoOm\
+2WkaTZ/arma8ufsmnafDHDb+ZeXFxLJsQb5J3kbLMxOvRVRpUoO8KcYPa6SWnyXkioUaVN81OlGD2uo\
+pO3bReS+4KKKK0NAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiig\
+AooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiii\
+gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAP//\
+Z'
+	$end 'DesignInfo'
+$end 'ProjectPreview'

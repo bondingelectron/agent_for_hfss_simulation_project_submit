@@ -1,0 +1,10 @@
+Desktop messages:
+[warning] 'Solve inside' for object 'Probe_feed_outer_ObjectFromFace1' is unset, due to material assignment change. (7:02:17 ÏÂÎç  8ÔÂ 22, 2
+Design validation check PASSED.
+Design validation messages:
+** End of design validation messages. **
+Excitations check:
+Analysis setup messages:
+Detected setup and sweep: 
+Patch_Antenna_Setup
+ |__ Sweep1

@@ -1,0 +1,116 @@
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:36:45 下午  8月 20, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+hical Mode: No Project??
+Starting Batch Run: 8:37:53 下午  8月 20, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53289. 
+-- Message Window --
+Stopping Batch Run: 8:38:44 下午  8月 20, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:39:25 下午  8月 20, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53342. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_YTS' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Radiation Rad__G5LY30 has been created.
+        [info] Boundary Lumped Port FeedPort has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project bowtie_antenna_2GHz Saved correctly
+        [info] Design validation checks.
+        [info] Project bowtie_antenna_2GHz Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup None solved correctly in 0.0h 2.0m 11.0s
+-- Message Window --
+Stopping Batch Run: 8:41:46 下午  8月 20, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:42:59 下午  8月 20, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 11:05:20 下午  8月 20, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 11:09:51 下午  8月 20, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 57973. 
+        [info] Project Project12 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_YOM' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Radiation Rad__DC239Y has been created.
+        [info] Boundary Lumped Port FeedPort has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project bowtie_antenna_2GHz Saved correctly
+        [info] Design validation checks.
+        [info] Project bowtie_antenna_2GHz Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 224, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 180, in main
+        [error]     hfss.analyze()
+        [error]  on analyze_setup
+        [error] Last Electronics Desktop Message - [error]  on analyze_setup  
+        [error] Method arguments: 
+        [error]     cores = 4 
+        [error]     tasks = 1 
+        [error]     gpus = 1 
+        [error]     use_auto_settings = True 
+        [error]     blocking = True 
+        [error] **************************************************************
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.037859201431274414
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 11:12:16 下午  8月 20, 2025

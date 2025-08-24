@@ -1,0 +1,38 @@
+2025-08-24 09:10:10,984 - INFO - 开始微带贴片天线仿真脚本...
+2025-08-24 09:10:10,984 - INFO - 初始化HFSS会话...
+2025-08-24 09:10:10,984 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-24 09:10:10,985 - INFO - PyAEDT version 0.18.1.
+2025-08-24 09:10:10,985 - INFO - Initializing new Desktop session.
+2025-08-24 09:10:10,985 - INFO - Log on console is enabled.
+2025-08-24 09:10:10,986 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_1dbf70f3-a72e-480e-99e0-12d1c6c287c4.log is enabled.
+2025-08-24 09:10:10,986 - INFO - Log on AEDT is disabled.
+2025-08-24 09:10:10,986 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-24 09:10:10,989 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-24 09:10:11,620 - INFO - New AEDT session is starting on gRPC port 61273.
+2025-08-24 09:10:22,838 - INFO - Electronics Desktop started on gRPC port: 61273 after 11.20951795578003 seconds.
+2025-08-24 09:10:22,838 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-24 09:10:22,864 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 14052.
+2025-08-24 09:10:22,985 - INFO - Project Project15 has been created.
+2025-08-24 09:10:22,992 - INFO - No design is present. Inserting a new design.
+2025-08-24 09:10:24,849 - INFO - Added design 'HFSS_8EC' of type HFSS.
+2025-08-24 09:10:25,024 - INFO - Aedt Objects correctly read
+2025-08-24 09:10:25,027 - INFO - HFSS会话初始化成功
+2025-08-24 09:10:25,063 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:10:25,085 - INFO - 设置模型单位为毫米
+2025-08-24 09:10:25,091 - INFO - 计算得到的贴片尺寸: 长度=-525.13mm, 宽度=38.04mm
+2025-08-24 09:10:25,092 - INFO - 创建FR4基板...
+2025-08-24 09:10:25,126 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:10:25,809 - INFO - 创建接地板...
+2025-08-24 09:10:25,891 - INFO - 创建贴片...
+2025-08-24 09:10:25,957 - INFO - 创建微带馈线...
+2025-08-24 09:10:26,032 - INFO - 合并贴片和馈线...
+2025-08-24 09:10:26,100 - INFO - Parsing design objects. This operation can take time
+2025-08-24 09:10:26,107 - INFO - Refreshing objects from AEDT file
+2025-08-24 09:10:26,133 - INFO - 3D Modeler objects parsed. Elapsed time: 0m 0sec
+2025-08-24 09:10:26,154 - INFO - Union of 2 objects has been executed.
+2025-08-24 09:10:26,155 - INFO - 创建空气区域...
+2025-08-24 09:10:26,229 - INFO - 分配辐射边界条件...
+2025-08-24 09:10:26,337 - INFO - Boundary Radiation Rad__1KDJ66 has been created.
+2025-08-24 09:10:26,337 - INFO - 创建波端口...
+2025-08-24 09:10:26,460 - ERROR - 创建微带贴片天线时出错: Failed to execute gRPC AEDT command: GetFaceIDs
+2025-08-24 09:10:26,461 - ERROR - 脚本执行失败: Failed to execute gRPC AEDT command: GetFaceIDs

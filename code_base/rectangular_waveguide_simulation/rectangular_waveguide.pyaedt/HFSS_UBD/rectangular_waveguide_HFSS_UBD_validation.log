@@ -1,0 +1,11 @@
+Desktop messages:
+Design validation check ERROR.
+Design validation messages:
+[error] Port 'Port1': A wave port must have 'solve inside' objects on one side only. An internal wave port requires a PEC object to be attached to and cover the opposite side before the solution can proceed.
+[error] Port 'Port2': A wave port must have 'solve inside' objects on one side only. An internal wave port requires a PEC object to be attached to and cover the opposite side before the solution can proceed.
+** End of design validation messages. **
+Excitations check:
+Analysis setup messages:
+Detected setup and sweep: 
+WaveguideSetup
+ |__ FrequencySweep

@@ -1,0 +1,2591 @@
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:32:29 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+[error] Request name electronics_desktop does not exist in the licensing pool.
+Cannot connect to license server system.
+ The license server manager (lmgrd) has not been started yet,
+ the wrong port@host or license file is being used, or the
+ port or hostname in the license file has been changed.
+Feature
+electronics_desktop
+Server name
+10.30.133.228
+License path
+1055@ADMINISTRATOR;
+FlexNet Licensing error
+-15,10.  System Error
+10061 "WinSock
+Connection refused"
+
+
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:34:29 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[error] At least one material assignment should have solve inside set!
+Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+g used by another application, script or extension wizard.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:38:00 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+hical Mode: No Project??
+Starting Batch Run: 12:38:56 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58358. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_QSM' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup WaveguideSetup
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.03385567665100098
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 221, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 208, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 165, in create_rectangular_waveguide_simulation
+        [error]     report = hfss.post.reports_by_category.fields(
+        [error] Reports.fields() got an unexpected keyword argument 'quantity' on fields
+        [error] Method arguments: 
+        [error]     setup = WaveguideSetup : LastAdaptive 
+        [error]     quantity = Mag_E 
+        [error]     plot_name = ElectricFieldDistribution 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 221, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 208, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 183, in create_rectangular_waveguide_simulation
+        [error]     report = hfss.post.reports_by_category.modal_solution(
+        [error] Reports.modal_solution() got an unexpected keyword argument 'plot_name' on modal_solution
+        [error] Method arguments: 
+        [error]     setup = WaveguideSetup 
+        [error]     plot_name = S_Parameters 
+        [error] **************************************************************
+-- Message Window --
+Stopping Batch Run: 12:39:09 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:40:16 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58429. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_LFX' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup WaveguideSetup
+-- Message Window --
+Stopping Batch Run: 12:40:28 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:41:08 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58477. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_0K2' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup WaveguideSetup
+-- Message Window --
+Stopping Batch Run: 12:41:20 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:42:28 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58542. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_LHS' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Radiation Rad__BAOZAC has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup WaveguideSetup solved correctly in 0.0h 0.0m 44.0s
+-- Message Window --
+Stopping Batch Run: 12:43:23 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 1:18:17 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59113. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_KO6' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Radiation Rad__LTNIUW has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup WaveguideSetup solved correctly in 0.0h 0.0m 44.0s
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.037878990173339844
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 1:19:13 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 1:23:06 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59317. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_LQS' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Radiation Rad__PB5BN4 has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup WaveguideSetup solved correctly in 0.0h 0.0m 48.0s
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.03353691101074219
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+        [info] Active Design set to HFSS_LQS
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 228, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 215, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 185, in create_rectangular_waveguide_simulation
+        [error]     report = hfss.post.create_report(
+        [error] Postprocessorcommon.create_report() got an unexpected keyword argument 'setup' on create_report
+        [error] Last Electronics Desktop Message - [error] script macro error: plot definition data is not valid for this defintion type. (1:24:05 下午  8月
+        [error] Method arguments: 
+        [error]     expressions = ['dB(S(Port1,Port1))', 'dB(S(Port2,Port2))', 'dB(S(Port1,Port2))', 'dB(S(Port2,Port1))'] 
+        [error]     report_category = Modal Solution Data 
+        [error]     plot_type = Rectangular Plot 
+        [error]     plot_name = S_Parameters_Plot 
+        [error]     setup = WaveguideSetup 
+        [error] **************************************************************
+-- Message Window --
+Stopping Batch Run: 1:24:06 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 1:25:55 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59455. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_3FX' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Radiation Rad__CV26VY has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup WaveguideSetup solved correctly in 0.0h 0.0m 46.0s
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.03481125831604004
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+        [info] Active Design set to HFSS_3FX
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 228, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 215, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 186, in create_rectangular_waveguide_simulation
+        [error]     report = setup.create_report(
+        [error] Commonsetup.create_report() got an unexpected keyword argument 'plot_name' on create_report
+        [error] Last Electronics Desktop Message - [error] script macro error: plot definition data is not valid for this defintion type. (1:26:51 下午  8月
+        [error] Method arguments: 
+        [error]     expressions = ['dB(S(Port1,Port1))', 'dB(S(Port2,Port2))', 'dB(S(Port1,Port2))', 'dB(S(Port2,Port1))'] 
+        [error]     report_category = Modal Solution Data 
+        [error]     plot_type = Rectangular Plot 
+        [error]     plot_name = S_Parameters_Plot 
+        [error] **************************************************************
+-- Message Window --
+Stopping Batch Run: 1:26:52 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 1:33:17 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59638. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_ET3' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Radiation Rad__XZ6K71 has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup WaveguideSetup solved correctly in 0.0h 0.0m 45.0s
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.03685641288757324
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+        [info] Active Design set to HFSS_ET3
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 227, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 214, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 185, in create_rectangular_waveguide_simulation
+        [error]     report = hfss.post.create_report(
+        [error] Postprocessorcommon.create_report() got an unexpected keyword argument 'name' on create_report
+        [error] Last Electronics Desktop Message - [error] script macro error: plot definition data is not valid for this defintion type. (1:34:14 下午  8月
+        [error] Method arguments: 
+        [error]     expressions = ['dB(S(Port1,Port1))', 'dB(S(Port2,Port2))', 'dB(S(Port1,Port2))', 'dB(S(Port2,Port1))'] 
+        [error]     report_category = Modal Solution Data 
+        [error]     plot_type = Rectangular Plot 
+        [error]     name = S_Parameters_Plot 
+        [error] **************************************************************
+-- Message Window --
+Stopping Batch Run: 1:34:14 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 1:40:36 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59909. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_SYY' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Radiation Rad__79FRPX has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 226, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 213, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 154, in create_rectangular_waveguide_simulation
+        [error]     hfss.analyze(setup_name)
+        [error]  on analyze_setup
+        [error] Last Electronics Desktop Message - [error]  on analyze_setup  
+        [error] Method arguments: 
+        [error]     name = WaveguideSetup 
+        [error]     cores = 4 
+        [error]     tasks = 1 
+        [error]     gpus = 1 
+        [error]     use_auto_settings = True 
+        [error]     blocking = True 
+        [error] **************************************************************
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.03290748596191406
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+        [info] Active Design set to HFSS_SYY
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 226, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 213, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 193, in create_rectangular_waveguide_simulation
+        [error]     hfss.post.export_report_to_csv(project_dir=project_dir, plot_name="S_Parameters_Plot")
+        [error] AEDT API Error on export_report_to_file
+        [error] Last Electronics Desktop Message - [error] report 's_parameters_plot' not found. (1:41:36 下午  8月
+        [error] Method arguments: 
+        [error]     output_dir = D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation 
+        [error]     plot_name = S_Parameters_Plot 
+        [error]     extension = .csv 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 226, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 213, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 197, in create_rectangular_waveguide_simulation
+        [error]     hfss.post.export_report_to_jpg(project_path=project_dir, plot_name="S_Parameters_Plot")
+        [error] AEDT API Error on export_report_to_jpg
+        [error] Last Electronics Desktop Message - [error] report 's_parameters_plot' not found. (1:41:36 下午  8月
+        [error] Method arguments: 
+        [error]     project_path = D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation 
+        [error]     plot_name = S_Parameters_Plot 
+        [error] **************************************************************
+-- Message Window --
+Stopping Batch Run: 1:41:36 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 1:43:56 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 60046. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_7TE' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall has been created.
+        [info] Boundary Radiation Rad__KJXOK8 has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup WaveguideSetup solved correctly in 0.0h 0.0m 46.0s
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.03688406944274902
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+        [info] Active Design set to HFSS_7TE
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 226, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 213, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 193, in create_rectangular_waveguide_simulation
+        [error]     hfss.post.export_report_to_csv(project_dir=project_dir, plot_name="S_Parameters_Plot")
+        [error] AEDT API Error on export_report_to_file
+        [error] Last Electronics Desktop Message - [error] report 's_parameters_plot' not found. (1:44:53 下午  8月
+        [error] Method arguments: 
+        [error]     output_dir = D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation 
+        [error]     plot_name = S_Parameters_Plot 
+        [error]     extension = .csv 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 226, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 213, in main
+        [error]     hfss, project_path = create_rectangular_waveguide_simulation()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation\rectangular_waveguide_simulation.py", line 197, in create_rectangular_waveguide_simulation
+        [error]     hfss.post.export_report_to_jpg(project_path=project_dir, plot_name="S_Parameters_Plot")
+        [error] AEDT API Error on export_report_to_jpg
+        [error] Last Electronics Desktop Message - [error] report 's_parameters_plot' not found. (1:44:53 下午  8月
+        [error] Method arguments: 
+        [error]     project_path = D:\college activities\AI_for_Sci_Beijing\project\rectangular_waveguide_simulation 
+        [error]     plot_name = S_Parameters_Plot 
+        [error] **************************************************************
+-- Message Window --
+Stopping Batch Run: 1:44:54 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 2:12:56 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 60538. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_UBD' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall_1 has been created.
+        [info] Boundary Perfect E WaveguideWall_2 has been created.
+        [info] Boundary Perfect E WaveguideWall_3 has been created.
+        [info] Boundary Perfect E WaveguideWall_4 has been created.
+        [info] Boundary Radiation Rad__AGOA8C has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup WaveguideSetup
+-- Message Window --
+Stopping Batch Run: 2:13:09 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 2:14:38 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 60593. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_KB1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall_1 has been created.
+        [info] Boundary Perfect E WaveguideWall_2 has been created.
+        [info] Boundary Perfect E WaveguideWall_3 has been created.
+        [info] Boundary Perfect E WaveguideWall_4 has been created.
+        [info] Boundary Radiation Rad__HXIM8L has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup WaveguideSetup
+-- Message Window --
+Stopping Batch Run: 2:14:50 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 2:18:11 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 60704. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_M4N' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall_1 has been created.
+        [info] Boundary Perfect E WaveguideWall_2 has been created.
+        [info] Boundary Perfect E WaveguideWall_3 has been created.
+        [info] Boundary Perfect E WaveguideWall_4 has been created.
+        [info] Boundary Radiation Rad__WSMVP7 has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup WaveguideSetup
+-- Message Window --
+Stopping Batch Run: 2:18:23 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 2:34:56 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 61070. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_I6W' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Perfect E WaveguideWall_1 has been created.
+        [info] Boundary Perfect E WaveguideWall_2 has been created.
+        [info] Boundary Perfect E WaveguideWall_3 has been created.
+        [info] Boundary Perfect E WaveguideWall_4 has been created.
+        [info] Boundary Radiation Rad__VBT4ZD has been created.
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Wave Port Port2 has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Design validation checks.
+        [info] Project rectangular_waveguide Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup WaveguideSetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup WaveguideSetup solved correctly in 0.0h 0.0m 46.0s
+-- Message Window --
+Stopping Batch Run: 2:35:52 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:19:48 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 51506. 
+-- Message Window --
+Stopping Batch Run: 7:19:55 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:20:36 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 51566. 
+        [info] Active Design set to HFSS_KMS
+        [info] Project cylinder_design set to active.
+        [info] Active Design set to HFSS_KMS
+        [info] Aedt Objects correctly read
+-- Message Window --
+Stopping Batch Run: 7:20:46 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:21:26 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 51624. 
+        [info] Active Design set to HFSS_KMS
+        [info] Project cylinder_design set to active.
+        [info] Active Design set to HFSS_KMS
+        [info] Aedt Objects correctly read
+        [info] No project is defined. Project cylinder_design exists and has been read.
+        [info] Active Design set to HFSS_KMS
+        [info] Active Design set to HFSS_KMS
+        [info] Aedt Objects correctly read
+-- Message Window --
+Stopping Batch Run: 7:21:35 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:22:57 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 51681. 
+        [info] Active Design set to HFSS_KMS
+        [info] Project cylinder_design set to active.
+        [info] Active Design set to HFSS_KMS
+        [info] Aedt Objects correctly read
+        [info] No project is defined. Project cylinder_design exists and has been read.
+        [info] Active Design set to HFSS_KMS
+        [info] Active Design set to HFSS_KMS
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 7:23:07 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:23:55 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 51730. 
+        [info] Active Design set to HFSS_KMS
+        [info] Project cylinder_design set to active.
+        [info] Active Design set to HFSS_KMS
+        [info] Aedt Objects correctly read
+        [info] No project is defined. Project cylinder_design exists and has been read.
+        [info] Active Design set to HFSS_KMS
+        [info] Active Design set to HFSS_KMS
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 7:24:04 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:39:08 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 51985. 
+        [info] Active Design set to HFSS_I6W
+        [info] Project rectangular_waveguide set to active.
+        [info] Active Design set to HFSS_I6W
+        [info] Aedt Objects correctly read
+-- Message Window --
+Stopping Batch Run: 7:39:18 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:43:04 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 52080. 
+        [info] Active Design set to HFSS_I6W
+        [info] Project rectangular_waveguide set to active.
+        [info] Active Design set to HFSS_I6W
+        [info] Aedt Objects correctly read
+        [info] No project is defined. Project rectangular_waveguide exists and has been read.
+        [info] Active Design set to HFSS_I6W
+        [info] Active Design set to HFSS_I6W
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 7:43:13 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:10:00 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:11:17 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:12:23 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53580. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 75, in <module>
+        [error]     circle = hfss.modeler.create_circle(
+        [error] Primitives3d.create_circle() missing 1 required positional argument: 'orientation' on create_circle
+        [error] Last Electronics Desktop Message - [error] primitives3d.create_circle() missing 1 required positional argument: 'orientation' on create_circle  
+        [error] Method arguments: 
+        [error]     origin = ['0mm', '-d/2-wmm', '0mm'] 
+        [error]     radius = rin 
+        [error]     name = Circle3 
+        [error]     axis = Z 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 83, in <module>
+        [error]     covered_circle = hfss.modeler.cover_lines(circle)
+        [error] AEDT API Error on cover_lines
+        [error] Last Electronics Desktop Message - [error] script macro error: selections: part with name "false" is not found! selections: at least one part should be selected for the operation.  (9:12:32 下午  8月
+        [error] **************************************************************
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:12:32 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:13:29 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53666. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:13:38 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:16:58 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53721. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:17:08 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:25:24 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53885. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Boundary Radiation RadiationBoundary has been created.
+        [info] Project Bowtie_Antenna Saved correctly
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:25:34 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:26:07 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53932. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 97, in <module>
+        [error]     hfss.modeler[polyline].material_name = "pec"
+        [error] AEDT API Error on _change_geometry_property
+        [error] Last Electronics Desktop Message - [error] script macro error: property 'material' does not exist. (9:26:16 下午  8月
+        [error] Method arguments: 
+        [error]     vPropChange = ['NAME:Material', 'Value:=', '"pec"'] 
+        [error]     names_list = BowtiePolyline 
+        [error] **************************************************************
+        [info] Boundary Radiation RadiationBoundary has been created.
+        [info] Project Bowtie_Antenna Saved correctly
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:26:17 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:27:03 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53982. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Boundary Radiation RadiationBoundary has been created.
+        [info] Project Bowtie_Antenna Saved correctly
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:27:13 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:27:43 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54029. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Boundary Radiation RadiationBoundary has been created.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 126, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'lumpedport': length of port lines must be greater than zero. (9:27:53 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 126, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] Failed to create boundary lumped port lumpedport on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     lumped_port = hfss.lumped_port(port_line, name="lumpedport")  
+        [error] Method arguments: 
+        [error]     name = LumpedPort 
+        [error]     props = {'Objects': ['PortLine'], 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': True, 'IntLine': {'Start': ['0.0mm', '0.0mm', '0.0mm'], 'End': ['0.0mm', '0.0mm', '0.0mm']}, 'AlignmentGroup': 
+        [error] 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm'}}, 'ShowReporterFilter': False, 'ReporterFilter': [True], 'Impedance': '50ohm'} 
+        [error]     boundary_type = Lumped Port 
+        [error] **************************************************************
+        [info] Project Bowtie_Antenna Saved correctly
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:27:53 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:28:57 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54115. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Boundary Radiation RadiationBoundary has been created.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 128, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'lumpedport': length of port lines must be greater than zero. (9:29:08 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 128, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] Failed to create boundary lumped port lumpedport on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     lumped_port = hfss.lumped_port(port_line, name="lumpedport")  
+        [error] Method arguments: 
+        [error]     name = LumpedPort 
+        [error]     props = {'Objects': ['PortLine'], 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': True, 'IntLine': {'Start': ['0.0mm', '0.0mm', '0.0mm'], 'End': ['0.0mm', '0.0mm', '0.0mm']}, 'AlignmentGroup': 
+        [error] 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm'}}, 'ShowReporterFilter': False, 'ReporterFilter': [True], 'Impedance': '50ohm'} 
+        [error]     boundary_type = Lumped Port 
+        [error] **************************************************************
+        [info] Project Bowtie_Antenna Saved correctly
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:29:09 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:30:02 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54180. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Boundary Radiation RadiationBoundary has been created.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 128, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'lumpedport': length of port lines must be greater than zero. (9:30:11 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 128, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] Failed to create boundary lumped port lumpedport on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     lumped_port = hfss.lumped_port(port_line, name="lumpedport")  
+        [error] Method arguments: 
+        [error]     name = LumpedPort 
+        [error]     props = {'Objects': ['PortLine'], 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': True, 'IntLine': {'Start': ['0.0mm', '0.0mm', '0.0mm'], 'End': ['0.0mm', '0.0mm', '0.0mm']}, 'AlignmentGroup': 
+        [error] 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm'}}, 'ShowReporterFilter': False, 'ReporterFilter': [True], 'Impedance': '50ohm'} 
+        [error]     boundary_type = Lumped Port 
+        [error] **************************************************************
+        [info] Project Bowtie_Antenna Saved correctly
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:30:12 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:30:56 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54229. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Boundary Radiation RadiationBoundary has been created.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 128, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'lumpedport': length of port lines must be greater than zero. (9:31:05 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 128, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] Failed to create boundary lumped port lumpedport on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     lumped_port = hfss.lumped_port(port_line, name="lumpedport")  
+        [error] Method arguments: 
+        [error]     name = LumpedPort 
+        [error]     props = {'Objects': ['PortLine'], 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': True, 'IntLine': {'Start': ['0.0mm', '0.0mm', '0.0mm'], 'End': ['0.0mm', '0.0mm', '0.0mm']}, 'AlignmentGroup': 
+        [error] 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm'}}, 'ShowReporterFilter': False, 'ReporterFilter': [True], 'Impedance': '50ohm'} 
+        [error]     boundary_type = Lumped Port 
+        [error] **************************************************************
+        [info] Project Bowtie_Antenna Saved correctly
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:31:07 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:32:17 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54286. 
+        [info] Project Bowtie_Antenna has been created.
+        [info] Added design 'HFSSDesign1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material humanbody does not exist.
+        [info] Boundary Radiation RadiationBoundary has been created.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 128, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'lumpedport': length of port lines must be greater than zero. (9:32:26 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_simulation\bowtie_antenna_simulation.py", line 128, in <module>
+        [error]     lumped_port = hfss.lumped_port(port_line, name="LumpedPort")
+        [error] Failed to create boundary lumped port lumpedport on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     lumped_port = hfss.lumped_port(port_line, name="lumpedport")  
+        [error] Method arguments: 
+        [error]     name = LumpedPort 
+        [error]     props = {'Objects': ['PortLine'], 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': True, 'IntLine': {'Start': ['0.0mm', '0.0mm', '0.0mm'], 'End': ['0.0mm', '0.0mm', '0.0mm']}, 'AlignmentGroup': 
+        [error] 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm'}}, 'ShowReporterFilter': False, 'ReporterFilter': [True], 'Impedance': '50ohm'} 
+        [error]     boundary_type = Lumped Port 
+        [error] **************************************************************
+        [info] Project Bowtie_Antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup MySetup
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup MySetup
+        [info] Project Bowtie_Antenna Saved correctly
+-- Message Window --
+Stopping Batch Run: 9:32:30 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:50:20 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54641. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_K96' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Project BUAA_modeling Saved correctly
+        [info] Design validation checks.
+-- Message Window --
+Stopping Batch Run: 9:50:29 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:51:43 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54719. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_314' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Project BUAA_modeling Saved correctly
+        [info] Design validation checks.
+-- Message Window --
+Stopping Batch Run: 9:51:53 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:52:24 下午  8月 19, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54767. 
+        [info] Project Project11 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_7S2' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Project BUAA_modeling Saved correctly
+        [info] Design validation checks.
+-- Message Window --
+Stopping Batch Run: 9:52:34 下午  8月 19, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:05:12 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53189. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_ZZH' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 95, in <module>
+        [error]     patch = hfss.modeler.create_circle(
+        [error] Primitives3d.create_circle() missing 1 required positional argument: 'orientation' on create_circle
+        [error] Last Electronics Desktop Message - [error] primitives3d.create_circle() missing 1 required positional argument: 'orientation' on create_circle  
+        [error] Method arguments: 
+        [error]     origin = [0, 0, 1.6] 
+        [error]     radius = 22.222222222222218 
+        [error]     name = Patch 
+        [error]     material = copper 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 125, in <module>
+        [error]     hfss.modeler.subtract(
+        [error] AEDT API Error on subtract
+        [error] Last Electronics Desktop Message - [error] script macro error: selections: part with name "patch" is not found!  (8:05:24 下午  8月
+        [error] Method arguments: 
+        [error]     blank_list = ['Patch'] 
+        [error]     tool_list = ['Truncation_1', 'Truncation_2', 'Truncation_3', 'Truncation_4'] 
+        [error] **************************************************************
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Deleted 1 Objects: Truncation_1.
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Deleted 1 Objects: Truncation_2.
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Deleted 1 Objects: Truncation_3.
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [info] Deleted 1 Objects: Truncation_4.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 155, in <module>
+        [error]     port = hfss.lumped_port(
+        [error] Object of type 'int' has no len() on lumped_port
+        [error] Last Electronics Desktop Message - [error]     port = hfss.lumped_port(  
+        [error] Method arguments: 
+        [error]     assignment = ['Feed_Via'] 
+        [error]     reference = ['Ground'] 
+        [error]     name = Feed_Port 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__L50630 has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 190, in <module>
+        [error]     hfss.mesh.assign_length_mesh(
+        [error] Mesh.assign_length_mesh() got an unexpected keyword argument 'objects' on assign_length_mesh
+        [error] Last Electronics Desktop Message - [error] mesh.assign_length_mesh() got an unexpected keyword argument 'objects' on assign_length_mesh  
+        [error] Method arguments: 
+        [error]     maximum_length = 0.2mm 
+        [error]     name = Mesh_Antenna 
+        [error]     objects = ['Patch', 'Substrate', 'Feed_Via'] 
+        [error] **************************************************************
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 206, in <module>
+        [error]     validation_result = hfss.validate_full_design()
+        [error] 'nonetype' object has no attribute 'strip' on validate_full_design
+        [error] Last Electronics Desktop Message - [error] 'nonetype' object has no attribute 'strip' on validate_full_design  
+        [error] **************************************************************
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:05:28 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:06:57 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53286. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_TB1' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 155, in <module>
+        [error]     port = hfss.lumped_port(
+        [error] 'nonetype' object is not iterable on _create_lumped_driven
+        [error] Last Electronics Desktop Message - [error] 'nonetype' object is not iterable on _create_lumped_driven  
+        [error] Method arguments: 
+        [error]     assignment = Feed_Via 
+        [error]     impedance = 50 
+        [error]     port_name = Feed_Port 
+        [error]     renorm = True 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__W60DVF has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:07:10 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:08:45 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53365. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_H1D' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 165, in <module>
+        [error]     port = hfss.lumped_port(
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'feed_port': length of port lines must be greater than zero. (8:08:54 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 165, in <module>
+        [error]     port = hfss.lumped_port(
+        [error] Failed to create boundary lumped port feed_port on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     port = hfss.lumped_port(  
+        [error] Method arguments: 
+        [error]     name = Feed_Port 
+        [error]     props = {'Objects': ['Probe_Pad'], 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': True, 'IntLine': {'Start': ['6.166666666667mm', '6.666666666667mm', '2.6mm'], 'End': ['6.166666666667mm', '6.6
+        [error] 66666666667mm', '2.6mm']}, 'AlignmentGroup': 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm'}}, 'ShowReporterFilter': False, 'ReporterFilter': [True], 'Impedance': '50ohm'} 
+        [error]     boundary_type = Lumped Port 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__5SK1JJ has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:08:58 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:09:52 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53433. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_BRG' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [error] Error in connection. Reverting Operation
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 175, in <module>
+        [error]     port = hfss.create_lumped_rlc_between_objects(
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] body could not be created for part because of invalid parameters to connect operation. (8:10:01 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 175, in <module>
+        [error]     port = hfss.create_lumped_rlc_between_objects(
+        [error] Failed to create boundary lumped rlc feed_port on _create_boundary
+        [error] Last Electronics Desktop Message - [error] parasolid error: invalid loft profile (8:10:01 下午  8月
+        [error] Method arguments: 
+        [error]     name = Feed_Port 
+        [error]     props = {'Objects': ['Ground_Port_Pad_ObjectFromEdge2'], 'CurrentLine': {'Start': ['6.166666666667mm', '6.666666666667mm', '0.0mm'], 'End': ['6.166666666667mm', '6.666666666667mm', '0.0mm']}, 'RLC Type': 'Parallel', 'UseResist': True, 'Resistance
+        [error] ': '50ohm'} 
+        [error]     boundary_type = Lumped RLC 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__BHZLJX has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 229, in <module>
+        [error]     validation_result = hfss.validate_full_design()
+        [error] 'nonetype' object has no attribute 'strip' on validate_full_design
+        [error] Last Electronics Desktop Message - [error]     validation_result = hfss.validate_full_design()  
+        [error] **************************************************************
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:10:06 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:11:15 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53503. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_9CW' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 162, in <module>
+        [error]     port = hfss.lumped_port(
+        [error] 'nonetype' object is not iterable on _create_lumped_driven
+        [error] Last Electronics Desktop Message - [error] 'nonetype' object is not iterable on _create_lumped_driven  
+        [error] Method arguments: 
+        [error]     assignment = Probe_Via 
+        [error]     impedance = 50 
+        [error]     port_name = Feed_Port 
+        [error]     renorm = True 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__ZFWL36 has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:11:28 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:12:36 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53578. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_FFP' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+-- Message Window --
+Stopping Batch Run: 8:12:46 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:16:53 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53740. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_CD5' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 159, in <module>
+        [error]     port = hfss.lumped_port(
+        [error] 'nonetype' object is not iterable on _create_lumped_driven
+        [error] Last Electronics Desktop Message - [error] 'nonetype' object is not iterable on _create_lumped_driven  
+        [error] Method arguments: 
+        [error]     assignment = Feed_Via 
+        [error]     impedance = 50 
+        [error]     port_name = Feed_Port 
+        [error]     renorm = True 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__DGRCH1 has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:17:05 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:18:56 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53814. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_6LZ' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 159, in <module>
+        [error]     port = hfss.wave_port(
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'feed_port': all the faces selected to form a port source must lie on the same plane. (8:19:05 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 159, in <module>
+        [error]     port = hfss.wave_port(
+        [error] Failed to create boundary wave port feed_port on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     port = hfss.wave_port(  
+        [error] Method arguments: 
+        [error]     name = Feed_Port 
+        [error]     props = {'Objects': ['Feed_Via'], 'NumModes': 1, 'UseLineModeAlignment': False, 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': False, 'AlignmentGroup': 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm
+        [error] '}}, 'ShowReporterFilter': False, 'ReporterFilter': [True], 'UseAnalyticAlignment': False} 
+        [error]     boundary_type = Wave Port 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__KZGEDC has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:19:09 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:20:56 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53889. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_WPU' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 159, in <module>
+        [error]     port = hfss.create_lumped_rlc_between_objects(
+        [error] List index out of range on get_equivalent_parallel_edges
+        [error] Last Electronics Desktop Message - [error] list index out of range on get_equivalent_parallel_edges  
+        [error] Method arguments: 
+        [error]     assignment = [105, 7] 
+        [error]     port_on_plane = True 
+        [error]     axis = 2 
+        [error]     start_object = Feed_Via 
+        [error]     end_object = Ground 
+        [error] **************************************************************
+        [error] Error in connection. Reverting Operation
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 159, in <module>
+        [error]     port = hfss.create_lumped_rlc_between_objects(
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] body could not be created for part because of invalid parameters to connect operation. (8:21:05 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 159, in <module>
+        [error]     port = hfss.create_lumped_rlc_between_objects(
+        [error] Failed to create boundary lumped rlc feed_port on _create_boundary
+        [error] Last Electronics Desktop Message - [error] connect accepts all open or all closed loops/wires. (8:21:05 下午  8月
+        [error] Method arguments: 
+        [error]     name = Feed_Port 
+        [error]     props = {'Objects': ['Feed_Via_ObjectFromEdge3'], 'CurrentLine': {'Start': ['6.166666666667mm', '6.666666666667mm', '0.0mm'], 'End': ['-40.0mm', '0.0mm', '0.0mm']}, 'RLC Type': 'Parallel', 'UseResist': True, 'Resistance': '50ohm'} 
+        [error]     boundary_type = Lumped RLC 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__D4WPXL has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 213, in <module>
+        [error]     validation_result = hfss.validate_full_design()
+        [error] 'nonetype' object has no attribute 'strip' on validate_full_design
+        [error] Last Electronics Desktop Message - [error]     validation_result = hfss.validate_full_design()  
+        [error] **************************************************************
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:21:10 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:22:28 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 53963. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_EIM' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [error] Error in connection. Reverting Operation
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 159, in <module>
+        [error]     port = hfss.create_lumped_rlc_between_objects(
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] body could not be created for part because of invalid parameters to connect operation. (8:22:37 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 159, in <module>
+        [error]     port = hfss.create_lumped_rlc_between_objects(
+        [error] Failed to create boundary lumped rlc feed_port on _create_boundary
+        [error] Last Electronics Desktop Message - [error] parasolid error: invalid loft profile (8:22:37 下午  8月
+        [error] Method arguments: 
+        [error]     name = Feed_Port 
+        [error]     props = {'Objects': ['Ground_Port_Pad_ObjectFromEdge2'], 'CurrentLine': {'Start': ['6.166666666667mm', '6.666666666667mm', '0.0mm'], 'End': ['6.166666666667mm', '6.666666666667mm', '0.0mm']}, 'RLC Type': 'Parallel', 'UseResist': True, 'Resistance
+        [error] ': '50ohm'} 
+        [error]     boundary_type = Lumped RLC 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__85RWJD has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\cp_patch_antenna_2GHz\cp_patch_antenna.py", line 213, in <module>
+        [error]     validation_result = hfss.validate_full_design()
+        [error] 'nonetype' object has no attribute 'strip' on validate_full_design
+        [error] Last Electronics Desktop Message - [error]     validation_result = hfss.validate_full_design()  
+        [error] **************************************************************
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:22:41 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 8:24:04 下午  8月 21, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 54041. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_1LE' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Adding new material to the Project Library: FR4_epoxy
+        [info] Parsing design objects. This operation can take time
+        [info] Refreshing objects from AEDT file
+        [info] 3D Modeler objects parsed. Elapsed time: 0m 0sec
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [warning] No objects to delete
+        [info] Boundary Radiation Rad__O3QMI2 has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Mesh class has been initialized! Elapsed time: 0m 0sec
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [info] Project cp_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 8:24:16 下午  8月 21, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:24:34 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58307. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_Y7M' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Creating new Project 
+        [info] Project my_pyaedt_microstrip1 set to active.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_14T' of type HFSS.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 54, in <module>
+        [error]     box1 = hfss.modeler.primitives.create_box(["-w_sub/2",0,"-t_sub"], ["w_sub", "l_sub", "t_sub"], name="substrate", matname="FR4_epoxy")
+        [error] AEDT API Error on create_box
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "-w_sub/2", an error was found near character 6. 'w_sub' is not a defined variable name in this context. while parsing expression: "-t_sub", an error was found n
+        [error] ear character 5. 't_sub' is not a defined variable name in this context. while parsing expression: "w_sub", an error was found near character 4. 'w_sub' is not a defined variable name in this context. while parsing expression: "l_sub", an error was f
+        [error] ound near character 4. 'l_sub' is not a defined variable name in this context. while parsing expression: "t_sub", an error was found near character 4. 't_sub' is not a defined variable name in this context. cannot create a box with a 0 xsize or ysize
+        [error] . only zsize can be 0.  (4:24:43 下午  8月
+        [error] Method arguments: 
+        [error]     origin = ['-w_sub/2', 0, '-t_sub'] 
+        [error]     sizes = ['w_sub', 'l_sub', 't_sub'] 
+        [error]     name = substrate 
+        [error]     material = FR4_epoxy 
+        [error] **************************************************************
+      my_pyaedt_microstrip1 (D:/2023ansys hfss/)
+        HFSS_14T (Modal Network)
+          [error] Script macro error: While parsing expression: "-w_sub/2", an error was found near character 6. 'w_sub' is not a defined variable name in this context. While parsing expression: "-t_sub", an error was found near character 5. 't_sub' is not a defined variable name in this context. While parsing expression: "w_sub", an error was found near character 4. 'w_sub' is not a defined variable name in this context. While parsing expression: "l_sub", an error was found near character 4. 'l_sub' is not a defined variable name in this context. While parsing expression: "t_sub", an error was found near character 4. 't_sub' is not a defined variable name in this context. Cannot create a box with a 0 xsize or ysize. Only zsize can be 0.  (4:24:43 下午  8月 22, 2025)
+-- Message Window --
+Stopping Batch Run: 4:25:07 下午  8月 22, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:28:20 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58380. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_G6U' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Creating new Project 
+        [info] Project my_pyaedt_microstrip1 set to active.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_P00' of type HFSS.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 54, in <module>
+        [error]     box1 = hfss.modeler.primitives.create_box(["-w_sub/2",0,"-t_sub"], ["w_sub", "l_sub", "t_sub"], name="substrate", matname="FR4_epoxy")
+        [error] AEDT API Error on create_box
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "-w_sub/2", an error was found near character 6. 'w_sub' is not a defined variable name in this context. while parsing expression: "-t_sub", an error was found n
+        [error] ear character 5. 't_sub' is not a defined variable name in this context. while parsing expression: "w_sub", an error was found near character 4. 'w_sub' is not a defined variable name in this context. while parsing expression: "l_sub", an error was f
+        [error] ound near character 4. 'l_sub' is not a defined variable name in this context. while parsing expression: "t_sub", an error was found near character 4. 't_sub' is not a defined variable name in this context. cannot create a box with a 0 xsize or ysize
+        [error] . only zsize can be 0.  (4:28:29 下午  8月
+        [error] Method arguments: 
+        [error]     origin = ['-w_sub/2', 0, '-t_sub'] 
+        [error]     sizes = ['w_sub', 'l_sub', 't_sub'] 
+        [error]     name = substrate 
+        [error]     material = FR4_epoxy 
+        [error] **************************************************************
+      my_pyaedt_microstrip1 (D:/2023ansys hfss/)
+        HFSS_P00 (Modal Network)
+          [error] Script macro error: While parsing expression: "-w_sub/2", an error was found near character 6. 'w_sub' is not a defined variable name in this context. While parsing expression: "-t_sub", an error was found near character 5. 't_sub' is not a defined variable name in this context. While parsing expression: "w_sub", an error was found near character 4. 'w_sub' is not a defined variable name in this context. While parsing expression: "l_sub", an error was found near character 4. 'l_sub' is not a defined variable name in this context. While parsing expression: "t_sub", an error was found near character 4. 't_sub' is not a defined variable name in this context. Cannot create a box with a 0 xsize or ysize. Only zsize can be 0.  (4:28:29 下午  8月 22, 2025)
+-- Message Window --
+Stopping Batch Run: 4:29:00 下午  8月 22, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:31:48 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58448. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_DLS' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Creating new Project 
+        [info] Project my_pyaedt_microstrip1 set to active.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_5UK' of type HFSS.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] No project is defined. Project my_pyaedt_microstrip1 exists and has been read.
+        [info] Active Design set to HFSS_5UK
+        [info] Active Design set to HFSS_5UK
+        [info] Aedt Objects correctly read
+        [info] Creating new Project 
+        [info] Project my_pyaedt_microstrip2 set to active.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_XK9' of type HFSS.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] No project is defined. Project my_pyaedt_microstrip2 exists and has been read.
+        [info] Active Design set to HFSS_XK9
+        [info] Active Design set to HFSS_XK9
+        [info] Aedt Objects correctly read
+        [info] Creating new Project 
+        [info] Project my_pyaedt_microstrip3 set to active.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_821' of type HFSS.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 0.0, -1.5]] 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 30.0, -1.5]] 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges  
+        [error] Method arguments: 
+        [error]     start_object = line 
+        [error]     end_object = backside 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] Cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge  
+        [error] Method arguments: 
+        [error]     startobj = line 
+        [error]     endobject = backside 
+        [error]     axisdir = Port1 
+        [error]     portonplane = 50 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] Cannot unpack non-iterable bool object on lumped_port
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on lumped_port  
+        [error] Method arguments: 
+        [error]     assignment = line 
+        [error]     reference = backside 
+        [error]     create_port_sheet = 1 
+        [error]     port_on_plane = 50 
+        [error]     integration_line = Port1 
+        [error]     impedance = True 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 68, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 0.0, -1.5]] 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 68, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 30.0, -1.5]] 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 68, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges  
+        [error] Method arguments: 
+        [error]     start_object = line 
+        [error]     end_object = backside 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 68, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] Cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge  
+        [error] Method arguments: 
+        [error]     startobj = line 
+        [error]     endobject = backside 
+        [error]     axisdir = Port2 
+        [error]     portonplane = 50 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 68, in <module>
+        [error]     hfss.lumped_port("line", "backside",
+        [error] Cannot unpack non-iterable bool object on lumped_port
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on lumped_port  
+        [error] Method arguments: 
+        [error]     assignment = line 
+        [error]     reference = backside 
+        [error]     create_port_sheet = 4 
+        [error]     port_on_plane = 50 
+        [error]     integration_line = Port2 
+        [error]     impedance = True 
+        [error] **************************************************************
+        [info] Linear count sweep LinearCountSweep has been correctly created.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup my_hfss_run
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup my_hfss_run
+        [info] Project my_pyaedt_microstrip3 Saved correctly
+        [info] Closing the AEDT Project my_pyaedt_microstrip3
+        [info] Project my_pyaedt_microstrip3 closed correctly
+-- Message Window --
+Stopping Batch Run: 4:43:50 下午  8月 22, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:47:40 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58682. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_B9C' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Creating new Project 
+        [info] Project my_pyaedt_microstrip1 set to active.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_5J3' of type HFSS.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 0.0, -1.5]] 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 30.0, -1.5]] 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges  
+        [error] Method arguments: 
+        [error]     start_object = line 
+        [error]     end_object = backside 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] Cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge  
+        [error] Method arguments: 
+        [error]     startobj = line 
+        [error]     endobject = backside 
+        [error]     axisdir = Port1 
+        [error]     portonplane = 50 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] Cannot unpack non-iterable bool object on lumped_port
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on lumped_port  
+        [error] Method arguments: 
+        [error]     assignment = line 
+        [error]     reference = backside 
+        [error]     create_port_sheet = 1 
+        [error]     port_on_plane = 50 
+        [error]     integration_line = Port1 
+        [error]     impedance = True 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 0.0, -1.5]] 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 30.0, -1.5]] 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges  
+        [error] Method arguments: 
+        [error]     start_object = line 
+        [error]     end_object = backside 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] Cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge  
+        [error] Method arguments: 
+        [error]     startobj = line 
+        [error]     endobject = backside 
+        [error]     axisdir = Port2 
+        [error]     portonplane = 50 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] Cannot unpack non-iterable bool object on lumped_port
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on lumped_port  
+        [error] Method arguments: 
+        [error]     assignment = line 
+        [error]     reference = backside 
+        [error]     create_port_sheet = 4 
+        [error]     port_on_plane = 50 
+        [error]     integration_line = Port2 
+        [error]     impedance = True 
+        [error] **************************************************************
+        [info] Linear count sweep LinearCountSweep has been correctly created.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup my_hfss_run
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup my_hfss_run
+        [info] Project my_pyaedt_microstrip1 Saved correctly
+        [info] Closing the AEDT Project my_pyaedt_microstrip1
+        [info] Project my_pyaedt_microstrip1 closed correctly
+-- Message Window --
+Stopping Batch Run: 4:47:56 下午  8月 22, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 4:51:27 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58786. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_42E' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Creating new Project 
+        [info] Project my_pyaedt_microstrip2 set to active.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_2PH' of type HFSS.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 0.0, -1.5]] 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 30.0, -1.5]] 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges  
+        [error] Method arguments: 
+        [error]     start_object = line 
+        [error]     end_object = backside 
+        [error]     direction = Port1 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] Cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge  
+        [error] Method arguments: 
+        [error]     startobj = line 
+        [error]     endobject = backside 
+        [error]     axisdir = Port1 
+        [error]     portonplane = 50 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 64, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YNeg, 50,"Port1", True, False)
+        [error] Cannot unpack non-iterable bool object on lumped_port
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on lumped_port  
+        [error] Method arguments: 
+        [error]     assignment = line 
+        [error]     reference = backside 
+        [error]     create_port_sheet = 1 
+        [error]     port_on_plane = 50 
+        [error]     integration_line = Port1 
+        [error]     impedance = True 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 0.0, -1.5]] 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_point_on_plane  
+        [error] Method arguments: 
+        [error]     pointlists = [[0.0, 0.0, 0.035], [0.0, 30.0, -1.5]] 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges
+        [error] Last Electronics Desktop Message - [error] '<=' not supported between instances of 'str' and 'int' on find_closest_edges  
+        [error] Method arguments: 
+        [error]     start_object = line 
+        [error]     end_object = backside 
+        [error]     direction = Port2 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] Cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on _create_sheet_from_object_closest_edge  
+        [error] Method arguments: 
+        [error]     startobj = line 
+        [error]     endobject = backside 
+        [error]     axisdir = Port2 
+        [error]     portonplane = 50 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 66, in <module>
+        [error]     hfss.lumped_port("line", "backside",hfss.AxisDir.YPos, 50,"Port2", True, False)
+        [error] Cannot unpack non-iterable bool object on lumped_port
+        [error] Last Electronics Desktop Message - [error] cannot unpack non-iterable bool object on lumped_port  
+        [error] Method arguments: 
+        [error]     assignment = line 
+        [error]     reference = backside 
+        [error]     create_port_sheet = 4 
+        [error]     port_on_plane = 50 
+        [error]     integration_line = Port2 
+        [error]     impedance = True 
+        [error] **************************************************************
+        [info] Linear count sweep LinearCountSweep has been correctly created.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving design setup my_hfss_run
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in Solving Setup my_hfss_run
+        [info] Project my_pyaedt_microstrip2 Saved correctly
+-- Message Window --
+Stopping Batch Run: 4:51:41 下午  8月 22, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 5:00:19 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59464. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_5KU' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Creating new Project 
+        [info] Project my_pyaedt_microstrip4 set to active.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_OFW' of type HFSS.
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 34, in <module>
+        [error]     [-hfss["w_sub"]/2, 0, -hfss["t_sub"]],
+        [error] 'w_sub' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 'w_sub' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = w_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 34, in <module>
+        [error]     [-hfss["w_sub"]/2, 0, -hfss["t_sub"]],
+        [error] 'bool' object has no attribute 'expression' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 'bool' object has no attribute 'expression' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = w_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 34, in <module>
+        [error]     [-hfss["w_sub"]/2, 0, -hfss["t_sub"]],
+        [error] 't_sub' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 't_sub' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = t_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 34, in <module>
+        [error]     [-hfss["w_sub"]/2, 0, -hfss["t_sub"]],
+        [error] 'bool' object has no attribute 'expression' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 'bool' object has no attribute 'expression' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = t_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 35, in <module>
+        [error]     [hfss["w_sub"], hfss["l_sub"], hfss["t_sub"]],
+        [error] 'w_sub' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 'w_sub' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = w_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 35, in <module>
+        [error]     [hfss["w_sub"], hfss["l_sub"], hfss["t_sub"]],
+        [error] 'bool' object has no attribute 'expression' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 'bool' object has no attribute 'expression' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = w_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 35, in <module>
+        [error]     [hfss["w_sub"], hfss["l_sub"], hfss["t_sub"]],
+        [error] 'l_sub' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 'l_sub' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = l_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 35, in <module>
+        [error]     [hfss["w_sub"], hfss["l_sub"], hfss["t_sub"]],
+        [error] 'bool' object has no attribute 'expression' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 'bool' object has no attribute 'expression' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = l_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 35, in <module>
+        [error]     [hfss["w_sub"], hfss["l_sub"], hfss["t_sub"]],
+        [error] 't_sub' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 't_sub' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = t_sub 
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 35, in <module>
+        [error]     [hfss["w_sub"], hfss["l_sub"], hfss["t_sub"]],
+        [error] 'bool' object has no attribute 'expression' on __getitem__
+        [error] Last Electronics Desktop Message - [error] 'bool' object has no attribute 'expression' on __getitem__  
+        [error] Method arguments: 
+        [error]     variable_name = t_sub 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\0822_pyaedt_sample\0822_pyaedt_sample\microstripline_example.py", line 33, in <module>
+        [error]     box1 = hfss.modeler.create_box(
+        [error] AEDT API Error on create_box
+        [error] Last Electronics Desktop Message - [error] script macro error: while parsing expression: "falsemm", an error was found near character 6. 'falsemm' is not a defined variable name in this context. while parsing expression: "falsemm", an error was found
+        [error]  near character 6. 'falsemm' is not a defined variable name in this context. while parsing expression: "falsemm", an error was found near character 6. 'falsemm' is not a defined variable name in this context. cannot create a box with a 0 xsize or ysi
+        [error] ze. only zsize can be 0.  (5:00:28 下午  8月
+        [error] Method arguments: 
+        [error]     origin = [0.0, 0, 0] 
+        [error]     sizes = [False, False, False] 
+        [error]     name = substrate 
+        [error]     material = FR4_epoxy 
+        [error] **************************************************************
+      my_pyaedt_microstrip4 (D:/2023ansys hfss/)
+        HFSS_OFW (Modal Network)
+          [error] Script macro error: While parsing expression: "Falsemm", an error was found near character 6. 'Falsemm' is not a defined variable name in this context. While parsing expression: "Falsemm", an error was found near character 6. 'Falsemm' is not a defined variable name in this context. While parsing expression: "Falsemm", an error was found near character 6. 'Falsemm' is not a defined variable name in this context. Cannot create a box with a 0 xsize or ysize. Only zsize can be 0.  (5:00:28 下午  8月 22, 2025)
+-- Message Window --
+Stopping Batch Run: 5:00:38 下午  8月 22, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 5:05:53 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+The project 'Project13' has been edited and/or solved. Do you want to save the changes?
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59550. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_DKF' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] The project 'Project13' has been edited and/or solved. Do you want to save the changes?
+-- Message Window --
+Stopping Batch Run: 5:13:51 下午  8月 22, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 5:14:01 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 5:38:11 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 60363. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_JX9' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Project copper_cylinder_2mm_10mm Saved correctly
+-- Message Window --
+Stopping Batch Run: 5:38:21 下午  8月 22, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:02:06 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+[warning] Electronics Desktop cannot be closed right now because it is being used by another application, script or extension wizard.
+
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 7:03:06 下午  8月 22, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 61493. 
+        [info] Project Project13 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_3UB' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] The closer the ratio between wave length and the width is to 1, the less correct the impedance calculation is
+        [info] Boundary Radiation Rad__WQYP6G has been created.
+        [info] Boundary Perfect E Probe_PEC has been created.
+        [info] Boundary Wave Port Probe_Port has been created.
+        [info] Linear count sweep Sweep1 has been correctly created
+        [info] Project microstrip_patch_antenna Saved correctly
+        [info] Design validation checks.
+        [info] Project microstrip_patch_antenna Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Design setup None solved correctly in 0.0h 0.0m 42.0s
+        [info] Parsing D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\microstrip_patch_antenna.aedt.
+        [info] File D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\microstrip_patch_antenna.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.04982423782348633
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] PostProcessor class has been initialized! Elapsed time: 0m 0sec
+        [info] Post class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation.py", line 179, in <module>
+        [error]     hfss_instance, project_path = create_and_simulate_microstrip_patch_antenna()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation.py", line 161, in create_and_simulate_microstrip_patch_antenna
+        [error]     hfss.post.export_report_to_jpg(image_path, "S11_Plot")
+        [error] AEDT API Error on export_report_to_jpg
+        [error] Last Electronics Desktop Message - [error] can not export image to file 'd:/college activities/ai_for_sci_beijing/project/microstrip_patch_antenna_simulation/s11_plot.jpg/s11_plot.jpg'. please make sure that the filename is valid and that the destina
+        [error] tion directory is writeable. (7:04:02 下午  8月
+        [error] Method arguments: 
+        [error]     project_path = D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\s11_plot.jpg 
+        [error]     plot_name = S11_Plot 
+        [error] **************************************************************
+-- Message Window --
+Stopping Batch Run: 7:04:03 下午  8月 22, 2025

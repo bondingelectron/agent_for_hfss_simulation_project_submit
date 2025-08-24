@@ -1,0 +1,395 @@
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Phi mesher for MCAD Report of illegal tets :Title    
+    :ToolTip  
+   Classic :Author   
+   1756001729 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Phi mesher: Vertical facet cutting across Z level could not be split.
+ Phi mesher: Vertical facet cutting across Z level could not be split. 
+ On the body Probe_feed_wire some vertical facets have edges crossing Z= 0.000000 meters. Phi mesher is not able to split them or swap them. The facet might be too narrow 
+1 -1  # nfids, fids[]
+1 258  # nbids, bids[]
+      0 0 2 0 #ntets ntri ned npts
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Phi mesher for MCAD Report of illegal tets :Title    
+    :ToolTip  
+   Classic :Author   
+   1756001729 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Phi mesher: Vertical facet cutting across Z level could not be split.
+ Phi mesher: Vertical facet cutting across Z level could not be split. 
+ On the body Probe_feed_wire some vertical facets have edges crossing Z= 0.000000 meters. Phi mesher is not able to split them or swap them. The facet might be too narrow 
+1 -1  # nfids, fids[]
+1 258  # nbids, bids[]
+      0 0 2 0 #ntets ntri ned npts
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Phi mesher for MCAD Report of illegal tets :Title    
+    :ToolTip  
+   Classic :Author   
+   1756001729 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Phi mesher: Vertical facet cutting across Z level could not be split.
+ Phi mesher: Vertical facet cutting across Z level could not be split. 
+ On the body Probe_feed_wire some vertical facets have edges crossing Z= 0.000000 meters. Phi mesher is not able to split them or swap them. The facet might be too narrow 
+1 -1  # nfids, fids[]
+1 258  # nbids, bids[]
+      0 0 2 0 #ntets ntri ned npts
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Mesh Size - Optimized_Patch_Setup, Refinement, Pass #1, Freq. 5.000000e+09 :Title    
+   Listing of mesh elements with small segments. :ToolTip  
+   hf3d :Author   
+   1756001736 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Small mesh segment detected on body : Probe
+ Small mesh segment detected on body : Probe 
+ Segment Statistics - Number of Segments : 1 --- Segment length(s) : 0.000542mm. The cutoff frequency for S-Matrix Only Solve is 5.53298627478279MHz 
+1 -1  # nfids, fids[]
+1 249  # nbids, bids[]
+      4 0 1 0 #ntets ntri ned npts
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325228e-03   1.4350000000000001e+00 #xyz tv1
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325228e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325228e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325228e-03   1.4350000000000001e+00 #xyz tv1
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz ev0
+           2.6986102184283745e+01  -7.3572391067325228e-03   1.4350000000000001e+00 -1 249 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Phi mesher for MCAD Report of illegal tets :Title    
+    :ToolTip  
+   Classic :Author   
+   1756001729 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Phi mesher: Vertical facet cutting across Z level could not be split.
+ Phi mesher: Vertical facet cutting across Z level could not be split. 
+ On the body Probe_feed_wire some vertical facets have edges crossing Z= 0.000000 meters. Phi mesher is not able to split them or swap them. The facet might be too narrow 
+1 -1  # nfids, fids[]
+1 258  # nbids, bids[]
+      0 0 2 0 #ntets ntri ned npts
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Mesh Size - Optimized_Patch_Setup, Refinement, Pass #2, Freq. 5.000000e+09 :Title    
+   Listing of mesh elements with small segments. :ToolTip  
+   hf3d :Author   
+   1756001739 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Small mesh segment detected on body : Probe
+ Small mesh segment detected on body : Probe 
+ Segment Statistics - Number of Segments : 1 --- Segment length(s) : 0.000542mm. The cutoff frequency for S-Matrix Only Solve is 5.53298627478279MHz 
+1 -1  # nfids, fids[]
+1 249  # nbids, bids[]
+      4 0 1 0 #ntets ntri ned npts
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz ev0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 -1 249 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Phi mesher for MCAD Report of illegal tets :Title    
+    :ToolTip  
+   Classic :Author   
+   1756001729 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Phi mesher: Vertical facet cutting across Z level could not be split.
+ Phi mesher: Vertical facet cutting across Z level could not be split. 
+ On the body Probe_feed_wire some vertical facets have edges crossing Z= 0.000000 meters. Phi mesher is not able to split them or swap them. The facet might be too narrow 
+1 -1  # nfids, fids[]
+1 258  # nbids, bids[]
+      0 0 2 0 #ntets ntri ned npts
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Mesh Size - Optimized_Patch_Setup, Refinement, Pass #3, Freq. 5.000000e+09 :Title    
+   Listing of mesh elements with small segments. :ToolTip  
+   hf3d :Author   
+   1756001741 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Small mesh segment detected on body : Probe
+ Small mesh segment detected on body : Probe 
+ Segment Statistics - Number of Segments : 1 --- Segment length(s) : 0.000542mm. The cutoff frequency for S-Matrix Only Solve is 5.53298627478278MHz 
+1 -1  # nfids, fids[]
+1 249  # nbids, bids[]
+      4 0 1 0 #ntets ntri ned npts
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz ev0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 -1 249 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Phi mesher for MCAD Report of illegal tets :Title    
+    :ToolTip  
+   Classic :Author   
+   1756001729 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Phi mesher: Vertical facet cutting across Z level could not be split.
+ Phi mesher: Vertical facet cutting across Z level could not be split. 
+ On the body Probe_feed_wire some vertical facets have edges crossing Z= 0.000000 meters. Phi mesher is not able to split them or swap them. The facet might be too narrow 
+1 -1  # nfids, fids[]
+1 258  # nbids, bids[]
+      0 0 2 0 #ntets ntri ned npts
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Mesh Size - Optimized_Patch_Setup, Refinement, Pass #4, Freq. 5.000000e+09 :Title    
+   Listing of mesh elements with small segments. :ToolTip  
+   hf3d :Author   
+   1756001744 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Small mesh segment detected on body : Probe
+ Small mesh segment detected on body : Probe 
+ Segment Statistics - Number of Segments : 1 --- Segment length(s) : 0.000542mm. The cutoff frequency for S-Matrix Only Solve is 5.53298627478278MHz 
+1 -1  # nfids, fids[]
+1 249  # nbids, bids[]
+      4 0 1 0 #ntets ntri ned npts
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz ev0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 -1 249 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Phi mesher for MCAD Report of illegal tets :Title    
+    :ToolTip  
+   Classic :Author   
+   1756001729 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Phi mesher: Vertical facet cutting across Z level could not be split.
+ Phi mesher: Vertical facet cutting across Z level could not be split. 
+ On the body Probe_feed_wire some vertical facets have edges crossing Z= 0.000000 meters. Phi mesher is not able to split them or swap them. The facet might be too narrow 
+1 -1  # nfids, fids[]
+1 258  # nbids, bids[]
+      0 0 2 0 #ntets ntri ned npts
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Mesh Size - Optimized_Patch_Setup, Refinement, Pass #5, Freq. 5.000000e+09 :Title    
+   Listing of mesh elements with small segments. :ToolTip  
+   hf3d :Author   
+   1756001747 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Small mesh segment detected on body : Probe
+ Small mesh segment detected on body : Probe 
+ Segment Statistics - Number of Segments : 1 --- Segment length(s) : 0.000542mm. The cutoff frequency for S-Matrix Only Solve is 5.53298627478278MHz 
+1 -1  # nfids, fids[]
+1 249  # nbids, bids[]
+      4 0 1 0 #ntets ntri ned npts
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz ev0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 -1 249 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Phi mesher for MCAD Report of illegal tets :Title    
+    :ToolTip  
+   Classic :Author   
+   1756001729 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Phi mesher: Vertical facet cutting across Z level could not be split.
+ Phi mesher: Vertical facet cutting across Z level could not be split. 
+ On the body Probe_feed_wire some vertical facets have edges crossing Z= 0.000000 meters. Phi mesher is not able to split them or swap them. The facet might be too narrow 
+1 -1  # nfids, fids[]
+1 258  # nbids, bids[]
+      0 0 2 0 #ntets ntri ned npts
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+           2.6983011386965971e-02   1.6459459028072150e-06  -1.1199999999999998e-04 #xyz ev0
+           2.6983011386965971e-02   1.6459459028072267e-06   3.4999999999999997e-05 -1 258 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+G3dErrFileVersion 2018P3.1
+FlagFileMetaData Begin
+   Mesh Size - Optimized_Patch_Setup, Refinement, Pass #6, Freq. 5.000000e+09 :Title    
+   Listing of mesh elements with small segments. :ToolTip  
+   hf3d :Author   
+   1756001752 :TimeStamp
+FlagFileMetaData End
+BEGIN_ERR 
+26 Small mesh segment detected on body : Probe
+ Small mesh segment detected on body : Probe 
+ Segment Statistics - Number of Segments : 1 --- Segment length(s) : 0.000542mm. The cutoff frequency for S-Matrix Only Solve is 5.53298627478278MHz 
+1 -1  # nfids, fids[]
+1 249  # nbids, bids[]
+      4 0 1 0 #ntets ntri ned npts
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv2
+           2.6988858045753471e+01  -9.1577332665514297e-03   1.3350000000000000e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz tv0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 #xyz tv1
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.4350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.5350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986469154120705e+01  -6.9586035984613949e-03   1.4350000000000001e+00 #xyz ev0
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.4350000000000001e+00 -1 249 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 
+BEGIN_ERR 
+26 Small mesh segment detected on body : Probe
+ Small mesh segment detected on body : Probe 
+ Segment Statistics - Number of Segments : 1 --- Segment length(s) : 0.001963mm. The cutoff frequency for S-Matrix Only Solve is 2.4514628642687MHz 
+1 -1  # nfids, fids[]
+1 249  # nbids, bids[]
+      5 0 1 0 #ntets ntri ned npts
+           2.6985934716359722e+01  -5.4018395846793243e-03   1.0350000000000001e+00 #xyz tv0
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.1350000000000002e+00 #xyz tv1
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.0350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01   4.7594739303713661e-03   1.0350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6985934716359722e+01  -5.4018395846793243e-03   1.0350000000000001e+00 #xyz tv0
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.0350000000000001e+00 #xyz tv1
+           2.6983011386965970e+01  -1.6459459028072151e-03   1.1350000000000002e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.1350000000000002e+00 -1 249 #xyz tv3 fid bid
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.0350000000000001e+00 #xyz tv0
+           2.6985934716359722e+01  -5.4018395846793243e-03   1.0350000000000001e+00 #xyz tv1
+           2.6984080262487936e+01   4.7594739303713661e-03   1.0350000000000001e+00 #xyz tv2
+           2.6986102184283745e+01  -7.3572391067325237e-03   9.3500000000000005e-01 -1 249 #xyz tv3 fid bid
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.0350000000000001e+00 #xyz tv0
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.1350000000000002e+00 #xyz tv1
+           2.6985934716359722e+01  -5.4018395846793243e-03   1.0350000000000001e+00 #xyz tv2
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.0350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6986102184283745e+01  -7.3572391067325237e-03   9.3500000000000005e-01 #xyz tv0
+           2.6985934716359722e+01  -5.4018395846793243e-03   1.0350000000000001e+00 #xyz tv1
+           2.6986102184283745e+01  -7.3572391067325237e-03   1.0350000000000001e+00 #xyz tv2
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.0350000000000001e+00 -1 249 #xyz tv3 fid bid
+           2.6985934716359722e+01  -5.4018395846793243e-03   1.0350000000000001e+00 #xyz ev0
+           2.6984080262487936e+01  -4.7594739303713600e-03   1.0350000000000001e+00 -1 249 #xyz ev1 fid bid
+   0   0.000000000000e+00   0.000000000000e+00   0.000000000000e+00 #flag location
+END_ERR 

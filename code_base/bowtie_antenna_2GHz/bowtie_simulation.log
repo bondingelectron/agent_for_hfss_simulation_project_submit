@@ -1,0 +1,291 @@
+2025-08-20 20:36:43,611 - INFO - 开始2GHz全金属bowtie天线设计...
+2025-08-20 20:36:43,612 - INFO - 初始化HFSS会话...
+2025-08-20 20:36:43,612 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-20 20:36:43,613 - INFO - PyAEDT version 0.18.1.
+2025-08-20 20:36:43,614 - INFO - Initializing new Desktop session.
+2025-08-20 20:36:43,614 - INFO - Log on console is enabled.
+2025-08-20 20:36:43,615 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_6e97a579-4297-43f7-8f75-59b26595939a.log is enabled.
+2025-08-20 20:36:43,615 - INFO - Log on AEDT is disabled.
+2025-08-20 20:36:43,616 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-20 20:36:43,618 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-20 20:36:44,042 - INFO - New AEDT session is starting on gRPC port 53204.
+2025-08-20 20:36:52,465 - INFO - Electronics Desktop started on gRPC port: 53204 after 8.395286798477173 seconds.
+2025-08-20 20:36:52,467 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-20 20:36:52,493 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 11084.
+2025-08-20 20:36:52,610 - INFO - Project Project11 has been created.
+2025-08-20 20:36:52,615 - INFO - No design is present. Inserting a new design.
+2025-08-20 20:36:53,600 - INFO - Added design 'HFSS_TTY' of type HFSS.
+2025-08-20 20:36:53,734 - INFO - Aedt Objects correctly read
+2025-08-20 20:36:53,738 - INFO - HFSS会话初始化成功
+2025-08-20 20:36:53,776 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 20:36:53,792 - INFO - 设置模型单位为毫米
+2025-08-20 20:36:53,793 - INFO - 创建bowtie天线臂1...
+2025-08-20 20:36:53,817 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 20:36:54,248 - INFO - 创建bowtie天线臂2...
+2025-08-20 20:36:54,316 - INFO - 创建馈电点...
+2025-08-20 20:36:54,425 - INFO - 创建空气区域...
+2025-08-20 20:36:54,490 - INFO - 分配辐射边界条件...
+2025-08-20 20:36:54,568 - INFO - Boundary Radiation Rad__KF34BJ has been created.
+2025-08-20 20:36:54,568 - INFO - 创建集总端口...
+2025-08-20 20:36:54,826 - INFO - Boundary Lumped Port FeedPort has been created.
+2025-08-20 20:36:54,827 - INFO - 创建仿真设置...
+2025-08-20 20:36:55,047 - INFO - 创建频率扫描...
+2025-08-20 20:36:55,096 - INFO - Linear count sweep FrequencySweep has been correctly created
+2025-08-20 20:36:55,366 - INFO - Project bowtie_antenna_2GHz Saved correctly
+2025-08-20 20:36:55,367 - INFO - 项目已保存到: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt
+2025-08-20 20:36:55,367 - INFO - 验证设计...
+2025-08-20 20:36:55,397 - INFO - Design validation checks.
+2025-08-20 20:36:55,414 - INFO - 设计验证通过
+2025-08-20 20:36:55,414 - INFO - 2GHz全金属bowtie天线设计完成
+2025-08-20 20:36:55,415 - INFO - 项目文件: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt
+2025-08-20 20:36:55,415 - INFO - 开始仿真...
+2025-08-20 20:36:55,416 - ERROR - 脚本执行失败: 'Hfss' object has no attribute 'analyze_all'
+2025-08-20 20:37:51,684 - INFO - 开始2GHz全金属bowtie天线设计...
+2025-08-20 20:37:51,684 - INFO - 初始化HFSS会话...
+2025-08-20 20:37:51,684 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-20 20:37:51,685 - INFO - PyAEDT version 0.18.1.
+2025-08-20 20:37:51,685 - INFO - Initializing new Desktop session.
+2025-08-20 20:37:51,686 - INFO - Log on console is enabled.
+2025-08-20 20:37:51,687 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_495f7449-5a44-4966-bdd1-0119793125a6.log is enabled.
+2025-08-20 20:37:51,687 - INFO - Log on AEDT is disabled.
+2025-08-20 20:37:51,688 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-20 20:37:51,696 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-20 20:37:52,116 - INFO - New AEDT session is starting on gRPC port 53289.
+2025-08-20 20:38:00,136 - ERROR - **************************************************************
+2025-08-20 20:38:00,161 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 192, in <module>
+2025-08-20 20:38:00,162 - ERROR -     main()
+2025-08-20 20:38:00,163 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 174, in main
+2025-08-20 20:38:00,163 - ERROR -     hfss, project_path = create_bowtie_antenna_2GHz()
+2025-08-20 20:38:00,164 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 20, in create_bowtie_antenna_2GHz
+2025-08-20 20:38:00,166 - ERROR -     hfss = Hfss(version="2023.1", non_graphical=False, new_desktop=True)
+2025-08-20 20:38:00,167 - ERROR -   File "D:\Anaconda\envs\mcp_env\Lib\threading.py", line 359, in wait
+2025-08-20 20:38:00,167 - ERROR -     gotit = waiter.acquire(True, timeout)
+2025-08-20 20:38:00,168 - ERROR -             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-08-20 20:38:00,169 - ERROR -  on launch_aedt
+2025-08-20 20:38:00,169 - ERROR - Method arguments: 
+2025-08-20 20:38:00,170 - ERROR -     full_path = D:\2023ansys hfss\v231\Win64\ansysedt.exe 
+2025-08-20 20:38:00,170 - ERROR -     port = 53289 
+2025-08-20 20:38:00,171 - ERROR - **************************************************************
+2025-08-20 20:38:00,171 - ERROR - **************************************************************
+2025-08-20 20:38:00,173 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 192, in <module>
+2025-08-20 20:38:00,174 - ERROR -     main()
+2025-08-20 20:38:00,174 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 174, in main
+2025-08-20 20:38:00,175 - ERROR -     hfss, project_path = create_bowtie_antenna_2GHz()
+2025-08-20 20:38:00,176 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 20, in create_bowtie_antenna_2GHz
+2025-08-20 20:38:00,177 - ERROR -     hfss = Hfss(version="2023.1", non_graphical=False, new_desktop=True)
+2025-08-20 20:38:00,177 - ERROR - Cannot unpack non-iterable bool object on __init__
+2025-08-20 20:38:00,178 - ERROR - Method arguments: 
+2025-08-20 20:38:00,179 - ERROR -     version = 2023.1 
+2025-08-20 20:38:00,180 - ERROR -     new_desktop = True 
+2025-08-20 20:38:00,181 - ERROR - **************************************************************
+2025-08-20 20:38:00,181 - ERROR - **************************************************************
+2025-08-20 20:38:00,182 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 192, in <module>
+2025-08-20 20:38:00,183 - ERROR -     main()
+2025-08-20 20:38:00,183 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 174, in main
+2025-08-20 20:38:00,183 - ERROR -     hfss, project_path = create_bowtie_antenna_2GHz()
+2025-08-20 20:38:00,185 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 20, in create_bowtie_antenna_2GHz
+2025-08-20 20:38:00,186 - ERROR -     hfss = Hfss(version="2023.1", non_graphical=False, new_desktop=True)
+2025-08-20 20:38:00,186 - ERROR - __init__() should return none, not 'bool' on __init__
+2025-08-20 20:38:00,187 - ERROR - Method arguments: 
+2025-08-20 20:38:00,187 - ERROR -     version = 2023.1 
+2025-08-20 20:38:00,188 - ERROR -     new_desktop = True 
+2025-08-20 20:38:00,188 - ERROR - **************************************************************
+2025-08-20 20:38:00,188 - INFO - HFSS会话初始化成功
+2025-08-20 20:38:00,188 - ERROR - 创建bowtie天线时出错: 'Hfss' object has no attribute '_odesign'
+2025-08-20 20:38:00,189 - ERROR - 脚本执行失败: 'Hfss' object has no attribute '_odesign'
+2025-08-20 20:39:24,290 - INFO - 开始2GHz全金属bowtie天线设计...
+2025-08-20 20:39:24,290 - INFO - 初始化HFSS会话...
+2025-08-20 20:39:24,291 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-20 20:39:24,291 - INFO - PyAEDT version 0.18.1.
+2025-08-20 20:39:24,291 - INFO - Initializing new Desktop session.
+2025-08-20 20:39:24,292 - INFO - Log on console is enabled.
+2025-08-20 20:39:24,292 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_6c1f2382-da1d-4a21-98d5-ac18fc26d229.log is enabled.
+2025-08-20 20:39:24,293 - INFO - Log on AEDT is disabled.
+2025-08-20 20:39:24,293 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-20 20:39:24,301 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-20 20:39:24,684 - INFO - New AEDT session is starting on gRPC port 53342.
+2025-08-20 20:39:32,754 - INFO - Electronics Desktop started on gRPC port: 53342 after 8.063858985900879 seconds.
+2025-08-20 20:39:32,756 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-20 20:39:32,779 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 8872.
+2025-08-20 20:39:32,884 - INFO - Project Project11 has been created.
+2025-08-20 20:39:32,889 - INFO - No design is present. Inserting a new design.
+2025-08-20 20:39:33,647 - INFO - Added design 'HFSS_YTS' of type HFSS.
+2025-08-20 20:39:33,784 - INFO - Aedt Objects correctly read
+2025-08-20 20:39:33,786 - INFO - HFSS会话初始化成功
+2025-08-20 20:39:33,804 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 20:39:33,819 - INFO - 设置模型单位为毫米
+2025-08-20 20:39:33,819 - INFO - 创建bowtie天线臂1...
+2025-08-20 20:39:33,837 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 20:39:34,203 - INFO - 创建bowtie天线臂2...
+2025-08-20 20:39:34,265 - INFO - 创建馈电点...
+2025-08-20 20:39:34,372 - INFO - 创建空气区域...
+2025-08-20 20:39:34,427 - INFO - 分配辐射边界条件...
+2025-08-20 20:39:34,495 - INFO - Boundary Radiation Rad__G5LY30 has been created.
+2025-08-20 20:39:34,495 - INFO - 创建集总端口...
+2025-08-20 20:39:34,686 - INFO - Boundary Lumped Port FeedPort has been created.
+2025-08-20 20:39:34,687 - INFO - 创建仿真设置...
+2025-08-20 20:39:34,897 - INFO - 创建频率扫描...
+2025-08-20 20:39:34,942 - INFO - Linear count sweep FrequencySweep has been correctly created
+2025-08-20 20:39:35,205 - INFO - Project bowtie_antenna_2GHz Saved correctly
+2025-08-20 20:39:35,206 - INFO - 项目已保存到: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt
+2025-08-20 20:39:35,206 - INFO - 验证设计...
+2025-08-20 20:39:35,211 - INFO - Design validation checks.
+2025-08-20 20:39:35,223 - INFO - 设计验证通过
+2025-08-20 20:39:35,223 - INFO - 2GHz全金属bowtie天线设计完成
+2025-08-20 20:39:35,224 - INFO - 项目文件: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt
+2025-08-20 20:39:35,224 - INFO - 开始仿真...
+2025-08-20 20:39:35,360 - INFO - Project bowtie_antenna_2GHz Saved correctly
+2025-08-20 20:39:35,396 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-20 20:39:35,408 - INFO - Solving all design setups.
+2025-08-20 20:41:46,368 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-20 20:41:46,377 - INFO - Design setup None solved correctly in 0.0h 2.0m 11.0s
+2025-08-20 20:41:46,377 - INFO - 仿真完成
+2025-08-20 20:41:47,940 - INFO - Desktop has been released and closed.
+2025-08-20 20:41:54,151 - INFO - HFSS会话已释放
+2025-08-20 20:42:58,051 - INFO - 开始2GHz全金属bowtie天线设计...
+2025-08-20 20:42:58,051 - INFO - 初始化HFSS会话...
+2025-08-20 20:42:58,052 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-20 20:42:58,053 - INFO - PyAEDT version 0.18.1.
+2025-08-20 20:42:58,053 - INFO - Initializing new Desktop session.
+2025-08-20 20:42:58,054 - INFO - Log on console is enabled.
+2025-08-20 20:42:58,055 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_8ce13a4f-27a6-40b9-bde5-acc8d462df41.log is enabled.
+2025-08-20 20:42:58,055 - INFO - Log on AEDT is disabled.
+2025-08-20 20:42:58,056 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-20 20:42:58,065 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-20 20:42:58,481 - INFO - New AEDT session is starting on gRPC port 53537.
+2025-08-20 20:43:06,298 - INFO - Electronics Desktop started on gRPC port: 53537 after 7.808717727661133 seconds.
+2025-08-20 20:43:06,301 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-20 20:43:06,335 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 14912.
+2025-08-20 20:43:06,453 - INFO - Project Project11 has been created.
+2025-08-20 20:43:06,458 - INFO - No design is present. Inserting a new design.
+2025-08-20 23:05:18,570 - INFO - 开始2GHz全金属bowtie天线设计...
+2025-08-20 23:05:18,571 - INFO - 初始化HFSS会话...
+2025-08-20 23:05:18,571 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-20 23:05:18,571 - INFO - PyAEDT version 0.18.1.
+2025-08-20 23:05:18,571 - INFO - Initializing new Desktop session.
+2025-08-20 23:05:18,571 - INFO - Log on console is enabled.
+2025-08-20 23:05:18,572 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_674bd74b-7b91-4ea1-bca6-20e45eb0c670.log is enabled.
+2025-08-20 23:05:18,572 - INFO - Log on AEDT is disabled.
+2025-08-20 23:05:18,573 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-20 23:05:18,575 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-20 23:05:19,015 - INFO - New AEDT session is starting on gRPC port 57799.
+2025-08-20 23:05:26,947 - INFO - Electronics Desktop started on gRPC port: 57799 after 7.89975380897522 seconds.
+2025-08-20 23:05:26,948 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-20 23:05:26,979 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 15164.
+2025-08-20 23:05:27,079 - INFO - Project Project12 has been created.
+2025-08-20 23:05:27,084 - INFO - No design is present. Inserting a new design.
+2025-08-20 23:05:27,952 - INFO - Added design 'HFSS_U6V' of type HFSS.
+2025-08-20 23:05:28,085 - INFO - Aedt Objects correctly read
+2025-08-20 23:05:28,088 - INFO - HFSS会话初始化成功
+2025-08-20 23:05:28,111 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:05:28,123 - INFO - 设置模型单位为毫米
+2025-08-20 23:05:28,124 - INFO - 创建bowtie天线臂1...
+2025-08-20 23:05:28,142 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:05:28,513 - INFO - 创建bowtie天线臂2...
+2025-08-20 23:05:28,567 - INFO - 创建馈电点...
+2025-08-20 23:05:28,665 - INFO - 创建空气区域...
+2025-08-20 23:05:28,714 - INFO - 分配辐射边界条件...
+2025-08-20 23:05:28,779 - INFO - Boundary Radiation Rad__QJVXHC has been created.
+2025-08-20 23:05:28,780 - INFO - 创建集总端口...
+2025-08-20 23:05:28,932 - INFO - Boundary Lumped Port FeedPort has been created.
+2025-08-20 23:05:28,933 - INFO - 创建仿真设置...
+2025-08-20 23:05:29,129 - INFO - 创建频率扫描...
+2025-08-20 23:05:29,175 - INFO - Linear count sweep FrequencySweep has been correctly created
+2025-08-20 23:05:29,407 - INFO - Project bowtie_antenna_2GHz Saved correctly
+2025-08-20 23:05:29,408 - INFO - 项目已保存到: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt
+2025-08-20 23:05:29,408 - INFO - 验证设计...
+2025-08-20 23:05:29,413 - INFO - Design validation checks.
+2025-08-20 23:05:29,426 - INFO - 设计验证通过
+2025-08-20 23:05:29,427 - INFO - 2GHz全金属bowtie天线设计完成
+2025-08-20 23:05:29,427 - INFO - 项目文件: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt
+2025-08-20 23:05:29,427 - INFO - 开始仿真...
+2025-08-20 23:05:29,558 - INFO - Project bowtie_antenna_2GHz Saved correctly
+2025-08-20 23:05:29,584 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-20 23:05:29,590 - INFO - Solving all design setups.
+2025-08-20 23:07:38,641 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-20 23:07:38,647 - INFO - Design setup None solved correctly in 0.0h 2.0m 9.0s
+2025-08-20 23:07:38,647 - INFO - 仿真完成
+2025-08-20 23:07:38,647 - INFO - 提取仿真结果...
+2025-08-20 23:07:38,648 - INFO - 找到端口: FeedPort:1
+2025-08-20 23:07:38,891 - INFO - NumExpr defaulting to 12 threads.
+2025-08-20 23:07:39,214 - INFO - Parsing D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt.
+2025-08-20 23:07:39,263 - INFO - File D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+2025-08-20 23:07:39,284 - INFO - aedt file load time 0.0687408447265625
+2025-08-20 23:07:39,330 - INFO - PostProcessor class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:07:39,357 - INFO - PostProcessor class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:07:39,365 - INFO - Post class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:07:39,762 - ERROR - 提取仿真结果时出错: name 'project_dir' is not defined
+2025-08-20 23:07:39,763 - ERROR - 脚本执行失败: name 'project_dir' is not defined
+2025-08-20 23:09:50,419 - INFO - 开始2GHz全金属bowtie天线设计...
+2025-08-20 23:09:50,420 - INFO - 初始化HFSS会话...
+2025-08-20 23:09:50,420 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-20 23:09:50,420 - INFO - PyAEDT version 0.18.1.
+2025-08-20 23:09:50,421 - INFO - Initializing new Desktop session.
+2025-08-20 23:09:50,421 - INFO - Log on console is enabled.
+2025-08-20 23:09:50,421 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_4373650a-146c-4c19-a74f-3cae06b87bc5.log is enabled.
+2025-08-20 23:09:50,422 - INFO - Log on AEDT is disabled.
+2025-08-20 23:09:50,422 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-20 23:09:50,422 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-20 23:09:50,817 - INFO - New AEDT session is starting on gRPC port 57973.
+2025-08-20 23:09:58,647 - INFO - Electronics Desktop started on gRPC port: 57973 after 7.823678731918335 seconds.
+2025-08-20 23:09:58,647 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-20 23:09:58,661 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 1364.
+2025-08-20 23:09:58,788 - INFO - Project Project12 has been created.
+2025-08-20 23:09:58,798 - INFO - No design is present. Inserting a new design.
+2025-08-20 23:09:59,998 - INFO - Added design 'HFSS_YOM' of type HFSS.
+2025-08-20 23:10:00,132 - INFO - Aedt Objects correctly read
+2025-08-20 23:10:00,134 - INFO - HFSS会话初始化成功
+2025-08-20 23:10:00,152 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:10:00,165 - INFO - 设置模型单位为毫米
+2025-08-20 23:10:00,165 - INFO - 创建bowtie天线臂1...
+2025-08-20 23:10:00,183 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:10:00,539 - INFO - 创建bowtie天线臂2...
+2025-08-20 23:10:00,593 - INFO - 创建馈电点...
+2025-08-20 23:10:00,686 - INFO - 创建空气区域...
+2025-08-20 23:10:00,738 - INFO - 分配辐射边界条件...
+2025-08-20 23:10:00,800 - INFO - Boundary Radiation Rad__DC239Y has been created.
+2025-08-20 23:10:00,801 - INFO - 创建集总端口...
+2025-08-20 23:10:00,947 - INFO - Boundary Lumped Port FeedPort has been created.
+2025-08-20 23:10:00,948 - INFO - 创建仿真设置...
+2025-08-20 23:10:01,126 - INFO - 创建频率扫描...
+2025-08-20 23:10:01,168 - INFO - Linear count sweep FrequencySweep has been correctly created
+2025-08-20 23:10:01,615 - INFO - Project bowtie_antenna_2GHz Saved correctly
+2025-08-20 23:10:01,615 - INFO - 项目已保存到: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt
+2025-08-20 23:10:01,616 - INFO - 验证设计...
+2025-08-20 23:10:01,621 - INFO - Design validation checks.
+2025-08-20 23:10:01,634 - INFO - 设计验证通过
+2025-08-20 23:10:01,634 - INFO - 2GHz全金属bowtie天线设计完成
+2025-08-20 23:10:01,635 - INFO - 项目文件: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt
+2025-08-20 23:10:01,635 - INFO - 开始仿真...
+2025-08-20 23:10:01,776 - INFO - Project bowtie_antenna_2GHz Saved correctly
+2025-08-20 23:10:01,793 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-20 23:10:01,800 - INFO - Solving all design setups.
+2025-08-20 23:12:13,019 - ERROR - **************************************************************
+2025-08-20 23:12:13,033 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 224, in <module>
+2025-08-20 23:12:13,044 - ERROR -     main()
+2025-08-20 23:12:13,055 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz.py", line 180, in main
+2025-08-20 23:12:13,066 - ERROR -     hfss.analyze()
+2025-08-20 23:12:13,077 - ERROR -  on analyze_setup
+2025-08-20 23:12:13,088 - ERROR - Last Electronics Desktop Message - [error]  on analyze_setup
+
+2025-08-20 23:12:13,099 - ERROR - Method arguments: 
+2025-08-20 23:12:13,109 - ERROR -     cores = 4 
+2025-08-20 23:12:13,119 - ERROR -     tasks = 1 
+2025-08-20 23:12:13,129 - ERROR -     gpus = 1 
+2025-08-20 23:12:13,140 - ERROR -     use_auto_settings = True 
+2025-08-20 23:12:13,150 - ERROR -     blocking = True 
+2025-08-20 23:12:13,160 - ERROR - **************************************************************
+2025-08-20 23:12:13,161 - INFO - 仿真完成
+2025-08-20 23:12:13,161 - INFO - 提取仿真结果...
+2025-08-20 23:12:13,162 - INFO - 找到端口: FeedPort:1
+2025-08-20 23:12:13,375 - INFO - NumExpr defaulting to 12 threads.
+2025-08-20 23:12:13,675 - INFO - Parsing D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt.
+2025-08-20 23:12:13,701 - INFO - File D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\bowtie_antenna_2GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+2025-08-20 23:12:13,714 - INFO - aedt file load time 0.037859201431274414
+2025-08-20 23:12:13,753 - INFO - PostProcessor class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:12:13,784 - INFO - PostProcessor class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:12:13,794 - INFO - Post class has been initialized! Elapsed time: 0m 0sec
+2025-08-20 23:12:14,344 - INFO - S11参数已导出到: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\s11_parameters.csv
+2025-08-20 23:12:14,445 - INFO - S11图表已导出到: D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_2GHz\bowtie_antenna_2GHz\s11_plot.jpg
+2025-08-20 23:12:17,354 - INFO - Desktop has been released and closed.
+2025-08-20 23:12:23,537 - INFO - HFSS会话已释放

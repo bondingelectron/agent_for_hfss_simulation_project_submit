@@ -1,0 +1,106 @@
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:32:37 上午  8月 24, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 61820. 
+        [info] Project microstrip_patch_antenna_2_4GHz has been created.
+        [info] Added design 'Patch_Antenna' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Radiation Rad__S8G4HC has been created.
+        [info] Key MaxPasses matched internal key 'MaximumPasses' with confidence of 80.
+-- Message Window --
+Stopping Batch Run: 9:32:51 上午  8月 24, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:35:30 上午  8月 24, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 61905. 
+        [info] Project microstrip_patch_antenna_2_4GHz has been created.
+        [info] Added design 'Patch_Antenna' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Radiation Rad__40OPR5 has been created.
+        [info] Key MaxPasses matched internal key 'MaximumPasses' with confidence of 80.
+        [info] Parsing D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt.
+        [info] File D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.033826589584350586
+        [info] Linear step sweep Sweep1 has been correctly created
+-- Message Window --
+Stopping Batch Run: 9:35:45 上午  8月 24, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:37:09 上午  8月 24, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 61985. 
+        [info] Project microstrip_patch_antenna_2_4GHz has been created.
+        [info] Added design 'Patch_Antenna' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Radiation Rad__H67W2G has been created.
+        [info] Key MaxPasses matched internal key 'MaximumPasses' with confidence of 80.
+        [info] Parsing D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt.
+        [info] File D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.029898881912231445
+        [info] Linear step sweep Sweep1 has been correctly created
+        [info] Project microstrip_patch_antenna_2_4GHz Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 9:37:25 上午  8月 24, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 9:42:00 上午  8月 24, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 62119. 
+        [info] Project microstrip_patch_antenna_2_4GHz has been created.
+        [info] Added design 'Patch_Antenna' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Wave Port Port1 has been created.
+        [info] Boundary Radiation Rad__WU1PCY has been created.
+        [info] Key MaxPasses matched internal key 'MaximumPasses' with confidence of 80.
+        [info] Parsing D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt.
+        [info] File D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+        [info] aedt file load time 0.06840825080871582
+        [info] Linear step sweep Sweep1 has been correctly created
+        [info] Project microstrip_patch_antenna_2_4GHz Saved correctly
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [info] Solving all design setups.
+        [info] Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+        [error] Error in solving all setups (AnalyzeAll).
+-- Message Window --
+Stopping Batch Run: 9:42:16 上午  8月 24, 2025

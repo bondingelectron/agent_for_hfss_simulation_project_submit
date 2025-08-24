@@ -1,0 +1,126 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002025, month=000000000008, day=000000000024, hour=000000000010, min=000000000008, sec=000000000009)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000010301, lin=000000000105, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock3'
+	SolutionName='AdaptivePass'
+	SolutionID=42
+	V=0
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(5000000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock3'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=41, Instance=\'SetupDefinition\', Solution=-1, VersionID=0)'='SolutionBlock5'
+	'SolutionKey(SimSetup=41, Instance=\'SolutionDefinition\', Solution=42, VersionID=0)'='SolutionBlock3'
+	'SolutionKey(SimSetup=41, Instance=\'SolutionDefinition\', Solution=43, VersionID=0)'='SolutionBlock4'
+	'SolutionKey(SimSetup=41, Instance=\'SolutionDefinition\', Solution=47, VersionID=0)'='SolutionBlock2'
+$end 'BlockMapName'
+$begin 'SolutionBlock4'
+	SolutionName='LastAdaptive'
+	SolutionID=43
+	V=0
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(5000000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock4'
+$begin 'SolutionBlock2'
+	SolutionName='Frequency_Sweep'
+	SolutionID=47
+	V=0
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(900000000, 915000000, 930000000, 945000000, 960000000, 975000000, 990000000, 1005000000, 1020000000, 1035000000, 1050000000, 1065000000, 1080000000, 1095000000, 1110000000, 1125000000, 1140000000, 1155000000, 1170000000, 1185000000, 1200000000, 1215000000, 1230000000, 1245000000, 1260000000, 1275000000, 1290000000, 1305000000, 1320000000, 1335000000, 1350000000, 1365000000, 1380000000, 1395000000, 1410000000, 1425000000, 1440000000, 1455000000, 1470000000, 1485000000, 1500000000, 1515000000, 1530000000, 1545000000, 1560000000, 1575000000, 1590000000, 1605000000, 1620000000, 1635000000, 1650000000, 1665000000, 1680000000, 1695000000, 1710000000, 1725000000, 1740000000, 1755000000, 1770000000, 1785000000, 1800000000, 1815000000, 1830000000, 1845000000, 1860000000, 1875000000, 1890000000, 1905000000, 1920000000, 1935000000, 1950000000, 1965000000, 1980000000, 1995000000, 2010000000, 2025000000, 2040000000, 2055000000, 2070000000, 2085000000, 2100000000, 2115000000, 2130000000, 2145000000, 2160000000, 2175000000, 2190000000, 2205000000, 2220000000, 2235000000, 2250000000, 2265000000, 2280000000, 2295000000, 2310000000, 2325000000, 2340000000, 2355000000, 2370000000, 2385000000, 2400000000, 2415000000, 2430000000, 2445000000, 2460000000, 2475000000, 2490000000, 2505000000, 2520000000, 2535000000, 2550000000, 2565000000, 2580000000, 2595000000, 2610000000, 2625000000, 2640000000, 2655000000, 2670000000, 2685000000, 2700000000, 2715000000, 2730000000, 2745000000, 2760000000, 2775000000, 2790000000, 2805000000, 2820000000, 2835000000, 2850000000, 2865000000, 2880000000, 2895000000, 2910000000, 2925000000, 2940000000, 2955000000, 2970000000, 2985000000, 3000000000, 3015000000, 3030000000, 3045000000, 3060000000, 3075000000, 3090000000, 3105000000, 3120000000, 3135000000, 3150000000, 3165000000, 3180000000, 3195000000, 3210000000, 3225000000, 3240000000, 3255000000, 3270000000, 3285000000, 3300000000, 3315000000, 3330000000, 3345000000, 3360000000, 3375000000, 3390000000, 3405000000, 3420000000, 3435000000, 3450000000, 3465000000, 3480000000, 3495000000, 3510000000, 3525000000, 3540000000, 3555000000, 3570000000, 3585000000, 3600000000, 3615000000, 3630000000, 3645000000, 3660000000, 3675000000, 3690000000, 3705000000, 3720000000, 3735000000, 3750000000, 3765000000, 3780000000, 3795000000, 3810000000, 3825000000, 3840000000, 3855000000, 3870000000, 3885000000, 3900000000)
+		SolutionType=5
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=0
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock2'
+$begin 'SolutionBlock5'
+	SimSetupID=41
+	SimSetupName='Microstrip_Patch_Setup'
+	VersionID=0
+	IsImported=false
+	IsTable=false
+	SolveSetupID=0
+	MeshAssemVersionID=0
+	$begin 'NextAssemVersionID'
+		NextUniqueID=1
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'ADP'
+	$end 'ADP'
+	$begin 'SU'
+	$end 'SU'
+	$begin 'MI'
+	$end 'MI'
+$end 'SolutionBlock5'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='HFSS_0AH'
+	VersionID=38
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=99
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='$cloned_air_conductivity=\'0\' $cloned_air_dielectric_loss_tangent=\'0\' $cloned_air_magnetic_loss_tangent=\'0\' $cloned_air_permeability=\'1.0000004\' $cloned_air_permittivity=\'1.0005999999999999\' $cloned_copper_conductivity=\'58000000\' $cloned_copper_dielectric_loss_tangent=\'0\' $cloned_copper_magnetic_loss_tangent=\'0\' $cloned_copper_permeability=\'0.99999099999999996\' $cloned_copper_permittivity=\'1\' $cloned_FR4_epoxy_conductivity=\'0\' $cloned_FR4_epoxy_dielectric_loss_tangent=\'0.02\' $cloned_FR4_epoxy_magnetic_loss_tangent=\'0\' $cloned_FR4_epoxy_permeability=\'1\' $cloned_FR4_epoxy_permittivity=\'4.4000000000000004\' dielectric_length=\'1000mm\' dielectric_thickness=\'1.6000000000000001mm\' dielectric_width=\'1000mm\' dielectric_x_position=\'-6.7805411876573292mm\' dielectric_y_position=\'-28.527216536727401mm\' ground_thickness=\'0.035000000000000003mm\' layer_1_position=\'0mm\' layer_dielectric_position=\'0.035000000000000003mm\' layer_ground_position=\'0mm\' layer_signal_position=\'1.6350000000000002mm\' Microstrip_Patch_eff_permittivity=\'4.0858373316031713\' Microstrip_Patch_frequency=\'2400000000Hz\' Microstrip_Patch_impedance_bal=\'365.4223951206792\' Microstrip_Patch_impedance_l_w=\'485.32779651788144\' Microstrip_Patch_impedance_w_l=\'197.0437101798241\' Microstrip_Patch_length=\'27.122164750629317mm\' Microstrip_Patch_permittivity=\'4.4000000000000004\' Microstrip_Patch_position_x=\'0mm\' Microstrip_Patch_position_y=\'0mm\' Microstrip_Patch_wave_length=\'61.79721810727947mm\' Microstrip_Patch_width=\'38.036288715636537mm\' signal_thickness=\'0.035000000000000003mm\' StackUp_End=\'1.6700000000000002mm\' StackUp_Thickness=\'1.6700000000000002mm\'', ID=13)
+		Map(V='$cloned_air_conductivity=\'0\' $cloned_air_dielectric_loss_tangent=\'0\' $cloned_air_magnetic_loss_tangent=\'0\' $cloned_air_permeability=\'1.0000004\' $cloned_air_permittivity=\'1.0005999999999999\' $cloned_copper_conductivity=\'58000000\' $cloned_copper_dielectric_loss_tangent=\'0\' $cloned_copper_magnetic_loss_tangent=\'0\' $cloned_copper_permeability=\'0.99999099999999996\' $cloned_copper_permittivity=\'1\' $cloned_FR4_epoxy_conductivity=\'0\' $cloned_FR4_epoxy_dielectric_loss_tangent=\'0.02\' $cloned_FR4_epoxy_magnetic_loss_tangent=\'0\' $cloned_FR4_epoxy_permeability=\'1\' $cloned_FR4_epoxy_permittivity=\'4.4000000000000004\' dielectric_length=\'1000mm\' dielectric_thickness=\'1.6000000000000001mm\' dielectric_width=\'1000mm\' dielectric_x_position=\'-6.7805411876573292mm\' dielectric_y_position=\'0mm\' ground_thickness=\'0.035000000000000003mm\' layer_1_position=\'0mm\' layer_dielectric_position=\'0.035000000000000003mm\' layer_ground_position=\'0mm\' layer_signal_position=\'1.6350000000000002mm\' Microstrip_Patch_eff_permittivity=\'4.0858373316031713\' Microstrip_Patch_frequency=\'2400000000Hz\' Microstrip_Patch_impedance_bal=\'365.4223951206792\' Microstrip_Patch_impedance_l_w=\'485.32779651788144\' Microstrip_Patch_impedance_w_l=\'197.0437101798241\' Microstrip_Patch_length=\'27.122164750629317mm\' Microstrip_Patch_permittivity=\'4.4000000000000004\' Microstrip_Patch_position_x=\'0mm\' Microstrip_Patch_position_y=\'0mm\' Microstrip_Patch_wave_length=\'61.79721810727947mm\' Microstrip_Patch_width=\'38.036288715636537mm\' signal_thickness=\'0.035000000000000003mm\' StackUp_End=\'1.6700000000000002mm\' StackUp_Thickness=\'1.6700000000000002mm\'', ID=10)
+		Map(V='$cloned_air_conductivity=\'0\' $cloned_air_dielectric_loss_tangent=\'0\' $cloned_air_magnetic_loss_tangent=\'0\' $cloned_air_permeability=\'1.0000004\' $cloned_air_permittivity=\'1.0005999999999999\' $cloned_copper_conductivity=\'58000000\' $cloned_copper_dielectric_loss_tangent=\'0\' $cloned_copper_magnetic_loss_tangent=\'0\' $cloned_copper_permeability=\'0.99999099999999996\' $cloned_copper_permittivity=\'1\' $cloned_FR4_epoxy_conductivity=\'0\' $cloned_FR4_epoxy_dielectric_loss_tangent=\'0.02\' $cloned_FR4_epoxy_magnetic_loss_tangent=\'0\' $cloned_FR4_epoxy_permeability=\'1\' $cloned_FR4_epoxy_permittivity=\'4.4000000000000004\' dielectric_length=\'40.683247125943979mm\' dielectric_thickness=\'1.6000000000000001mm\' dielectric_width=\'57.054433073454803mm\' dielectric_x_position=\'-6.7805411876573292mm\' dielectric_y_position=\'-28.527216536727401mm\' ground_thickness=\'0.035000000000000003mm\' layer_1_position=\'0mm\' layer_dielectric_position=\'0.035000000000000003mm\' layer_ground_position=\'0mm\' layer_signal_position=\'1.6350000000000002mm\' Microstrip_Patch_eff_permittivity=\'4.0858373316031713\' Microstrip_Patch_frequency=\'2400000000Hz\' Microstrip_Patch_impedance_bal=\'365.4223951206792\' Microstrip_Patch_impedance_l_w=\'485.32779651788144\' Microstrip_Patch_impedance_w_l=\'197.0437101798241\' Microstrip_Patch_length=\'27.122164750629317mm\' Microstrip_Patch_permittivity=\'4.4000000000000004\' Microstrip_Patch_position_x=\'0mm\' Microstrip_Patch_position_y=\'0mm\' Microstrip_Patch_wave_length=\'61.79721810727947mm\' Microstrip_Patch_width=\'38.036288715636537mm\' probe_x_rel=\'0.29999999999999999\' probe_y_rel=\'0\' signal_thickness=\'0.035000000000000003mm\' StackUp_End=\'1.6700000000000002mm\' StackUp_Thickness=\'1.6700000000000002mm\'', ID=44)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	MeshAssemVersionID=32
+	$begin 'NextAssemVersionID'
+		NextUniqueID=33
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'MI'
+	$end 'MI'
+	VersionID2=39
+$end 'SolutionBlock1'
+$begin '$index$'
+	$begin '$index$'
+		SolutionBlock1(pos=4667, lin=81, lvl=0)
+		SolutionBlock3(pos=370, lin=1, lvl=0)
+		BlockMapName(pos=725, lin=19, lvl=0)
+		SolutionBlock4(pos=1209, lin=26, lvl=0)
+		SolutionBlock2(pos=1564, lin=44, lvl=0)
+		SolutionBlock5(pos=4314, lin=62, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=10301, lin=105, lvl=0)
+	$end '$index$'
+$end '$index$'

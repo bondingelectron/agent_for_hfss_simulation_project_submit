@@ -1,0 +1,9 @@
+Desktop messages:
+Design validation check PASSED.
+Design validation messages:
+** End of design validation messages. **
+Excitations check:
+Analysis setup messages:
+Detected setup and sweep: 
+AntennaSetup
+ |__ FrequencySweep

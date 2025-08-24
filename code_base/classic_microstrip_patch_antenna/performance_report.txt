@@ -1,0 +1,24 @@
+============================================================
+MICROSTRIP PATCH ANTENNA PERFORMANCE REPORT
+============================================================
+
+DESIGN PARAMETERS:
+  Target Frequency: 2.40 GHz
+  Substrate Material: FR4_epoxy
+  Dielectric Constant: 4.4
+  Substrate Height: 1.60 mm
+  Patch Width: 38.04 mm
+  Patch Length: 27.12 mm
+
+PERFORMANCE METRICS:
+  Resonant Frequency: 2.480 GHz
+  Frequency Error: 3.33%
+  Minimum Return Loss (S11): -6.31 dB
+  -10 dB Bandwidth: 0.000 - 0.000 GHz
+  Absolute Bandwidth: 0.000 GHz
+  Relative Bandwidth: 0.00%
+
+PERFORMANCE ASSESSMENT:
+  [WARNING] Needs better impedance matching
+  [GOOD] Good frequency accuracy (<5% error)
+  [WARNING] Bandwidth could be improved

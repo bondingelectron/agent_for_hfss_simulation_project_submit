@@ -1,0 +1,250 @@
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 2:50:15 下午  8月 17, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58194. 
+        [info] Project Project10 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_4EO' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\code_base\bowtie_antenna\bowtie_antenna.py", line 47, in <module>
+        [error]     substrate = hfss.modeler.create_box(
+        [error] Primitives3d.create_box() missing 1 required positional argument: 'sizes' on create_box
+        [error] Last Electronics Desktop Message - [error] primitives3d.create_box() missing 1 required positional argument: 'sizes' on create_box  
+        [error] Method arguments: 
+        [error]     origin = [-15.0, -15.0, 0] 
+        [error]     name = FR4_Substrate 
+        [error]     material = FR4_epoxy 
+        [error]     dimensions = [30.0, 30.0, 1.5] 
+        [error] **************************************************************
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\code_base\bowtie_antenna\bowtie_antenna.py", line 100, in <module>
+        [error]     human_tissue = hfss.modeler.create_box(
+        [error] Primitives3d.create_box() missing 1 required positional argument: 'sizes' on create_box
+        [error] Last Electronics Desktop Message - [error] primitives3d.create_box() missing 1 required positional argument: 'sizes' on create_box  
+        [error] Method arguments: 
+        [error]     origin = [-150.0, -150.0, 1.5] 
+        [error]     name = Human_Tissue 
+        [error]     material = User Defined 
+        [error]     dimensions = [300.0, 300.0, 200.0] 
+        [error] **************************************************************
+        [info] Adding new material to the Project Library: Human_Tissue
+        [info] Material has been added in Desktop.
+-- Message Window --
+Stopping Batch Run: 2:50:24 下午  8月 17, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 2:54:15 下午  8月 17, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 58310. 
+        [info] Project Project10 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_L2P' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [warning] Material User Defined does not exists. Assigning default material
+        [info] Adding new material to the Project Library: Human_Tissue
+        [info] Material has been added in Desktop.
+        [info] Boundary Radiation Rad__CI6FT2 has been created.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\code_base\bowtie_antenna\bowtie_antenna.py", line 149, in <module>
+        [error]     lumped_port = hfss.lumped_port(
+        [error] 'nonetype' object is not iterable on _create_lumped_driven
+        [error] Last Electronics Desktop Message - [error] 'nonetype' object is not iterable on _create_lumped_driven  
+        [error] Method arguments: 
+        [error]     assignment = Coax_Center 
+        [error]     impedance = 50 
+        [error]     port_name = Coaxial_Port 
+        [error]     renorm = True 
+        [error] **************************************************************
+        [info] Linear count sweep Imaging_Sweep has been correctly created
+        [info] Project bowtie_antenna_imaging Saved correctly
+        [info] Design validation checks.
+-- Message Window --
+Stopping Batch Run: 2:54:25 下午  8月 17, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 3:31:52 下午  8月 17, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 59097. 
+        [info] Project Project10 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_MXZ' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Radiation Rad__CY4AYV has been created.
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\HFSS_PyAEDT_Usage_Guide\hfss_simulation_example.py", line 163, in <module>
+        [error]     main()
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\HFSS_PyAEDT_Usage_Guide\hfss_simulation_example.py", line 150, in main
+        [error]     hfss, project_path = create_hfss_simulation()
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\HFSS_PyAEDT_Usage_Guide\hfss_simulation_example.py", line 72, in create_hfss_simulation
+        [error]     port = hfss.lumped_port(
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'feedport': a geometry selection is required for assignment. (3:32:02 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\HFSS_PyAEDT_Usage_Guide\hfss_simulation_example.py", line 163, in <module>
+        [error]     main()
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\HFSS_PyAEDT_Usage_Guide\hfss_simulation_example.py", line 150, in main
+        [error]     hfss, project_path = create_hfss_simulation()
+        [error]   File "d:\college activities\AI_for_Sci_Beijing\project\code_base\HFSS_PyAEDT_Usage_Guide\hfss_simulation_example.py", line 72, in create_hfss_simulation
+        [error]     port = hfss.lumped_port(
+        [error] Failed to create boundary lumped port feedport on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     port = hfss.lumped_port(  
+        [error] Method arguments: 
+        [error]     name = FeedPort 
+        [error]     props = {'Objects': ['9'], 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': True, 'IntLine': {'Start': [], 'End': []}, 'AlignmentGroup': 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm'}}, 'ShowReporte
+        [error] rFilter': False, 'ReporterFilter': [True], 'Impedance': '50ohm'} 
+        [error]     boundary_type = Lumped Port 
+        [error] **************************************************************
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project antenna_simulation Saved correctly
+        [info] Design validation checks.
+-- Message Window --
+Stopping Batch Run: 3:32:03 下午  8月 17, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:27:29 下午  8月 18, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 63475. 
+        [info] Project Project10 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_E5W' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 186, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 173, in main
+        [error]     hfss, project_path = create_bowtie_antenna()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 35, in create_bowtie_antenna
+        [error]     hfss.materials["FR4_epoxy"].update({"permittivity": "4.4", "dielectric_loss_tangent": "0.02"})
+        [error] Material.update() takes 1 positional argument but 2 were given on update
+        [error] Last Electronics Desktop Message - [error] material.update() takes 1 positional argument but 2 were given on update  
+        [error] Method arguments: 
+        [error]     None = {'permittivity': '4.4', 'dielectric_loss_tangent': '0.02'} 
+        [error] **************************************************************
+        [info] Boundary Radiation Rad__Q32E33 has been created.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 186, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 173, in main
+        [error]     hfss, project_path = create_bowtie_antenna()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 114, in create_bowtie_antenna
+        [error]     port = hfss.lumped_port(
+        [error] 'nonetype' object is not iterable on _create_lumped_driven
+        [error] Last Electronics Desktop Message - [error] 'nonetype' object is not iterable on _create_lumped_driven  
+        [error] Method arguments: 
+        [error]     assignment = FeedPositive 
+        [error]     impedance = 50 
+        [error]     port_name = FeedPort 
+        [error]     renorm = True 
+        [error] **************************************************************
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project bowtie_antenna Saved correctly
+        [info] Design validation checks.
+-- Message Window --
+Stopping Batch Run: 12:27:44 下午  8月 18, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:29:02 下午  8月 18, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 63560. 
+        [info] Project Project10 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_YEJ' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Radiation Rad__JD5L16 has been created.
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 188, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 175, in main
+        [error]     hfss, project_path = create_bowtie_antenna()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 116, in create_bowtie_antenna
+        [error]     port = hfss.lumped_port(
+        [error] AEDT API Error on create
+        [error] Last Electronics Desktop Message - [error] script macro error: port 'feedport': a geometry selection is required for assignment. (12:29:11 下午  8月
+        [error] **************************************************************
+        [error] **************************************************************
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 188, in <module>
+        [error]     main()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 175, in main
+        [error]     hfss, project_path = create_bowtie_antenna()
+        [error]   File "D:\college activities\AI_for_Sci_Beijing\project\bowtie_antenna_design\bowtie_antenna_design.py", line 116, in create_bowtie_antenna
+        [error]     port = hfss.lumped_port(
+        [error] Failed to create boundary lumped port feedport on _create_boundary
+        [error] Last Electronics Desktop Message - [error]     port = hfss.lumped_port(  
+        [error] Method arguments: 
+        [error]     name = FeedPort 
+        [error]     props = {'Objects': ['66'], 'DoDeembed': False, 'RenormalizeAllTerminals': True, 'Modes': {'Mode1': {'ModeNum': 1, 'UseIntLine': True, 'IntLine': {'Start': [], 'End': []}, 'AlignmentGroup': 0, 'CharImp': 'Zpi', 'RenormImp': '50ohm'}}, 'ShowReport
+        [error] erFilter': False, 'ReporterFilter': [True], 'Impedance': '50ohm'} 
+        [error]     boundary_type = Lumped Port 
+        [error] **************************************************************
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project bowtie_antenna Saved correctly
+        [info] Design validation checks.
+-- Message Window --
+Stopping Batch Run: 12:29:12 下午  8月 18, 2025
+ 
+Ansys Electronics Desktop Version 2023.1.0, Build: 2022-11-20 22:10:41
+Location: D:\2023ansys hfss\v231\Win64\ansysedt.exe
+Non Graphical Mode: No Project??
+Starting Batch Run: 12:29:38 下午  8月 18, 2025
+Running as user: ADMINISTRATOR\Administrator
+Temp directory: D:\2023ansys hfss
+Project directory: D:\2023ansys hfss
+-- Message Window --
+      *Global - Messages
+        [info] GRPC server running on port: 63598. 
+        [info] Project Project10 has been created.
+        [info] No design is present. Inserting a new design.
+        [info] Added design 'HFSS_KRX' of type HFSS.
+        [info] Aedt Objects correctly read
+        [info] Modeler class has been initialized! Elapsed time: 0m 0sec
+        [info] Materials class has been initialized! Elapsed time: 0m 0sec
+        [info] Boundary Radiation Rad__PJBVNM has been created.
+        [info] Boundary Lumped Port FeedPort has been created.
+        [info] Linear count sweep FrequencySweep has been correctly created
+        [info] Project bowtie_antenna Saved correctly
+        [info] Design validation checks.
+-- Message Window --
+Stopping Batch Run: 12:29:48 下午  8月 18, 2025

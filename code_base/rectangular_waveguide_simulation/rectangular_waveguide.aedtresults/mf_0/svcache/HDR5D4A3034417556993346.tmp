@@ -1,0 +1,39 @@
+SimValueCacheVersionID=1
+$begin 'SimValueInfos'
+	NextUniqueID=0
+	MoveBackwards=false
+$end 'SimValueInfos'
+$begin 'SimValueCache'
+	$begin 'DesignMap'
+		DesignID=0
+		$begin 'SolutionMap'
+			$begin 'ContextMap'
+				SolutionID=16
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=17
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=21
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=726
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=727
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=730
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=794
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=795
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=796
+			$end 'ContextMap'
+		$end 'SolutionMap'
+	$end 'DesignMap'
+$end 'SimValueCache'

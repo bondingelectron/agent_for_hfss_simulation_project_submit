@@ -1,0 +1,234 @@
+2025-08-24 09:32:35,915 - INFO - PyAEDT imported successfully
+2025-08-24 09:32:35,916 - INFO - Starting microstrip patch antenna simulation
+2025-08-24 09:32:35,916 - INFO - Script started at: 2025-08-24 09:32:35.916853
+2025-08-24 09:32:35,916 - INFO - Calculated antenna parameters:
+2025-08-24 09:32:35,917 - INFO -   f_r: 2400000000.0
+2025-08-24 09:32:35,917 - INFO -   epsilon_r: 4.4
+2025-08-24 09:32:35,917 - INFO -   h: 1.600 mm
+2025-08-24 09:32:35,917 - INFO -   W: 38.036 mm
+2025-08-24 09:32:35,917 - INFO -   epsilon_reff: 4.085837331603171
+2025-08-24 09:32:35,918 - INFO -   L_eff: 0.030919999715576303
+2025-08-24 09:32:35,918 - INFO -   delta_L: 0.0007388192488200937
+2025-08-24 09:32:35,918 - INFO -   L: 29.442 mm
+2025-08-24 09:32:35,920 - INFO -   ground_L: 48.642 mm
+2025-08-24 09:32:35,921 - INFO -   ground_W: 57.236 mm
+2025-08-24 09:32:35,921 - INFO -   feed_position: 9.814 mm
+2025-08-24 09:32:35,921 - INFO - Initializing HFSS...
+2025-08-24 09:32:35,922 - WARNING - Argument `designname` is deprecated for method `__init__`; use `design` instead.
+2025-08-24 09:32:35,922 - WARNING - Argument `projectname` is deprecated for method `__init__`; use `project` instead.
+2025-08-24 09:32:35,923 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-24 09:32:35,923 - INFO - PyAEDT version 0.18.1.
+2025-08-24 09:32:35,924 - INFO - Initializing new Desktop session.
+2025-08-24 09:32:35,924 - INFO - Log on console is enabled.
+2025-08-24 09:32:35,925 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_73a2b83a-39ab-4745-a55c-ca5a4b4878f7.log is enabled.
+2025-08-24 09:32:35,926 - INFO - Log on AEDT is disabled.
+2025-08-24 09:32:35,926 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-24 09:32:35,927 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-24 09:32:36,627 - INFO - New AEDT session is starting on gRPC port 61820.
+2025-08-24 09:32:46,616 - INFO - Electronics Desktop started on gRPC port: 61820 after 9.98146367073059 seconds.
+2025-08-24 09:32:46,617 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-24 09:32:46,633 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 23356.
+2025-08-24 09:32:46,783 - INFO - Project microstrip_patch_antenna_2_4GHz has been created.
+2025-08-24 09:32:48,011 - INFO - Added design 'Patch_Antenna' of type HFSS.
+2025-08-24 09:32:48,197 - INFO - Aedt Objects correctly read
+2025-08-24 09:32:48,237 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:32:48,268 - INFO - Set model units to mm
+2025-08-24 09:32:48,269 - INFO - Creating substrate...
+2025-08-24 09:32:48,269 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:32:48,286 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:32:48,973 - INFO - Creating ground plane...
+2025-08-24 09:32:48,973 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:32:49,052 - INFO - Creating patch antenna...
+2025-08-24 09:32:49,134 - INFO - Creating feed line...
+2025-08-24 09:32:49,218 - INFO - Creating wave port...
+2025-08-24 09:32:49,503 - INFO - Boundary Wave Port Port1 has been created.
+2025-08-24 09:32:49,504 - INFO - Creating airbox...
+2025-08-24 09:32:49,504 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:32:49,685 - INFO - Boundary Radiation Rad__S8G4HC has been created.
+2025-08-24 09:32:49,685 - INFO - Creating analysis setup...
+2025-08-24 09:32:49,962 - INFO - Key MaxPasses matched internal key 'MaximumPasses' with confidence of 80.
+2025-08-24 09:32:50,006 - ERROR - Error in antenna creation: 'SetupHFSS' object has no attribute 'insert_sweep'
+2025-08-24 09:32:52,181 - INFO - Desktop has been released and closed.
+2025-08-24 09:32:58,385 - ERROR - Microstrip patch antenna simulation failed
+2025-08-24 09:35:28,434 - INFO - PyAEDT imported successfully
+2025-08-24 09:35:28,435 - INFO - Starting microstrip patch antenna simulation
+2025-08-24 09:35:28,435 - INFO - Script started at: 2025-08-24 09:35:28.435388
+2025-08-24 09:35:28,435 - INFO - Calculated antenna parameters:
+2025-08-24 09:35:28,436 - INFO -   f_r: 2400000000.0
+2025-08-24 09:35:28,436 - INFO -   epsilon_r: 4.4
+2025-08-24 09:35:28,436 - INFO -   h: 1.600 mm
+2025-08-24 09:35:28,436 - INFO -   W: 38.036 mm
+2025-08-24 09:35:28,436 - INFO -   epsilon_reff: 4.085837331603171
+2025-08-24 09:35:28,437 - INFO -   L_eff: 0.030919999715576303
+2025-08-24 09:35:28,437 - INFO -   delta_L: 0.0007388192488200937
+2025-08-24 09:35:28,437 - INFO -   L: 29.442 mm
+2025-08-24 09:35:28,437 - INFO -   ground_L: 48.642 mm
+2025-08-24 09:35:28,437 - INFO -   ground_W: 57.236 mm
+2025-08-24 09:35:28,438 - INFO -   feed_position: 9.814 mm
+2025-08-24 09:35:28,438 - INFO - Initializing HFSS...
+2025-08-24 09:35:28,438 - WARNING - Argument `designname` is deprecated for method `__init__`; use `design` instead.
+2025-08-24 09:35:28,439 - WARNING - Argument `projectname` is deprecated for method `__init__`; use `project` instead.
+2025-08-24 09:35:28,440 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-24 09:35:28,440 - INFO - PyAEDT version 0.18.1.
+2025-08-24 09:35:28,441 - INFO - Initializing new Desktop session.
+2025-08-24 09:35:28,442 - INFO - Log on console is enabled.
+2025-08-24 09:35:28,442 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_201c87a8-f4c7-43a0-9355-8ba095394a0e.log is enabled.
+2025-08-24 09:35:28,444 - INFO - Log on AEDT is disabled.
+2025-08-24 09:35:28,444 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-24 09:35:28,445 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-24 09:35:29,211 - INFO - New AEDT session is starting on gRPC port 61905.
+2025-08-24 09:35:40,398 - INFO - Electronics Desktop started on gRPC port: 61905 after 11.178044557571411 seconds.
+2025-08-24 09:35:40,399 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-24 09:35:40,422 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 2956.
+2025-08-24 09:35:40,610 - INFO - Project microstrip_patch_antenna_2_4GHz has been created.
+2025-08-24 09:35:42,624 - INFO - Added design 'Patch_Antenna' of type HFSS.
+2025-08-24 09:35:42,797 - INFO - Aedt Objects correctly read
+2025-08-24 09:35:42,838 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:35:42,856 - INFO - Set model units to mm
+2025-08-24 09:35:42,857 - INFO - Creating substrate...
+2025-08-24 09:35:42,857 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:35:42,874 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:35:43,556 - INFO - Creating ground plane...
+2025-08-24 09:35:43,557 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:35:43,632 - INFO - Creating patch antenna...
+2025-08-24 09:35:43,701 - INFO - Creating feed line...
+2025-08-24 09:35:43,772 - INFO - Creating wave port...
+2025-08-24 09:35:44,030 - INFO - Boundary Wave Port Port1 has been created.
+2025-08-24 09:35:44,031 - INFO - Creating airbox...
+2025-08-24 09:35:44,031 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:35:44,199 - INFO - Boundary Radiation Rad__40OPR5 has been created.
+2025-08-24 09:35:44,199 - INFO - Creating analysis setup...
+2025-08-24 09:35:44,478 - INFO - Key MaxPasses matched internal key 'MaximumPasses' with confidence of 80.
+2025-08-24 09:35:44,533 - INFO - Parsing D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt.
+2025-08-24 09:35:44,546 - INFO - File D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+2025-08-24 09:35:44,557 - INFO - aedt file load time 0.033826589584350586
+2025-08-24 09:35:44,612 - INFO - Linear step sweep Sweep1 has been correctly created
+2025-08-24 09:35:44,613 - INFO - Starting simulation...
+2025-08-24 09:35:44,614 - ERROR - Error in antenna creation: 'Hfss' object has no attribute 'analyze_all'
+2025-08-24 09:35:47,122 - INFO - Desktop has been released and closed.
+2025-08-24 09:35:53,302 - ERROR - Microstrip patch antenna simulation failed
+2025-08-24 09:37:07,461 - INFO - PyAEDT imported successfully
+2025-08-24 09:37:07,461 - INFO - Starting microstrip patch antenna simulation
+2025-08-24 09:37:07,462 - INFO - Script started at: 2025-08-24 09:37:07.462528
+2025-08-24 09:37:07,462 - INFO - Calculated antenna parameters:
+2025-08-24 09:37:07,462 - INFO -   f_r: 2400000000.0
+2025-08-24 09:37:07,462 - INFO -   epsilon_r: 4.4
+2025-08-24 09:37:07,462 - INFO -   h: 1.600 mm
+2025-08-24 09:37:07,463 - INFO -   W: 38.036 mm
+2025-08-24 09:37:07,463 - INFO -   epsilon_reff: 4.085837331603171
+2025-08-24 09:37:07,463 - INFO -   L_eff: 0.030919999715576303
+2025-08-24 09:37:07,464 - INFO -   delta_L: 0.0007388192488200937
+2025-08-24 09:37:07,464 - INFO -   L: 29.442 mm
+2025-08-24 09:37:07,464 - INFO -   ground_L: 48.642 mm
+2025-08-24 09:37:07,465 - INFO -   ground_W: 57.236 mm
+2025-08-24 09:37:07,465 - INFO -   feed_position: 9.814 mm
+2025-08-24 09:37:07,465 - INFO - Initializing HFSS...
+2025-08-24 09:37:07,465 - WARNING - Argument `designname` is deprecated for method `__init__`; use `design` instead.
+2025-08-24 09:37:07,466 - WARNING - Argument `projectname` is deprecated for method `__init__`; use `project` instead.
+2025-08-24 09:37:07,466 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-24 09:37:07,466 - INFO - PyAEDT version 0.18.1.
+2025-08-24 09:37:07,467 - INFO - Initializing new Desktop session.
+2025-08-24 09:37:07,467 - INFO - Log on console is enabled.
+2025-08-24 09:37:07,467 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_8cf5cc4e-ae65-42c6-b715-0ad5adb93953.log is enabled.
+2025-08-24 09:37:07,470 - INFO - Log on AEDT is disabled.
+2025-08-24 09:37:07,470 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-24 09:37:07,472 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-24 09:37:08,162 - INFO - New AEDT session is starting on gRPC port 61985.
+2025-08-24 09:37:19,188 - INFO - Electronics Desktop started on gRPC port: 61985 after 11.017406702041626 seconds.
+2025-08-24 09:37:19,189 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-24 09:37:19,203 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 8784.
+2025-08-24 09:37:19,374 - INFO - Project microstrip_patch_antenna_2_4GHz has been created.
+2025-08-24 09:37:20,303 - INFO - Added design 'Patch_Antenna' of type HFSS.
+2025-08-24 09:37:20,497 - INFO - Aedt Objects correctly read
+2025-08-24 09:37:20,527 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:37:20,556 - INFO - Set model units to mm
+2025-08-24 09:37:20,557 - INFO - Creating substrate...
+2025-08-24 09:37:20,557 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:37:20,580 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:37:21,112 - INFO - Creating ground plane...
+2025-08-24 09:37:21,113 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:37:21,200 - INFO - Creating patch antenna...
+2025-08-24 09:37:21,265 - INFO - Creating feed line...
+2025-08-24 09:37:21,340 - INFO - Creating wave port...
+2025-08-24 09:37:21,609 - INFO - Boundary Wave Port Port1 has been created.
+2025-08-24 09:37:21,609 - INFO - Creating airbox...
+2025-08-24 09:37:21,609 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:37:21,777 - INFO - Boundary Radiation Rad__H67W2G has been created.
+2025-08-24 09:37:21,778 - INFO - Creating analysis setup...
+2025-08-24 09:37:22,060 - INFO - Key MaxPasses matched internal key 'MaximumPasses' with confidence of 80.
+2025-08-24 09:37:22,114 - INFO - Parsing D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt.
+2025-08-24 09:37:22,124 - INFO - File D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+2025-08-24 09:37:22,134 - INFO - aedt file load time 0.029898881912231445
+2025-08-24 09:37:22,189 - INFO - Linear step sweep Sweep1 has been correctly created
+2025-08-24 09:37:22,190 - INFO - Starting simulation...
+2025-08-24 09:37:22,451 - INFO - Project microstrip_patch_antenna_2_4GHz Saved correctly
+2025-08-24 09:37:22,549 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-24 09:37:22,577 - INFO - Solving all design setups.
+2025-08-24 09:37:25,418 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-24 09:37:25,435 - ERROR - Error in solving all setups (AnalyzeAll).
+2025-08-24 09:37:25,436 - ERROR - Error in antenna creation: Simulation failed
+2025-08-24 09:37:26,884 - INFO - Desktop has been released and closed.
+2025-08-24 09:37:33,124 - ERROR - Microstrip patch antenna simulation failed
+2025-08-24 09:41:46,533 - ERROR - Failed to import PyAEDT: No module named 'pyaedt'
+2025-08-24 09:41:58,393 - INFO - PyAEDT imported successfully
+2025-08-24 09:41:58,393 - INFO - Starting microstrip patch antenna simulation
+2025-08-24 09:41:58,394 - INFO - Script started at: 2025-08-24 09:41:58.394242
+2025-08-24 09:41:58,394 - INFO - Calculated antenna parameters:
+2025-08-24 09:41:58,394 - INFO -   f_r: 2400000000.0
+2025-08-24 09:41:58,394 - INFO -   epsilon_r: 4.4
+2025-08-24 09:41:58,394 - INFO -   h: 1.600 mm
+2025-08-24 09:41:58,394 - INFO -   W: 38.036 mm
+2025-08-24 09:41:58,394 - INFO -   epsilon_reff: 4.085837331603171
+2025-08-24 09:41:58,395 - INFO -   L_eff: 0.030919999715576303
+2025-08-24 09:41:58,395 - INFO -   delta_L: 0.0007388192488200937
+2025-08-24 09:41:58,395 - INFO -   L: 29.442 mm
+2025-08-24 09:41:58,395 - INFO -   ground_L: 48.642 mm
+2025-08-24 09:41:58,395 - INFO -   ground_W: 57.236 mm
+2025-08-24 09:41:58,395 - INFO -   feed_position: 9.814 mm
+2025-08-24 09:41:58,395 - INFO - Initializing HFSS...
+2025-08-24 09:41:58,395 - WARNING - Argument `designname` is deprecated for method `__init__`; use `design` instead.
+2025-08-24 09:41:58,396 - WARNING - Argument `projectname` is deprecated for method `__init__`; use `project` instead.
+2025-08-24 09:41:58,396 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-24 09:41:58,397 - INFO - PyAEDT version 0.18.1.
+2025-08-24 09:41:58,397 - INFO - Initializing new Desktop session.
+2025-08-24 09:41:58,397 - INFO - Log on console is enabled.
+2025-08-24 09:41:58,398 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_b5f839cc-c84f-4806-9733-dbfb62de60b1.log is enabled.
+2025-08-24 09:41:58,401 - INFO - Log on AEDT is disabled.
+2025-08-24 09:41:58,401 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-24 09:41:58,402 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-24 09:41:59,023 - INFO - New AEDT session is starting on gRPC port 62119.
+2025-08-24 09:42:09,609 - INFO - Electronics Desktop started on gRPC port: 62119 after 10.579565286636353 seconds.
+2025-08-24 09:42:09,610 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-24 09:42:09,627 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 3440.
+2025-08-24 09:42:09,807 - INFO - Project microstrip_patch_antenna_2_4GHz has been created.
+2025-08-24 09:42:10,797 - INFO - Added design 'Patch_Antenna' of type HFSS.
+2025-08-24 09:42:10,981 - INFO - Aedt Objects correctly read
+2025-08-24 09:42:11,010 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:42:11,030 - INFO - Set model units to mm
+2025-08-24 09:42:11,030 - INFO - Creating substrate...
+2025-08-24 09:42:11,031 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:42:11,045 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-24 09:42:11,528 - INFO - Creating ground plane...
+2025-08-24 09:42:11,528 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:42:11,609 - INFO - Creating patch antenna...
+2025-08-24 09:42:11,678 - INFO - Creating feed line...
+2025-08-24 09:42:11,778 - INFO - Creating wave port...
+2025-08-24 09:42:12,137 - INFO - Boundary Wave Port Port1 has been created.
+2025-08-24 09:42:12,137 - INFO - Creating airbox...
+2025-08-24 09:42:12,138 - WARNING - Argument `position` is deprecated for method `create_box`; use `origin` instead.
+2025-08-24 09:42:12,410 - INFO - Boundary Radiation Rad__WU1PCY has been created.
+2025-08-24 09:42:12,411 - INFO - Creating analysis setup...
+2025-08-24 09:42:12,771 - INFO - Key MaxPasses matched internal key 'MaximumPasses' with confidence of 80.
+2025-08-24 09:42:12,844 - INFO - Parsing D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt.
+2025-08-24 09:42:12,860 - INFO - File D:\2023ansys hfss\microstrip_patch_antenna_2_4GHz.aedt correctly loaded. Elapsed time: 0m 0sec
+2025-08-24 09:42:12,902 - INFO - aedt file load time 0.06840825080871582
+2025-08-24 09:42:12,982 - INFO - Linear step sweep Sweep1 has been correctly created
+2025-08-24 09:42:12,983 - INFO - Starting simulation...
+2025-08-24 09:42:13,509 - INFO - Project microstrip_patch_antenna_2_4GHz Saved correctly
+2025-08-24 09:42:13,685 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-24 09:42:13,706 - INFO - Solving all design setups.
+2025-08-24 09:42:16,103 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-24 09:42:16,121 - ERROR - Error in solving all setups (AnalyzeAll).
+2025-08-24 09:42:16,122 - ERROR - Error in antenna creation: Simulation failed
+2025-08-24 09:42:17,334 - INFO - Desktop has been released and closed.
+2025-08-24 09:42:23,520 - ERROR - Microstrip patch antenna simulation failed

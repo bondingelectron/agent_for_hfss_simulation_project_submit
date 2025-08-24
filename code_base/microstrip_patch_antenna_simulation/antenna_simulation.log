@@ -1,0 +1,109 @@
+2025-08-22 19:02:04,831 - INFO - Initializing HFSS session...
+2025-08-22 19:02:04,831 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-22 19:02:04,831 - INFO - PyAEDT version 0.18.1.
+2025-08-22 19:02:04,832 - INFO - Initializing new Desktop session.
+2025-08-22 19:02:04,832 - INFO - Log on console is enabled.
+2025-08-22 19:02:04,832 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_1dba6893-2c40-4a09-826e-92301ea3d510.log is enabled.
+2025-08-22 19:02:04,833 - INFO - Log on AEDT is disabled.
+2025-08-22 19:02:04,833 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-22 19:02:04,834 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-22 19:02:05,288 - INFO - New AEDT session is starting on gRPC port 61444.
+2025-08-22 19:02:13,174 - INFO - Electronics Desktop started on gRPC port: 61444 after 7.87666392326355 seconds.
+2025-08-22 19:02:13,175 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-22 19:02:13,195 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 22904.
+2025-08-22 19:02:13,289 - INFO - Project Project13 has been created.
+2025-08-22 19:02:13,295 - INFO - No design is present. Inserting a new design.
+2025-08-22 19:02:14,351 - INFO - Added design 'HFSS_9XZ' of type HFSS.
+2025-08-22 19:02:14,477 - INFO - Aedt Objects correctly read
+2025-08-22 19:02:14,479 - INFO - HFSS session initialized successfully
+2025-08-22 19:02:14,501 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-22 19:02:14,536 - INFO - Creating stackup for patch antenna...
+2025-08-22 19:02:14,638 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-22 19:02:15,759 - INFO - Creating patch antenna element...
+2025-08-22 19:02:15,930 - WARNING - The closer the ratio between wave length and the width is to 1, the less correct the impedance calculation is
+2025-08-22 19:02:16,324 - INFO - Creating air region...
+2025-08-22 19:02:16,365 - INFO - Setting up radiation boundaries...
+2025-08-22 19:02:16,440 - INFO - Boundary Radiation Rad__TU5TQW has been created.
+2025-08-22 19:02:16,440 - INFO - Creating probe feed port...
+2025-08-22 19:02:16,854 - INFO - Boundary Perfect E Probe_PEC has been created.
+2025-08-22 19:02:17,633 - INFO - Boundary Wave Port Probe_Port has been created.
+2025-08-22 19:02:17,634 - INFO - Setting up solution configuration...
+2025-08-22 19:02:17,817 - INFO - Creating frequency sweep...
+2025-08-22 19:02:17,875 - INFO - Linear count sweep Sweep1 has been correctly created
+2025-08-22 19:02:18,105 - INFO - Project microstrip_patch_antenna Saved correctly
+2025-08-22 19:02:18,105 - INFO - Project saved to D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\microstrip_patch_antenna.aedt
+2025-08-22 19:02:18,105 - INFO - Validating the design...
+2025-08-22 19:02:18,134 - INFO - Design validation checks.
+2025-08-22 19:02:18,177 - INFO - Design validation passed.
+2025-08-22 19:02:18,177 - INFO - Running simulation...
+2025-08-22 19:02:18,177 - ERROR - Error in patch antenna simulation: 'Hfss' object has no attribute 'analyze_all'
+2025-08-22 19:03:05,426 - INFO - Initializing HFSS session...
+2025-08-22 19:03:05,426 - INFO - Python version 3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)].
+2025-08-22 19:03:05,426 - INFO - PyAEDT version 0.18.1.
+2025-08-22 19:03:05,426 - INFO - Initializing new Desktop session.
+2025-08-22 19:03:05,427 - INFO - Log on console is enabled.
+2025-08-22 19:03:05,427 - INFO - Log on file C:\Users\Administrator\AppData\Local\Temp\pyaedt_Administrator_6711ea55-3145-4a87-b942-8b401e657182.log is enabled.
+2025-08-22 19:03:05,427 - INFO - Log on AEDT is disabled.
+2025-08-22 19:03:05,427 - INFO - Debug logger is disabled. PyAEDT methods will not be logged.
+2025-08-22 19:03:05,428 - INFO - Launching PyAEDT with gRPC plugin.
+2025-08-22 19:03:05,851 - INFO - New AEDT session is starting on gRPC port 61493.
+2025-08-22 19:03:13,612 - INFO - Electronics Desktop started on gRPC port: 61493 after 7.753422737121582 seconds.
+2025-08-22 19:03:13,613 - INFO - AEDT installation Path D:\2023ansys hfss\v231\Win64
+2025-08-22 19:03:13,632 - INFO - Ansoft.ElectronicsDesktop.2023.1 version started with process ID 10436.
+2025-08-22 19:03:13,730 - INFO - Project Project13 has been created.
+2025-08-22 19:03:13,736 - INFO - No design is present. Inserting a new design.
+2025-08-22 19:03:15,004 - INFO - Added design 'HFSS_3UB' of type HFSS.
+2025-08-22 19:03:15,131 - INFO - Aedt Objects correctly read
+2025-08-22 19:03:15,133 - INFO - HFSS session initialized successfully
+2025-08-22 19:03:15,150 - INFO - Modeler class has been initialized! Elapsed time: 0m 0sec
+2025-08-22 19:03:15,162 - INFO - Creating stackup for patch antenna...
+2025-08-22 19:03:15,260 - INFO - Materials class has been initialized! Elapsed time: 0m 0sec
+2025-08-22 19:03:16,412 - INFO - Creating patch antenna element...
+2025-08-22 19:03:16,595 - WARNING - The closer the ratio between wave length and the width is to 1, the less correct the impedance calculation is
+2025-08-22 19:03:16,980 - INFO - Creating air region...
+2025-08-22 19:03:17,019 - INFO - Setting up radiation boundaries...
+2025-08-22 19:03:17,094 - INFO - Boundary Radiation Rad__WQYP6G has been created.
+2025-08-22 19:03:17,094 - INFO - Creating probe feed port...
+2025-08-22 19:03:17,460 - INFO - Boundary Perfect E Probe_PEC has been created.
+2025-08-22 19:03:18,192 - INFO - Boundary Wave Port Probe_Port has been created.
+2025-08-22 19:03:18,192 - INFO - Setting up solution configuration...
+2025-08-22 19:03:18,376 - INFO - Creating frequency sweep...
+2025-08-22 19:03:18,432 - INFO - Linear count sweep Sweep1 has been correctly created
+2025-08-22 19:03:18,678 - INFO - Project microstrip_patch_antenna Saved correctly
+2025-08-22 19:03:18,678 - INFO - Project saved to D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\microstrip_patch_antenna.aedt
+2025-08-22 19:03:18,678 - INFO - Validating the design...
+2025-08-22 19:03:18,706 - INFO - Design validation checks.
+2025-08-22 19:03:18,739 - INFO - Design validation passed.
+2025-08-22 19:03:18,739 - INFO - Running simulation...
+2025-08-22 19:03:18,879 - INFO - Project microstrip_patch_antenna Saved correctly
+2025-08-22 19:03:18,896 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-22 19:03:18,907 - INFO - Solving all design setups.
+2025-08-22 19:04:01,279 - INFO - Key Desktop/ActiveDSOConfigurations/HFSS correctly changed.
+2025-08-22 19:04:01,287 - INFO - Design setup None solved correctly in 0.0h 0.0m 42.0s
+2025-08-22 19:04:01,287 - INFO - Simulation completed successfully.
+2025-08-22 19:04:01,287 - INFO - Extracting S-parameters...
+2025-08-22 19:04:01,288 - INFO - Found port: Probe_Port:1
+2025-08-22 19:04:01,530 - INFO - NumExpr defaulting to 12 threads.
+2025-08-22 19:04:01,856 - INFO - Parsing D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\microstrip_patch_antenna.aedt.
+2025-08-22 19:04:01,895 - INFO - File D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\microstrip_patch_antenna.aedt correctly loaded. Elapsed time: 0m 0sec
+2025-08-22 19:04:01,904 - INFO - aedt file load time 0.04982423782348633
+2025-08-22 19:04:01,948 - INFO - PostProcessor class has been initialized! Elapsed time: 0m 0sec
+2025-08-22 19:04:01,978 - INFO - PostProcessor class has been initialized! Elapsed time: 0m 0sec
+2025-08-22 19:04:01,987 - INFO - Post class has been initialized! Elapsed time: 0m 0sec
+2025-08-22 19:04:02,492 - INFO - S-parameters exported to D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\s_parameters.csv
+2025-08-22 19:04:02,637 - ERROR - **************************************************************
+2025-08-22 19:04:02,655 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation.py", line 179, in <module>
+2025-08-22 19:04:02,668 - ERROR -     hfss_instance, project_path = create_and_simulate_microstrip_patch_antenna()
+2025-08-22 19:04:02,679 - ERROR -   File "D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation.py", line 161, in create_and_simulate_microstrip_patch_antenna
+2025-08-22 19:04:02,690 - ERROR -     hfss.post.export_report_to_jpg(image_path, "S11_Plot")
+2025-08-22 19:04:02,702 - ERROR - AEDT API Error on export_report_to_jpg
+2025-08-22 19:04:02,719 - ERROR - Last Electronics Desktop Message - [error] can not export image to file 'd:/college activities/ai_for_sci_beijing/project/microstrip_patch_antenna_simulation/s11_plot.jpg/s11_plot.jpg'. please make sure that the filename is valid and that the destina
+2025-08-22 19:04:02,731 - ERROR - tion directory is writeable. (7:04:02 ÏÂÎç  8ÔÂ 22, 2
+2025-08-22 19:04:02,742 - ERROR - Method arguments: 
+2025-08-22 19:04:02,754 - ERROR -     project_path = D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\s11_plot.jpg 
+2025-08-22 19:04:02,766 - ERROR -     plot_name = S11_Plot 
+2025-08-22 19:04:02,775 - ERROR - **************************************************************
+2025-08-22 19:04:02,777 - INFO - S11 plot exported to D:\college activities\AI_for_Sci_Beijing\project\microstrip_patch_antenna_simulation\s11_plot.jpg
+2025-08-22 19:04:02,777 - INFO - Microstrip patch antenna simulation completed successfully.
+2025-08-22 19:04:04,053 - INFO - Desktop has been released and closed.
+2025-08-22 19:04:10,262 - INFO - HFSS session released.
