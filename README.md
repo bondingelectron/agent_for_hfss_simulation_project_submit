@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project provides a comprehensive framework for automating electromagnetic simulations in ANSYS HFSS using PyAEDT, enhanced with Model Context Protocol (MCP) tools for intelligent API searching, example retrieval, and antenna design theory guidance. The project includes a collection of simulation examples, MCP servers, and templates for creating robust HFSS automation scripts.
+This project provides a comprehensive framework for automating electromagnetic simulations in ANSYS HFSS using PyAEDT, enhanced with Model Context Protocol (MCP) tools for intelligent API searching, example retrieval, and antenna design theory guidance. The project includes a collection of simulation examples, MCP servers, and templates for creating robust HFSS automation scripts. Connect these mcp tools to cline or any other ai agent and write proper prompt(markdown files in .clinerules) for the agent, then you can ask agent to do anything in ansys hfss. You can find more info about this project in presentation. Contact us: bondingelectron@qq.com
 
 ## Project Structure
 
@@ -173,7 +173,71 @@ pip install pyaedt numpy pandas matplotlib scipy
 ```
 
 2. **MCP Server Setup**:
-Each MCP server directory contains a `configure.py` file that can be used to set up the server.
+Each MCP server directory contains a `configure.py` file that can be used to set up the server. You also need to add configure info in your agent mcp json file manually.
+{
+  "mcpServers": {
+    "Search pyaedt_api_info mcp": {
+      "autoApprove": [
+        "",
+        "RAG_search_pyaedt_api",
+        "keywords_search_pyaedt_api"
+      ],
+      "disabled": false,
+      "timeout": 600,
+      "type": "stdio",
+      "command": "absolute/path/to/your/python.exe",
+      "args": [
+        "absolute/path/to/project/pyaedt_api_info_mcp/configure_search_pyaedt_api_info_mcp.py"
+      ]
+    },
+    "pyaedt_api_examples mcp": {
+      "disabled": false,
+      "timeout": 600,
+      "type": "stdio",
+      "command": "absolute/path/to/your/python.exe",
+      "args": [
+        "absolute/path/to/project/pyaedt_api_examples mcp/configure.py"
+      ],
+      "autoApprove": [
+        "RAG_search_example",
+        "keywords_search_example"
+      ]
+    },
+    "antenna_design_theory_mcp": {
+      "disabled": false,
+      "timeout": 600,
+      "type": "stdio",
+      "command": "absolute/path/to/your/python.exe",
+      "args": [
+        "absolute/path/to/project/antenna_design_theory_mcp/configure.py"
+      ],
+      "autoApprove": [
+        "RAG_search"
+      ]
+    },
+    "read_aedt_file_mcp": {
+      "disabled": false,
+      "timeout": 600,
+      "type": "stdio",
+      "command": "absolute/path/to/your/python.exe",
+      "args": [
+        "absolute/path/to/project/read_aedt_file_mcp/configure.py"
+      ],
+      "autoApprove": [
+        "inspect_aedt_file"
+      ]
+    },
+    "Lucien_MCP_Server": {
+      "disabled": false,
+      "timeout": 1800,
+      "type": "stdio",
+      "command": "absolute/path/to/your/python.exe",
+      "args": [
+        "absolute/path/to/project/lucien_mcp/configure.py"
+      ]
+    }
+  }
+}
 
 ## Prerequisites
 
